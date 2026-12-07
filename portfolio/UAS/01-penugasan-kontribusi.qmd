@@ -1,0 +1,14 @@
+---
+title: "Penugasan dan Kontribusi"
+---
+
+[Indeks](index.qmd)
+
+**Tim, tema, periode dan tautan repo resmi:** Tim 02 bersama Tim 01, Tema 01 AI for Learning, November–Desember 2026, <https://github.com/azral1962/kipp-triune-academic-commons>.
+
+| ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
+|---|---|---|---|---|
+| C-L01 (01.04.01) — Mengukur peningkatan pemahaman satu konsep | Pengguna: mahasiswa yang belajar mandiri dan ingin mengecek apakah sudah paham. Masalah: kuis buatan sendiri/AI hanya menguji hafalan rumus sehingga miskonsepsi Bayes tidak terdeteksi. Rumusan ini disepakati Tim 02 dan Tim 01 pada 5–6 Desember 2026 (bagian "Masalah nyata dan siapa pengguna" di C-L01). | Rosianna (L/C, Tim 01): instrumen, penyusunan berkas, PR. Winda (L/C, Tim 02): alternatif keputusan, etika AI, pemegang PR. Tirta & Athaillah (C, Tim 01): peserta, pilot, data. **Virdhi (C, Tim 02): bagian "TAIDA, nilai, dan dampak" dan refleksi.** | PR [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61); commit saya: "C-L01: revisi TAIDA, nilai, dan dampak + refleksi (Virdhi, Tim 02)" dan "Update 01-04-01-c-l01.qmd" di branch `tim-01/C-L01-rancangan-kasus` | PR terbuka (draft), belum ada review lintas tim, belum di-merge |
+| K-L02, S-L02, P-L02 (Tim 02) | Mengikuti rumusan pengguna dan masalah yang sama | Orkhan (K-L02), Maura (S-L02), Daffa (P-L02); PR dibuka Winda | PR [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53), [#52](https://github.com/azral1962/kipp-triune-academic-commons/pull/52), [#54](https://github.com/azral1962/kipp-triune-academic-commons/pull/54) | Terbuka, belum ada review lintas tim |
+
+**Bagian yang saya kerjakan:** saya menulis ulang bagian *TAIDA, nilai, dan dampak* pada C-L01: memetakan Target, Attention, Interest, Desire, dan Action untuk Learning Path Bayes; merumuskan nilai bagi pengguna dan komunitas; serta mengganti uraian dampak menjadi *dampak yang diharapkan dan cara mengukurnya* yang konsisten dengan bagian Target. Saya juga mengisi refleksi saya pada berkas yang sama.

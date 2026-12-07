@@ -1,0 +1,16 @@
+---
+title: "Review, Uji Pengguna, dan Revisi"
+---
+
+[Indeks](index.qmd)
+
+**ID artefak, PR, dan hasil validasi:** C-L01, PR [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61). Status: belum ada review dari tim lain.
+
+| Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
+|---|---|---|---|
+| Review yang saya berikan ke Tim 10 | Pada K-V02 (presentasi akademik dan TAIDA): (1) bagian Kerangka TAIDA belum punya referensi; (2) tautan PR di bagian peer review belum diisi; (3) bukti uji pemahaman belum ada; (4) metadata `ai_usage` belum diisi | Menunggu tindak lanjut penulis | Virdhi (`kyevins`), [PR #56](https://github.com/azral1962/kipp-triune-academic-commons/pull/56) |
+| Pemeriksaan mandiri bagian TAIDA C-L01 | Uraian dampak lama memuat klaim hasil sesi yang tidak sejalan dengan bagian Target dan aturan berkas ("hasil yang belum diperoleh tidak boleh diisi dengan contoh rekaan") | Diganti menjadi dampak yang diharapkan beserta indikator dan cara mengukurnya | Virdhi, 2 commit di PR #61 |
+| Review lintas tim untuk PR #61 | Belum ada | — | — |
+| Uji pengguna C-L01 | Saya tidak memfasilitasi sesi uji; data uji dikelola anggota lain di PR #61 | — | Lihat bagian "Proses pengujian dan data" di C-L01 |
+
+**Deklarasi AI:** Saya menggunakan Claude (Anthropic) untuk membaca dan merangkum ketentuan UAS, isi repositori, dan diskusi kelompok; menyusun draf bagian TAIDA, paper, slide, dan halaman portfolio ini; serta menyiapkan komentar review PR #56. Saya memeriksa setiap draf terhadap isi C-L01 dan panduan UAS, menyesuaikan isinya, dan menolak memasukkan angka hasil uji yang tidak dapat saya verifikasi. Keterbatasan: AI dapat salah membaca konteks, sehingga semua klaim tetap menjadi tanggung jawab saya.
