@@ -164,6 +164,10 @@ Virdhi Yastana Buma (Tim 02)
 <p></p><figure class=""><p></p>
 <div>
 
+<pre class="mermaid mermaid-js">flowchart LR
+  A["Kondisi: hafal rumus, jawaban dari chatbot"] --&gt; B["Kesenjangan: miskonsepsi tidak terdeteksi"]
+  B --&gt; C["Target: paham, bisa menjelaskan, kritis pada AI"]
+</pre>
 </div>
 <p></p></figure><p></p>
 </div>
@@ -196,6 +200,13 @@ Virdhi Yastana Buma (Tim 02)
 <p></p><figure class=""><p></p>
 <div>
 
+<pre class="mermaid mermaid-js">flowchart TD
+  Q["Soal Bayes"] --&gt; A1["AI sembarangan: minta jawaban"]
+  Q --&gt; B1["Triune Intelligence: nalar dulu"]
+  A1 --&gt; A2["Angka benar, alasan tidak paham"]
+  B1 --&gt; B2["Tabel 2x2 + tutor bertanya"]
+  B2 --&gt; B3["Paham dan bisa memeriksa AI"]
+</pre>
 </div>
 <p></p></figure><p></p>
 </div>
@@ -228,6 +239,17 @@ Virdhi Yastana Buma (Tim 02)
 <p></p><figure class=""><p></p>
 <div>
 
+<pre class="mermaid mermaid-js">sequenceDiagram
+  participant M as Mahasiswa
+  participant K as Artefak K/S
+  participant AI as Tutor AI (P-L01)
+  participant V as Verifikasi (P-L02 + rubrik)
+  M-&gt;&gt;K: Form A, pelajari tabel 2x2
+  M-&gt;&gt;AI: Minta pertanyaan pancingan
+  AI--&gt;&gt;M: Pertanyaan, bukan jawaban
+  M-&gt;&gt;V: Periksa jawaban dan miskonsepsi
+  V--&gt;&gt;M: Umpan balik, lalu Form B
+</pre>
 </div>
 <p></p></figure><p></p>
 </div>
@@ -260,6 +282,13 @@ Virdhi Yastana Buma (Tim 02)
 <p></p><figure class=""><p></p>
 <div>
 
+<pre class="mermaid mermaid-js">flowchart TD
+  I["Indikator ditetapkan di awal"] --&gt; U["Uji pengguna nyata"]
+  U --&gt; D["Data per peserta, tanpa nama"]
+  D --&gt; Q["Quality Gate dan review lintas tim"]
+  Q --&gt; P["Publikasi di Academic Commons"]
+  U -.-&gt;|belum ada data| X["Tulis: BUTUH DATA, bukan angka karangan"]
+</pre>
 </div>
 <p></p></figure><p></p>
 </div>
@@ -292,6 +321,12 @@ Virdhi Yastana Buma (Tim 02)
 <p></p><figure class=""><p></p>
 <div>
 
+<pre class="mermaid mermaid-js">flowchart LR
+  A["Buka C-L01"] --&gt; B["Coba: Form A + P-L01"]
+  B --&gt; C["Verifikasi: P-L02"]
+  C --&gt; D["Form B, bandingkan skor"]
+  D --&gt; E["Umpan balik via Issue/PR"]
+</pre>
 </div>
 <p></p></figure><p></p>
 </div>
