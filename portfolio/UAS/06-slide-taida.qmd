@@ -1,0 +1,106 @@
+---
+title: "Belajar Bayes Tanpa Tertipu Angka"
+subtitle: "Case Study C-L01 — Tema 01 AI for Learning"
+author: "Virdhi Yastana Buma (Tim 02)"
+date: "2026-12-07"
+format:
+  revealjs:
+    slide-number: true
+    transition: fade
+lang: id
+---
+
+## "Akurat 90%", tapi peluang sakit hanya ±22% {.smaller}
+
+- Banyak mahasiswa menjawab 90%: P(+|D) tertukar dengan P(D|+)
+- Kuis hafalan tidak mendeteksi salah paham ini
+- Target: menalar Bayes sendiri dan mengenali AI keliru
+
+```{mermaid}
+flowchart LR
+  A["Kondisi: hafal rumus, jawaban dari chatbot"] --> B["Kesenjangan: miskonsepsi tidak terdeteksi"]
+  B --> C["Target: paham, bisa menjelaskan, kritis pada AI"]
+```
+
+::: {.notes}
+Bayangkan sebuah tes penyakit yang disebut akurat 90 persen. Hasil tes Anda positif. Berapa peluang Anda benar-benar sakit? Sebagian besar dari kita akan menjawab 90 persen. Pada soal Form A di Case Study C-L01, jawaban yang benar ternyata hanya sekitar 22 persen, karena penyakitnya jarang dan hasil positif palsu jauh lebih banyak. Kesalahan ini disebut menukar P positif bila sakit dengan P sakit bila positif. Masalahnya, kuis yang biasa kita buat sendiri atau yang dibuat AI hanya menanyakan rumus, jadi salah paham seperti ini tidak pernah ketahuan. Target kami sederhana: mahasiswa yang belajar mandiri mampu menalar probabilitas bersyarat sendiri, membedakan kedua peluang itu, dan mengenali ketika jawaban AI keliru. Dalam lima menit ke depan, saya akan menunjukkan mengapa cara belajar biasa tidak cukup, bagaimana Case Study C-L01 bekerja, bukti dan batasannya, serta cara Anda mencobanya sendiri hari ini.
+:::
+
+## Masalahnya bukan AI, tetapi cara memakainya {.smaller}
+
+- Kuis buatan sendiri/AI menguji hafalan, bukan penalaran
+- Menyalin angka chatbot tanpa bisa mempertanggungjawabkan
+- Tabel frekuensi 2×2 membuat penyebut yang benar terlihat
+
+```{mermaid}
+flowchart TD
+  Q["Soal Bayes"] --> A1["AI sembarangan: minta jawaban"]
+  Q --> B1["Triune Intelligence: nalar dulu"]
+  A1 --> A2["Angka benar, alasan tidak paham"]
+  B1 --> B2["Tabel 2x2 + tutor bertanya"]
+  B2 --> B3["Paham dan bisa memeriksa AI"]
+```
+
+::: {.notes}
+Akar masalahnya ada pada cara kita mengecek pemahaman. Kalau kuisnya hanya menanyakan rumus dan hasil akhir, skor tinggi tidak menjamin kita paham. Ditambah lagi, chatbot bisa memberi angka yang benar dalam hitungan detik, tetapi kita tidak tahu alasannya, dan tidak bisa mengenali ketika chatbot keliru. Diagram ini membandingkan dua jalur. Jalur kiri: kita langsung meminta jawaban, lalu berhenti di angka. Jalur kanan, yang kami sebut Triune Intelligence: kita menalar dulu, memakai tabel frekuensi 2 kali 2 yang terbukti membantu penalaran Bayes menurut Gigerenzer dan Hoffrage, dan AI dipakai sebagai tutor yang bertanya, bukan pemberi jawaban. Hasilnya, kita paham dan mampu memeriksa AI. Jadi pertanyaannya bukan apakah kita boleh memakai AI, melainkan bagaimana kita mengatur perannya supaya AI membantu kita berpikir, bukan menggantikan proses berpikir itu sendiri.
+:::
+
+## C-L01: satu siklus PUDAL utuh {.smaller}
+
+- Pre-test Form A tanpa AI → belajar → post-test Form B
+- P-L01 Socratic AI Tutor menuntun dengan pertanyaan
+- P-L02 memeriksa miskonsepsi; rubrik menilai penalaran
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant K as Artefak K/S
+  participant AI as Tutor AI (P-L01)
+  participant V as Verifikasi (P-L02 + rubrik)
+  M->>K: Form A, pelajari tabel 2x2
+  M->>AI: Minta pertanyaan pancingan
+  AI-->>M: Pertanyaan, bukan jawaban
+  M->>V: Periksa jawaban dan miskonsepsi
+  V-->>M: Umpan balik, lalu Form B
+```
+
+::: {.notes}
+C-L01 menggabungkan enam artefak tema AI for Learning ke dalam satu siklus PUDAL. Perceive: mahasiswa mengerjakan Form A, lima soal, tanpa AI. Understand: mempelajari konsep lewat artefak Knowledge K-L01 dan K-L02. Decide: memilih strategi tabel 2 kali 2 dari Skill S-L01. Act: belajar bersama Socratic AI Tutor, prompt P-L01, yang menuntun dengan pertanyaan tanpa membocorkan jawaban, lalu memeriksa miskonsepsi dengan prompt P-L02. Learn: mengerjakan Form B, membandingkan skor, dan merevisi strategi. Bagian yang saya kerjakan adalah TAIDA, nilai, dan dampak, yaitu merumuskan bagaimana alur ini menarik perhatian pengguna sampai mendorong mereka bertindak. Jadi setiap komponen punya peran yang jelas: manusia menalar, instrumen mengukur, dan AI menuntun. Inilah yang kami maksud dengan Triune Intelligence, yaitu kecerdasan individu, kolektif, dan artifisial yang bekerja bersama.
+:::
+
+## Bukti, batasan, dan etika {.smaller}
+
+- Ukuran: rubrik ≥ 8/10, normalized gain ≥ 0,5, S5 tanpa AI = 2
+- Hasil uji: hanya dari data nyata yang terverifikasi
+- Batas: satu konsep; chatbot bisa keliru atau membocorkan jawaban
+
+```{mermaid}
+flowchart TD
+  I["Indikator ditetapkan di awal"] --> U["Uji pengguna nyata"]
+  U --> D["Data per peserta, tanpa nama"]
+  D --> Q["Quality Gate dan review lintas tim"]
+  Q --> P["Publikasi di Academic Commons"]
+  U -.->|belum ada data| X["Tulis: BUTUH DATA, bukan angka karangan"]
+```
+
+::: {.notes}
+Bagaimana kita tahu C-L01 berhasil? Indikatornya ditetapkan sejak awal: skor rubrik minimal 8 dari 10, normalized gain minimal 0,5 menurut ukuran Hake, soal transfer S5 dijawab benar tanpa AI, kesalahan chatbot dikenali, dan jawaban yakin-tapi-salah berkurang. Prinsip yang kami pegang: klaim keberhasilan hanya sah jika didukung data uji yang nyata dan lolos Quality Gate serta review lintas tim. Kalau datanya belum ada, kita tulis butuh data, bukan angka karangan. Kami juga jujur soal batasan: C-L01 baru menguji satu konsep, yaitu Bayes, dan chatbot bisa salah hitung atau langsung membocorkan jawaban. Karena itu, P-L02 dan rubrik dipakai sebagai pemeriksa, dan tanggung jawab atas jawaban tetap ada pada pengguna. Kejujuran tentang bukti dan batasan inilah yang membuat sebuah artefak bisa dipercaya dan dipakai ulang oleh mahasiswa lain.
+:::
+
+## Mulai dalam 30 menit {.smaller}
+
+- Buka C-L01 di portal atau PR #61
+- Kerjakan Form A, coba P-L01, cek dengan P-L02
+- Bandingkan dengan Form B, lalu beri masukan lewat Issue
+
+```{mermaid}
+flowchart LR
+  A["Buka C-L01"] --> B["Coba: Form A + P-L01"]
+  B --> C["Verifikasi: P-L02"]
+  C --> D["Form B, bandingkan skor"]
+  D --> E["Umpan balik via Issue/PR"]
+```
+
+::: {.notes}
+Anda bisa mencoba C-L01 hari ini dalam sekitar 30 menit. Pertama, buka C-L01 di portal Academic Commons atau di Pull Request nomor 61. Kedua, kerjakan Form A tanpa AI, sekitar sepuluh menit, lalu pelajari contoh tabel 2 kali 2. Ketiga, buka prompt P-L01 di chatbot pilihan Anda; ketika macet, mintalah pertanyaan pancingan, bukan jawaban. Keempat, periksa jawaban Anda dengan P-L02 untuk menemukan miskonsepsi. Kelima, kerjakan Form B dan bandingkan skornya. Kalau Anda menemukan kekurangan, buka Issue atau beri komentar di PR, karena masukan Anda adalah bagian dari tahap Learn dalam siklus PUDAL. AI boleh menuntun, tetapi yang memahami tetap kita. Terima kasih. Mari kita bangun kebiasaan belajar yang jujur dan kritis bersama-sama.
+:::
