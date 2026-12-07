@@ -1,6 +1,6 @@
 ---
 title: "Belajar Bayes Tanpa Tertipu Angka"
-subtitle: "Case Study C-L01 — Tema 01 AI for Learning"
+subtitle: "Problem Akademik — Case Study C-L01, Tema 01 AI for Learning"
 author: "Virdhi Yastana Buma (Tim 02)"
 date: "2026-12-07"
 format:
@@ -14,6 +14,9 @@ lang: id
 
 ## "Akurat 90%", tapi peluang sakit hanya ±22% {.smaller}
 
+*Problem akademik: miskonsepsi yang tidak terdeteksi*
+
+- **Problem akademik:** miskonsepsi yang lolos dari kuis hafalan
 - Banyak mahasiswa menjawab 90%: P(+|D) tertukar dengan P(D|+)
 - Kuis hafalan tidak mendeteksi salah paham ini
 - Target: menalar Bayes sendiri dan mengenali AI keliru
@@ -25,7 +28,7 @@ flowchart LR
 ```
 
 ::: {.notes}
-Bayangkan sebuah tes penyakit yang disebut akurat 90 persen. Hasil tes Anda positif. Berapa peluang Anda benar-benar sakit? Sebagian besar dari kita akan menjawab 90 persen. Pada soal Form A di Case Study C-L01, jawaban yang benar ternyata hanya sekitar 22 persen, karena penyakitnya jarang dan hasil positif palsu jauh lebih banyak. Kesalahan ini disebut menukar P positif bila sakit dengan P sakit bila positif. Masalahnya, kuis yang biasa kita buat sendiri atau yang dibuat AI hanya menanyakan rumus, jadi salah paham seperti ini tidak pernah ketahuan. Target kami sederhana: mahasiswa yang belajar mandiri mampu menalar probabilitas bersyarat sendiri, membedakan kedua peluang itu, dan mengenali ketika jawaban AI keliru. Dalam lima menit ke depan, saya akan menunjukkan mengapa cara belajar biasa tidak cukup, bagaimana Case Study C-L01 bekerja, bukti dan batasannya, serta cara Anda mencobanya sendiri hari ini.
+Saya mengangkat sebuah problem akademik. Bayangkan sebuah tes penyakit yang disebut akurat 90 persen. Hasil tes Anda positif. Berapa peluang Anda benar-benar sakit? Sebagian besar dari kita akan menjawab 90 persen. Pada soal Form A di Case Study C-L01, jawaban yang benar ternyata hanya sekitar 22 persen, karena penyakitnya jarang dan hasil positif palsu jauh lebih banyak. Kesalahan ini disebut menukar P positif bila sakit dengan P sakit bila positif. Masalahnya, kuis yang biasa kita buat sendiri atau yang dibuat AI hanya menanyakan rumus, jadi salah paham seperti ini tidak pernah ketahuan. Target kami sederhana: mahasiswa yang belajar mandiri mampu menalar probabilitas bersyarat sendiri, membedakan kedua peluang itu, dan mengenali ketika jawaban AI keliru. Dalam lima menit ke depan, saya akan menunjukkan mengapa cara belajar biasa tidak cukup, bagaimana Case Study C-L01 bekerja, bukti dan batasannya, serta cara Anda mencobanya sendiri hari ini.
 :::
 
 ## Masalahnya bukan AI, tetapi cara memakainya {.smaller}
