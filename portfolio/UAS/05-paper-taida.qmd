@@ -1,6 +1,6 @@
 ---
 title: "Belajar Bayes Tanpa Tertipu Angka: Case Study C-L01 untuk Menguji Pemahaman, Bukan Hafalan"
-subtitle: "Paper TAIDA — UAS II2100 Komunikasi Interpersonal dan Publik 2026"
+subtitle: "Paper TAIDA — Problem Akademik | UAS II2100 Komunikasi Interpersonal dan Publik 2026"
 author: "Virdhi Yastana Buma (Tim 02, Tema 01 — AI for Learning)"
 date: "2026-12-07"
 format:
@@ -11,15 +11,15 @@ lang: id
 
 ## Abstrak
 
-Mahasiswa yang belajar mandiri dengan bantuan AI sering merasa sudah paham karena mampu menghafal rumus dan memperoleh jawaban cepat dari chatbot. Masalahnya, kuis yang mereka buat sendiri atau yang dibuat AI umumnya hanya menguji hafalan, sehingga miskonsepsi tidak terdeteksi. Paper ini memperkenalkan *Case Study* C-L01 (kode 01.04.01) pada tema *AI for Learning* di KIPP Triune Academic Commons. C-L01 mendemonstrasikan satu siklus PUDAL untuk mempelajari Teorema Bayes: *pre-test* (Form A), belajar dengan tabel 2×2 dan *Socratic AI Tutor* (P-L01), pemeriksaan miskonsepsi dengan P-L02, lalu *post-test* (Form B) dengan rubrik dan *normalized gain*. Penulis berkontribusi pada bagian TAIDA, nilai, dan dampak yang merumuskan cara alur ini dikomunikasikan kepada pengguna. Paper ini menjelaskan masalah, cara kerja artefak, batasan dan etika AI, serta langkah cepat untuk mulai menggunakannya.
+Paper ini membahas sebuah problem akademik: miskonsepsi konsep yang tidak terdeteksi oleh cara belajar dan asesmen yang biasa. Mahasiswa yang belajar mandiri dengan bantuan AI sering merasa sudah paham karena mampu menghafal rumus dan memperoleh jawaban cepat dari chatbot. Masalahnya, kuis yang mereka buat sendiri atau yang dibuat AI umumnya hanya menguji hafalan, sehingga miskonsepsi tidak terdeteksi. Paper ini memperkenalkan *Case Study* C-L01 (kode 01.04.01) pada tema *AI for Learning* di KIPP Triune Academic Commons. C-L01 mendemonstrasikan satu siklus PUDAL untuk mempelajari Teorema Bayes: *pre-test* (Form A), belajar dengan tabel 2×2 dan *Socratic AI Tutor* (P-L01), pemeriksaan miskonsepsi dengan P-L02, lalu *post-test* (Form B) dengan rubrik dan *normalized gain*. Penulis berkontribusi pada bagian TAIDA, nilai, dan dampak yang merumuskan cara alur ini dikomunikasikan kepada pengguna. Paper ini menjelaskan masalah, cara kerja artefak, batasan dan etika AI, serta langkah cepat untuk mulai menggunakannya.
 
 **Kata kunci:** probabilitas bersyarat, Teorema Bayes, asesmen formatif, AI tutor sokratik, PUDAL
 
 ## 1. Pendahuluan [Attention & Target]
 
-Sebuah tes penyakit disebut "akurat 90%". Ketika hasil tes seseorang positif, berapa peluang ia benar-benar sakit? Banyak mahasiswa langsung menjawab 90%. Pada soal Form A di C-L01, jawaban yang benar ternyata hanya sekitar 22%, karena penyakitnya jarang dan hasil positif palsu jauh lebih banyak daripada positif benar. Kesalahan menukar P(+|D) dengan P(D|+) ini merupakan miskonsepsi klasik yang juga terdokumentasi dalam riset penalaran Bayes (Gigerenzer & Hoffrage, 1995).
+Paper ini mengangkat **problem akademik**, yaitu kesulitan memahami konsep secara benar, bukan sekadar kesulitan teknis memakai alat. Sebuah tes penyakit disebut "akurat 90%". Ketika hasil tes seseorang positif, berapa peluang ia benar-benar sakit? Banyak mahasiswa langsung menjawab 90%. Pada soal Form A di C-L01, jawaban yang benar ternyata hanya sekitar 22%, karena penyakitnya jarang dan hasil positif palsu jauh lebih banyak daripada positif benar. Kesalahan menukar P(+|D) dengan P(D|+) ini merupakan miskonsepsi klasik yang juga terdokumentasi dalam riset penalaran Bayes (Gigerenzer & Hoffrage, 1995).
 
-Dilemanya muncul ketika AI ikut serta. Chatbot dapat memberi angka yang benar dalam hitungan detik, tetapi mahasiswa tidak otomatis memahami alasannya, dan tidak selalu mampu mengenali ketika chatbot keliru.
+Paper ini membahas sebuah **problem akademik**: miskonsepsi probabilitas bersyarat yang tidak terdeteksi oleh cara belajar dan asesmen yang biasa dipakai mahasiswa. Dilemanya makin besar ketika AI ikut serta. Chatbot dapat memberi angka yang benar dalam hitungan detik, tetapi mahasiswa tidak otomatis memahami alasannya, dan tidak selalu mampu mengenali ketika chatbot keliru.
 
 **Target** paper ini adalah mahasiswa S1 yang belajar mandiri dan ingin memastikan dirinya benar-benar paham. Setelah menjalankan C-L01, pengguna diharapkan mampu (1) menalar probabilitas bersyarat sendiri, (2) membedakan P(+|D) dari P(D|+), dan (3) mengenali jawaban AI yang keliru.
 
