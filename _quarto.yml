@@ -11,6 +11,7 @@ project:
     - "course/*.qmd"
     - "portfolio/*.qmd"
     - "portfolio/UTS/*.qmd"
+    - "portfolio/UAS/*.qmd"
     - "examples/*.qmd"
     - "examples/UTS/*.qmd"
     - "assessment/*.qmd"
