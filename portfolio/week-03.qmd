@@ -2,7 +2,7 @@
 title: "Relationship Conversation"
 week: 3
 status: "Selesai"
-self_score: "16/20"
+self_score: "19/20"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
@@ -99,10 +99,10 @@ Mendengarkan untuk memahami, bukan untuk segera memperbaiki; mengenali kebutuhan
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Memilih character pendengar sesuai kebutuhan T |
-| Objective & State | 4 | Perubahan state T terlihat dan dikonfirmasi T sendiri |
-| Repertoire, Language & AI | 3 | Diam aktif dan menunggu jeda; parafrase belum dipakai |
-| Response & Adaptation | 3 | Menyesuaikan ritme bicara; belum menanyakan kebutuhan T |
-| Agreement, Action & Relationship | 3 | Kepercayaan meningkat; izin dan umpan balik diminta |
+| Person & Character | 4 | Memilih character pendengar, bukan pemberi solusi, sesuai kebutuhan T |
+| Objective & State | 4 | Perubahan state T (murung menjadi tersenyum) dikonfirmasi T sendiri lewat chat |
+| Repertoire, Language & AI | 4 | Diam aktif, menunggu jeda, kalimat menenangkan; batas prinsip dan penggunaan AI dinyatakan |
+| Response & Adaptation | 3 | Menyesuaikan ritme bicara; belum menanyakan apakah T ingin didengar atau dibantu |
+| Agreement, Action & Relationship | 4 | Kepercayaan meningkat (“gue suka kalo cerita ke lo”); izin dan umpan balik diminta |
 
-**Total:** 16 / 20
+**Total:** 19 / 20
