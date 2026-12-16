@@ -41,6 +41,8 @@ Mendengarkan untuk memahami, bukan untuk segera memperbaiki; mengenali kebutuhan
 ## Evidence
 
 ::: {.evidence-block}
+![Screenshot asli konfirmasi chat dari T (nama disamarkan)](bukti/1797464415949_image.png){width=60%}
+
 **Konfirmasi tertulis dari T (chat, setelah percakapan).** Nama dan foto profil disamarkan; T memberikan izin topik ini dipakai untuk tugas.
 
 > **Saya:** thankyou ya [T] udah mau cerita. topiknya boleh gue pake ga buat tugas gue, tentang mendengarkan gitu  
