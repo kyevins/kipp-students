@@ -50,6 +50,8 @@ Asumsi ini berfokus pada **isi yang ingin saya tampilkan**, bukan pada **apa yan
 ::: {.evidence-block}
 **Transkrip wawancara (chat).** Nama dan foto disamarkan.
 
+![Screenshot asli wawancara dengan K](bukti/1797417846572_image.png){width=50%}
+
 > **Saya:** ce mau nanya lagi. dulu pas cece bikin porto tuh gimana?  
 > **K:** tentuin dulu mau diisi apa webnya. abis itu baru mulai mikirin UI nya  
 > **Saya:** paling susah di bagian apa ce?  
