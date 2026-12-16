@@ -1,12 +1,14 @@
 ---
 title: "Intra-Self Communication Journal"
 week: 2
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
@@ -18,8 +20,101 @@ Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 - Initial story dan sedikitnya dua alternative narratives.
 - Internal agreement dan bukti tindakan berikutnya.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** Awal Desember 2026 (sekitar dua minggu sebelum laporan ini ditulis), saat sendirian memeriksa aplikasi saldo rekening.
+
+**Persons dan relationship:** Hanya saya sendiri. Ini komunikasi *intrapersonal*: percakapan antara bagian diri yang bereaksi dan bagian diri yang memeriksa.
+
+**Objective dan initial state:** Saya ingin memahami mengapa saldo lebih kecil dari perkiraan dan memastikan keuangan pribadi saya terkendali. Kondisi awal: kaget, belum tahu penyebabnya, dan tidak memiliki catatan pengeluaran harian.
+
+## Episode
+
+| Lapisan | Catatan |
+|---|---|
+| Event / fact | Saldo yang tertera di aplikasi lebih kecil dari perkiraan saya. Selisihnya kurang dari 10% dari jumlah yang saya kira. |
+| Initial story | “Beneran sisa segini?” Di balik kalimat itu ada dugaan bahwa ada yang tidak beres: entah saya kehilangan uang, entah ada transaksi yang tidak saya kenali. |
+| Emotion / body signal | Kaget 6/10. Dorongan pertama adalah memastikan, bukan menghindar. |
+| Reactive character | “Si Panik”: langsung menganggap ada kesalahan di luar diri saya, sebelum memeriksa data. |
+| Desired character | “Si Pemeriksa”: mencocokkan data terlebih dahulu sebelum menyimpulkan siapa atau apa yang salah. |
+| Choice | Menahan kesimpulan dan menghitung ulang riwayat pengeluaran. |
+| Action | Menelusuri riwayat transaksi, menjumlahkan pengeluaran, lalu mencocokkannya dengan saldo yang tertera. |
+
+Initial story melampaui fakta. Faktanya hanya “saldo lebih kecil dari perkiraan”. Cerita “ada yang tidak beres” adalah tafsiran yang belum diuji. Pemisahan ini penting karena perkiraan saya sendiri juga merupakan data, dan data itu bisa keliru.
+
+## Alternative narratives
+
+1. **Memori tidak lengkap (narasi yang ternyata benar).** Saya tidak mengingat semua pengeluaran kecil, sehingga perkiraan saldo di kepala saya lebih tinggi dari kenyataan. Riwayat transaksi adalah catatan yang lebih andal daripada ingatan.
+2. **Pengeluaran rutin yang tidak terasa.** Selisih kurang dari 10% kemungkinan berasal dari banyak transaksi kecil, misalnya makan dan transportasi, yang masing-masing terasa remeh tetapi menumpuk.
+3. **Kesalahan sistem atau transaksi tidak dikenal.** Kemungkinan ini tetap ada, tetapi paling kecil peluangnya dan hanya bisa dipastikan dengan pemeriksaan, bukan dengan perasaan.
+
+Ketiga narasi tidak saya pilih berdasarkan mana yang paling nyaman. Saya mengujinya dengan satu tindakan yang sama, yaitu mencocokkan riwayat dengan saldo, sehingga data yang menentukan narasi mana yang paling sesuai.
+
+## Internal agreement
+
+> “Sebelum menyalahkan apa pun, cek datanya dulu. Kalau ternyata hitunganku yang keliru, aku perbaiki cara mencatatnya, bukan menyalahkan diri.”
+
+Kesepakatan ini memisahkan dua hal: **tanggung jawab** (mengakui kesalahan hitung) dan **penilaian diri** (tidak berubah menjadi “aku payah mengatur uang”).
+
+## Evidence
+
+::: {.evidence-block}
+**Tindakan 1 (saat kejadian):** saya mencocokkan riwayat transaksi dengan saldo. Hasilnya, seluruh pengeluaran sesuai dengan saldo yang tertera; selisih berasal dari perkiraan saya sendiri, bukan dari kesalahan sistem.
+
+**Tindakan 2 (sesudahnya):** sejak kejadian itu, saya membuat daftar pengeluaran harian.
+
+**Keterbatasan bukti:** saya tidak menyimpan tangkapan layar atau catatan saat pemeriksaan pertama, dan nominal keuangan pribadi sengaja tidak dipublikasikan. Karena itu, bukti tindakan 1 berupa laporan diri. Bukti yang dapat diperiksa adalah kebiasaan baru berupa daftar pengeluaran harian; saya dapat menunjukkannya kepada dosen bila diminta, dengan nominal disamarkan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Satu person, dua character yang berdialog: “Si Panik” yang ingin segera menemukan penyebab di luar diri, dan “Si Pemeriksa” yang menunda kesimpulan. Episode berhasil karena Si Pemeriksa yang akhirnya mengambil keputusan. |
+| Objective & state | Objective: memahami selisih dan mengembalikan rasa kendali. State awal kaget 6/10 dan tanpa catatan; state akhir tenang, penyebab diketahui, dan ada sistem pencatatan. |
+| Repertoire & language | Kalimat awal “Beneran sisa segini?” berbentuk pertanyaan, bukan vonis seperti “aku boros” atau “bank salah”. Bentuk pertanyaan ini membuka ruang pemeriksaan. Repertoire yang dipakai: menunda penilaian, mengumpulkan data, mencocokkan. |
+| Response & adaptation | Respons diri berubah dari reaksi (kaget) menjadi respons (memeriksa). Adaptasinya: setelah data menunjukkan kesalahan ada pada ingatan saya, saya mengubah strategi dari “mengandalkan ingatan” menjadi “mencatat setiap hari”. |
+| Agreement / action | Internal agreement “cek data dulu” dijalankan saat itu juga, lalu diperpanjang menjadi kebiasaan daftar pengeluaran harian. |
+| Relationship outcome | Hubungan dengan diri sendiri tetap sehat: saya mengakui kesalahan tanpa menghukum diri, sehingga perubahan perilaku terasa sebagai perbaikan, bukan hukuman. |
+
+## Konsep dan batas penerapannya
+
+**Event, fact, story, emotion.** Event adalah kejadian; fact adalah bagian yang dapat diverifikasi; story adalah makna yang kita tempelkan; emotion adalah respons tubuh terhadap story itu. Dalam episode ini, emosi kaget muncul dari story “ada yang tidak beres”, bukan langsung dari fakta saldo. Ketika story diganti oleh data, emosi turun.
+
+**Mengapa prinsip ini bekerja.** Jeda antara stimulus dan tindakan memberi kesempatan untuk memilih respons. Pertanyaan “apa faktanya?” memindahkan perhatian dari ancaman ke informasi yang bisa diperiksa.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- Berlaku baik ketika **data tersedia dan bisa diperiksa sendiri**, seperti riwayat transaksi.
+- Kurang memadai ketika **taruhannya mendesak**. Jika selisihnya besar dan ada tanda penipuan, langkah yang tepat bukan merenung atau menghitung ulang, melainkan segera menghubungi bank. Menunda kesimpulan tidak boleh berubah menjadi menunda tindakan pengamanan.
+- Kurang memadai ketika **datanya tidak lengkap**, misalnya transaksi tunai yang tidak tercatat. Dalam kondisi itu, narasi “memori tidak lengkap” tidak bisa dibuktikan, sehingga pencatatan harian menjadi syarat agar dialog diri berikutnya punya data.
+
+**Perbandingan dengan konteks lain.** Pola yang sama berlaku pada nilai akademik. Ketika saya melihat nilai BT pada laporan asesmen, initial story “aku gagal” juga melampaui fakta. Faktanya: bukti tugas belum tersedia. Narasi “bukti belum lengkap” mengarahkan saya ke tindakan yang bisa dikerjakan, sama seperti narasi “ingatan tidak lengkap” mengarahkan saya ke pencatatan.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun struktur laporan, merumuskan narasi alternatif, dan menulis analisis konsep berdasarkan jawaban saya atas pertanyaan terarah.
+- **Input:** episode, kalimat initial story, skala emosi, tindakan, dan hasil berasal dari pengalaman saya sendiri.
+- **Output yang digunakan dan diubah:** struktur tabel, rumusan analisis, dan bagian batas prinsip. Saya memeriksa bahwa semua fakta sesuai dengan kejadian.
+- **Privacy:** nominal saldo dan pengeluaran tidak dicantumkan.
+- **Yang tetap saya pelajari:** perbedaan antara fakta dan story, serta pentingnya data sebelum menyimpulkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Data riwayat transaksi menjadi “umpan balik” yang membantah initial story saya: tidak ada transaksi asing, dan seluruh pengeluaran tercatat.
+
+**Adaptation/replay:** Saya mengganti strategi dari mengandalkan ingatan menjadi mencatat pengeluaran setiap hari.
+
+**Next practice:** Setiap kali muncul reaksi kaget terhadap angka (saldo, nilai, atau skor), saya akan menuliskan satu kalimat fakta dan satu kalimat story secara terpisah sebelum bertindak.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Dua character internal dipetakan dan dibandingkan |
+| Objective & State | 3 | State awal dan akhir jelas; bukti awal berupa laporan diri |
+| Repertoire, Language & AI | 3 | Bahasa pertanyaan vs vonis dianalisis; AI dinyatakan |
+| Response & Adaptation | 3 | Reaksi menjadi respons; strategi berubah menjadi pencatatan |
+| Agreement, Action & Relationship | 3 | Internal agreement dijalankan dan menjadi kebiasaan |
+
+**Total:** 16 / 20
