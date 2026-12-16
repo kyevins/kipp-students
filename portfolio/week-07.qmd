@@ -1,16 +1,18 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
+
 ## Kompetensi target
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+Menghubungkan masalah yang sudah diakui target dengan solusi yang konkret, lalu membangun interest melalui rantai fitur–manfaat–nilai dan menggali keraguan tersembunyi.
 
 ## Evidence wajib
 
@@ -18,8 +20,135 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 16 Desember 2026 (malam), lanjutan percakapan chat Minggu 6.
+
+**Persons dan relationship:** Kakak tingkat yang aktif sebagai panitia acara (disebut **B**), target yang sama dengan Minggu 6. Relasi akrab, senior–junior.
+
+**Objective dan initial state:** Objective: membawa B dari tahap *Attention* ke tahap *Interest*, yaitu tertarik pada satu bentuk solusi konkret. Initial state: B sudah **problem aware** dan menilai isu portofolio “relevan sampai kapan pun” (Minggu 6), tetapi belum pernah melihat usulan solusi.
+
+## Attention evidence (titik awal)
+
+Dari Minggu 6, B sudah mengakui tiga hal:
+
+1. Isu portofolio relevan bagi angkatan saya: “Relevan sih, sampe kapanpun menurut gue relevan”.
+2. Banyak mahasiswa belum memiliki portofolio: “sebagian besar temen lo juga belum punya”.
+3. B pernah mengalami masalah yang sama: “Dulu pas gue seumuran lo juga sama”.
+
+## Problem–solution link
+
+| Masalah yang sudah diakui | Elemen solusi yang menjawabnya |
+|---|---|
+| Mahasiswa bingung mulai dari isi atau tampilan | Sesi dimulai dengan **menentukan isi dulu**, lalu **contoh tampilan** |
+| Pembaca paling mencari pengalaman (temuan Minggu 5) | Praktik menyusun bagian **pengalaman dan proyek** |
+| UI menentukan apakah pembaca bertahan (temuan Minggu 4–5) | Contoh tampilan **simpel tapi berkarakter** |
+| Belum ada yang memandu (B sendiri dulu mengalaminya) | Belajar langsung dari **kakak tingkat yang sudah punya web portofolio** |
+
+## Interest pitch: fitur → manfaat → nilai
+
+| Lapisan | Isi pitch |
+|---|---|
+| **Fitur** | Sesi sharing santai 30–45 menit, bisa online, bersama kakak tingkat yang sudah punya web portofolio; berisi praktik langsung |
+| **Manfaat** | Peserta pulang dengan **draf portofolio sendiri**, bukan cuma teori |
+| **Nilai** | Mahasiswa siap ketika portofolio dibutuhkan, misalnya untuk magang atau lamaran, tanpa harus mengalami kebingungan yang dulu dialami B |
+
+**Demonstration/evidence dalam pitch:** usulan sesi didasarkan pada temuan nyata dari wawancara Minggu 5 (urutan isi lalu UI; pengalaman sebagai prioritas) dan umpan balik Minggu 4 (“simpel tapi berkarakter”), sehingga isi sesi tidak dirancang dari dugaan.
+
+## Evidence
+
+::: {.evidence-block}
+**Transkrip pitch (chat).** Nama disamarkan.
+
+> **Saya:** Bang, lanjut yang kemarin. Kepikiran nih, gimana kalo ada sesi sharing santai 30–45 menit, bisa online, bareng kating yang udah punya web portofolio, misalnya kating yang kemarin gue tanyain. Isinya langsung praktik nentuin isi dulu, terus contoh tampilan yang simpel tapi berkarakter. Jadi anak-anak bisa pulang dengan draf portofolio sendiri, bukan cuma teori. Menurut lo menarik ga buat angkatan gue?  
+> **B:** jujur itu good idea banget sih kalo beneran punya inisiatif itu  
+> **B:** kalo bisa belajar langsung dari yang udah ada pengalaman ya why not aja gitu  
+> **Saya:** Kalau menurut lo, ada yang bikin ragu ga bang? Misalnya soal waktu, yang dateng, atau formatnya?  
+> **B:** Karena lo bilangnya ngobrol santai, ya aman aja, fleksibel aja sih menurut gue. Kalo waktu ya kesepakatan kedua belah pihak aja  
+> **Saya:** Oke acc, berarti emang fleksibel aja ya  
+> **B:** Yap
+
+**Bagian kontribusi saya:** perumusan solusi dari temuan Minggu 4–6, penyusunan dan pengiriman pitch, pertanyaan penggali keraguan, serta konfirmasi akhir.
+
+**Keterbatasan bukti:** interest B ditunjukkan secara verbal; belum ada tindakan nyata seperti mengusulkan tanggal atau menghubungi narasumber. Respons berasal dari satu target yang akrab dengan saya.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Response dan state assessment
+
+| Aspek | Sebelum pitch | Sesudah pitch | Evidence |
+|---|---|---|---|
+| Penilaian terhadap solusi | Belum melihat solusi | **Tertarik**: menilai “good idea banget” | “jujur itu good idea banget sih” |
+| Alasan tertarik | — | Menghargai belajar dari orang berpengalaman | “kalo bisa belajar langsung dari yang udah ada pengalaman ya why not” |
+| Penerimaan format | — | Format santai dinilai aman dan fleksibel | “ya aman aja, fleksibel aja sih” |
+| Kesiapan bertindak | — | Belum ada komitmen konkret | Waktu diserahkan pada “kesepakatan kedua belah pihak” |
+
+**Kesimpulan state:** B bergerak dari **problem aware** (Minggu 6) ke **solution interested**. Signal interest kuat: penilaian eksplisit “good idea banget” disertai alasan. B belum masuk tahap *Desire* atau *Action*, karena belum ada keinginan pribadi untuk terlibat atau komitmen waktu.
+
+## Hidden concern
+
+Saya menanyakan keraguan secara langsung dan memberi contoh kategori (waktu, peserta, format). B menyatakan tidak ada keraguan pada format, dan waktu bisa disepakati.
+
+Namun ada **keraguan tersembunyi** dalam respons pertama B: **“kalo beneran punya inisiatif itu”**. Kalimat bersyarat ini menunjukkan bahwa B tidak meragukan ide, tetapi meragukan **apakah ide itu benar-benar akan dijalankan**. Interest B bergantung pada bukti bahwa saya, atau angkatan saya, memiliki inisiatif untuk menindaklanjuti.
+
+## Adaptation
+
+| Respons B | Adaptasi saya |
+|---|---|
+| Format dinilai fleksibel | Saya mengonfirmasi dengan parafrase singkat (“berarti emang fleksibel aja ya”), dan B menyetujui (“Yap”). |
+| Waktu diserahkan pada kesepakatan bersama | Saya tidak memaksakan tanggal, karena tahap Interest belum menuntut komitmen. |
+| Keraguan tersembunyi soal inisiatif | Belum saya tanggapi saat percakapan. Tindak lanjut yang tepat adalah menunjukkan inisiatif nyata, misalnya mengonfirmasi kesediaan narasumber terlebih dahulu sebelum meminta komitmen B. |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | B hadir sebagai **senior yang mendukung tetapi realistis**; saya sebagai **pengusul inisiatif**. Character B terlihat dari dukungan bersyarat: setuju pada ide, tetapi menunggu bukti tindakan. |
+| Objective & state | Objective tahap Interest tercapai: B tertarik pada solusi dan menilai format dapat diterima. |
+| Repertoire & language | Pitch memakai rantai fitur–manfaat–nilai dan kalimat kontras “bukan cuma teori” untuk menekankan nilai praktik. Pertanyaan keraguan diberi contoh kategori agar mudah dijawab. |
+| Response & adaptation | Respons B dikonfirmasi dengan parafrase. Keraguan tersembunyi teridentifikasi dalam analisis, tetapi belum ditanggapi langsung di percakapan. |
+| Agreement / action | Kesepakatan: ide dan format santai dapat diterima; waktu disepakati belakangan. Belum ada komitmen tindakan. |
+| Relationship outcome | Relasi tetap hangat dan kolaboratif; B memposisikan diri sebagai pendukung ide. |
+
+## Konsep dan batas penerapannya
+
+**Interest berarti target melihat solusi sebagai jawaban atas masalah yang ia akui.** Setelah *Attention* membuat masalah dianggap relevan, tahap *Interest* menghubungkan masalah itu dengan solusi konkret. Kuncinya adalah **problem–solution link**: setiap elemen solusi harus menjawab bagian masalah yang sudah diakui target, bukan masalah baru.
+
+**Rantai fitur–manfaat–nilai.** Fitur menjelaskan *apa* solusinya; manfaat menjelaskan *apa yang didapat* pengguna; nilai menjelaskan *mengapa itu penting* bagi tujuan yang lebih besar. Target jarang tertarik pada fitur saja. B merespons pada level manfaat dan nilai (“belajar langsung dari yang udah ada pengalaman”), bukan pada durasi 30–45 menit.
+
+**Hidden concern.** Orang sering menyetujui ide secara umum sambil menyimpan keraguan yang tidak diucapkan langsung. Keraguan ini sering muncul dalam bentuk kalimat bersyarat (“kalo…”), nada setengah hati, atau jawaban yang menunda (“nanti aja”). Mengenalinya penting karena keraguan yang tidak ditangani akan muncul kembali sebagai penolakan di tahap Action.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika target sudah mengakui masalah (Attention tercapai). Menawarkan solusi kepada orang yang belum melihat masalah cenderung ditolak.
+- **Terbatas oleh pertanyaan keraguan yang terbuka.** Menanyakan “ada yang bikin ragu?” membantu, tetapi target yang akrab cenderung menjawab “aman aja”. Keraguan sesungguhnya bisa lebih terlihat dari pilihan kata, seperti “kalo beneran”, daripada dari jawaban langsung.
+- **Interest verbal belum berarti desire.** “Good idea” menunjukkan ketertarikan, tetapi belum berarti B ingin terlibat atau berkorban waktu. Itu harus diuji di tahap berikutnya.
+
+**Perbandingan dengan konteks lain.** Dalam **pitch kepada pelanggan profesional**, hidden concern biasanya menyangkut biaya, risiko, atau kerepotan perubahan, dan sering baru terungkap setelah demo. Dalam **komunikasi komunitas**, seperti mengusulkan kegiatan organisasi, hidden concern yang paling umum justru sama dengan kasus ini: keraguan apakah pengusul benar-benar akan menjalankan idenya.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun kerangka pitch, pertanyaan penggali keraguan, dan analisis konsep.
+- **Bagian dari saya:** pemilihan target dan solusi, pengiriman pitch, pertanyaan lanjutan, dan konfirmasi akhir dalam percakapan.
+- **Pemeriksaan:** transkrip disalin sesuai screenshot; tidak ada respons target yang ditambahkan.
+- **Privacy:** nama target disamarkan.
+- **Yang tetap saya pelajari:** membaca keraguan tersembunyi dari pilihan kata, bukan hanya dari jawaban langsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** B menilai ide sesi sharing “good idea banget”, menghargai belajar dari orang berpengalaman, dan menilai format santai fleksibel, dengan syarat inisiatifnya benar-benar dijalankan.
+
+**Adaptation/replay:** Jika mengulang, saya akan langsung menanggapi kalimat “kalo beneran punya inisiatif itu” dengan bukti kesiapan, misalnya: “Gue udah tanya kating yang mau jadi narasumber, bang.”
+
+**Next practice:** Menuju tahap *Desire* dan *Action*: mengonfirmasi kesediaan narasumber, lalu kembali ke B dengan usulan waktu konkret dan peran yang jelas bagi B.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target yang sama dibawa dari Attention ke Interest sesuai urutan TAIDA |
+| Objective & State | 4 | State berubah dari problem aware menjadi solution interested |
+| Repertoire, Language & AI | 4 | Rantai fitur–manfaat–nilai dan problem–solution link eksplisit |
+| Response & Adaptation | 3 | Keraguan tersembunyi teridentifikasi, tetapi belum ditanggapi saat percakapan |
+| Agreement, Action & Relationship | 4 | Ide dan format diterima; relasi kolaboratif |
+
+**Total:** 19 / 20
