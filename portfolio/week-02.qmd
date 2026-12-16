@@ -2,7 +2,7 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Selesai"
-self_score: "16/20"
+self_score: "19/20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
@@ -111,10 +111,10 @@ Kesepakatan ini memisahkan dua hal: **tanggung jawab** (mengakui kesalahan hitun
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Dua character internal dipetakan dan dibandingkan |
-| Objective & State | 3 | State awal dan akhir jelas; bukti awal berupa laporan diri |
-| Repertoire, Language & AI | 3 | Bahasa pertanyaan vs vonis dianalisis; AI dinyatakan |
-| Response & Adaptation | 3 | Reaksi menjadi respons; strategi berubah menjadi pencatatan |
-| Agreement, Action & Relationship | 3 | Internal agreement dijalankan dan menjadi kebiasaan |
+| Person & Character | 4 | Dua character internal (“Si Panik” dan “Si Pemeriksa”) dipetakan dan dibandingkan |
+| Objective & State | 4 | State awal (kaget 6/10, tanpa catatan) dan akhir (tenang, penyebab diketahui) jelas |
+| Repertoire, Language & AI | 4 | Bahasa pertanyaan vs vonis dianalisis; batas prinsip dan penggunaan AI dinyatakan |
+| Response & Adaptation | 4 | Reaksi menjadi respons; strategi berubah dari ingatan menjadi pencatatan harian |
+| Agreement, Action & Relationship | 3 | Internal agreement dijalankan; bukti pemeriksaan awal berupa laporan diri |
 
-**Total:** 16 / 20
+**Total:** 19 / 20
