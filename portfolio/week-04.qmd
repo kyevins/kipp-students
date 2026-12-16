@@ -61,6 +61,8 @@ Tiga unsur makna yang tidak boleh hilang di versi mana pun: **(a)** web portofol
 ::: {.evidence-block}
 **Versi 1: Friend (F).** Nama dan foto disamarkan.
 
+![Screenshot asli percakapan dengan F](bukti/1797416310317_image.png){width=55%}
+
 > **Saya:** boi, ini gue mau bikin web porto sendiri. menurut lo bagusnya tampilannya gimana ya? ada preferensi ga?  
 > **F:** hhmm menurut gue ya  
 > **F:** yang simpel tapi tetep berkarakter aja sih  
@@ -69,6 +71,8 @@ Tiga unsur makna yang tidak boleh hilang di versi mana pun: **(a)** web portofol
 > **Saya:** oke paham paham. thankyou yak
 
 **Versi 2: Senior peer (K).** Nama dan foto disamarkan.
+
+![Screenshot asli percakapan dengan K](bukti/1797416319042_image.png){width=55%}
 
 > **Saya:** ce aku kan pengen bikin web ya. menurut cece bagusnya UI nya gimana? ada saran ga?  
 > **K:** halloo  
