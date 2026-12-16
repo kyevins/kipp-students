@@ -1,12 +1,14 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
@@ -18,8 +20,121 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 16 Desember 2026, pitch lewat chat.
+
+**Persons dan relationship:** Seorang kakak tingkat laki-laki yang aktif sebagai panitia acara di kampus (disebut **B**, saya panggil “Bang”). Relasi akrab, senior–junior.
+
+**Objective dan initial state:** Objective: membuat B mengakui bahwa kebingungan mahasiswa dalam membuat web portofolio adalah isu yang relevan bagi angkatan saya. Pitch ini hanya bertujuan merebut **attention** dan pengakuan relevansi, belum meminta acara atau solusi. Initial state B: tidak diketahui apakah ia memikirkan isu ini (dianggap *unaware/netral*).
+
+## Issue yang diangkat
+
+> **Sebagian besar mahasiswa di angkatan saya belum punya web portofolio dan bingung harus mulai dari isi atau tampilan, padahal pembaca portofolio paling mencari pengalaman, dan tampilan menentukan apakah mereka mau terus membaca.**
+
+**Evidence pendukung:** temuan wawancara discovery Minggu 5 dengan seorang kakak tingkat yang sudah memiliki web portofolio (pengalaman adalah hal yang dicari pertama; UI menentukan apakah pembaca bertahan), serta pengamatan bahwa saya dan banyak teman belum memiliki portofolio.
+
+## Target map
+
+| Person | Relevance | Authority | Current state | Keputusan |
+|---|---|---|---|---|
+| Teman seangkatan (beda jurusan) | Tinggi: mengalami masalah yang sama | Rendah: tidak bisa menggerakkan banyak orang | Problem aware | Bukan target awal |
+| Kakak tingkat “Ce” | Tinggi: pernah mengalami dan sudah melewati masalahnya | Rendah–sedang: bisa berbagi pengalaman | Sudah sadar (narasumber Minggu 5) | Narasumber, bukan target |
+| **Panitia acara (B, kakak tingkat)** | Sedang–tinggi: memahami kebutuhan mahasiswa | **Tinggi: dapat mengusulkan sesi sharing atau workshop** | Unaware/netral | **Target dipilih** |
+| Partner organisasi luar kampus | Sedang: relevan untuk dunia kerja | Sedang | Belum dilibatkan | Ditunda |
+
+**Alasan memilih B:** isu ini hanya akan berdampak luas jika diakui oleh orang yang mampu menjangkau banyak mahasiswa. B memiliki posisi itu sebagai panitia acara, sekaligus cukup dekat dengan saya sehingga pitch bisa disampaikan secara langsung dan santai. Teman seangkatan relevan, tetapi tidak dapat menggerakkan tindakan; Ce sudah sadar, sehingga tidak perlu diyakinkan.
+
+## Attention pitch
+
+Pitch disusun dengan pola **konteks → evidence → masalah → pertanyaan relevansi**:
+
+1. **Konteks:** saya sedang riset kecil untuk web portofolio sendiri.
+2. **Evidence:** kakak tingkat yang sudah memiliki web menyebut bahwa yang pertama dicari adalah *experience*, dan tampilan menentukan seberapa tertarik orang membaca.
+3. **Masalah:** saya dan sebagian besar teman belum punya web, dan bingung harus mulai dari isi atau tampilan.
+4. **Pertanyaan relevansi:** “Menurut lo ini relevan ga buat angkatan gue?”
+
+Pitch sengaja **tidak meminta acara atau bantuan**, agar B menilai isu secara terbuka tanpa merasa dibebani permintaan.
+
+## Evidence
+
+::: {.evidence-block}
+**Transkrip pitch (chat).** Nama disamarkan.
+
+> **Saya:** Bang, pengen nanya nih. Jadi kan gue lagi riset dikit buat web gue, web portofolio gitu. Sebelumnya gue sempet nanya ke kating yang udah lebih dulu punya web sendiri. Katanya yang pertama dicari tuh experience sama tampilan web nya yang nentuin sebarapa orang tertarik buat baca. Masalahnya nih, gue dan sebagian besar temen gue belum punya web sendiri dan bingung mau mulai dari isi atau tmapilan. Menurut lo ini relevan ga buat angkatan gue?  
+> **B:** Relevan sih, sampe kapanpun menurut gue relevan  
+> **Saya:** Menurut lo nih bang, seberapa banyak anak yang ngalamin ini?  
+> **B:** Ya kayak yang lo bilang, sebagian besar temen lo juga belum punya. Dulu pas gue seumuran lo juga sama. Tapi bagus kalo lo sadar sekarang  
+> **Saya:** Okee thankyou banyak bang
+
+**Bagian kontribusi saya:** pemetaan target, pemilihan B, penyusunan dan pengiriman pitch, serta pertanyaan lanjutan untuk mengukur state B.
+
+**Keterbatasan bukti:** evidence dalam pitch berasal dari satu narasumber dan pengamatan pribadi, belum dari data angkatan (misalnya survei). Jawaban B tentang jumlah mahasiswa yang mengalami masalah sebagian mengulang klaim saya (“kayak yang lo bilang”), sehingga belum menjadi bukti independen tentang besarnya masalah.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Response dan state assessment
+
+| Aspek | Sebelum pitch | Sesudah pitch | Evidence |
+|---|---|---|---|
+| Kesadaran isu | Unaware/netral | **Problem aware dan mengakui relevansi** | “Relevan sih, sampe kapanpun menurut gue relevan” |
+| Penilaian skala masalah | Tidak diketahui | Membenarkan bahwa sebagian besar mahasiswa belum punya | “sebagian besar temen lo juga belum punya” |
+| Keterhubungan pribadi | Tidak diketahui | **Mengaitkan dengan pengalamannya sendiri** | “Dulu pas gue seumuran lo juga sama” |
+| Sikap terhadap saya | Akrab | Akrab dan mengapresiasi | “Tapi bagus kalo lo sadar sekarang” |
+
+**Kesimpulan state:** objective tahap Attention tercapai. B tidak hanya mengakui isu relevan, tetapi menyebutnya relevan “sampai kapan pun” dan mengaitkannya dengan pengalaman pribadinya. Ini tanda bahwa isu dianggap **persisten**, bukan masalah sesaat. B belum menunjukkan minat untuk bertindak, dan memang belum diminta; itu tahap *Interest* dan *Action* berikutnya.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | B hadir sebagai **senior dan panitia acara**; saya sebagai **junior yang sedang riset**. Framing “riset dikit” memposisikan saya sebagai pihak yang membawa temuan, bukan sekadar mengeluh. |
+| Objective & state | Objective (pengakuan relevansi) tercapai; state berubah dari netral menjadi problem aware dengan keterhubungan pribadi. |
+| Repertoire & language | Bahasa santai (“Bang”, “gue/lo”) sesuai relasi. Evidence disebut dengan sumber (“kating yang udah lebih dulu punya web”), sehingga klaim tidak terdengar sebagai opini pribadi. Pertanyaan penutup bersifat terbuka dan tidak menekan. |
+| Response & adaptation | Respons pertama positif, sehingga saya lanjut ke pertanyaan pengukuran skala, bukan mengulang argumen. Adaptasi besar tidak diperlukan, tetapi juga belum teruji untuk respons negatif. |
+| Agreement / action | Kesepakatan pada tingkat pengakuan relevansi. Belum ada komitmen tindakan, sesuai tujuan tahap Attention. |
+| Relationship outcome | Relasi tetap hangat; B memberi apresiasi atas kesadaran saya. B kini menjadi kandidat target untuk tahap Interest dan Action. |
+
+## Konsep dan batas penerapannya
+
+**Target sebelum pesan.** Dalam TAIDA, tahap *Target* menentukan siapa yang perlu dijangkau sebelum memikirkan isi pesan. Target yang tepat memiliki kombinasi **relevansi** (memahami masalah) dan **otoritas** (dapat memengaruhi tindakan). Pesan yang baik kepada orang yang salah tidak menghasilkan perubahan.
+
+**Attention berarti issue diakui relevan, bukan sekadar didengar.** Tahap *Attention* berhasil ketika target menganggap masalah itu layak dipikirkan. Karena itu, pitch diukur dari respons target (“relevan”), bukan dari apakah pesan terkirim.
+
+**Mengapa evidence memperkuat attention.** Klaim yang disertai sumber, seperti temuan dari kakak tingkat yang berpengalaman, lebih sulit diabaikan daripada pendapat pribadi. Evidence mengubah pesan dari keluhan menjadi temuan.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika target memiliki pengalaman yang bersinggungan dengan isu, seperti B yang pernah mengalami masalah yang sama.
+- **Terbatas oleh kekuatan evidence.** Satu narasumber cukup untuk menarik perhatian orang yang akrab, tetapi tidak cukup untuk meyakinkan pihak yang lebih formal, misalnya pengurus himpunan yang perlu data jumlah mahasiswa terdampak sebelum mengadakan acara.
+- **Risiko pengakuan yang mudah.** Target yang akrab cenderung menyetujui. Persetujuan B kuat karena disertai pengalaman pribadinya, tetapi angka “sebagian besar” masih berasal dari saya, bukan dari pengamatannya sendiri.
+- **Attention belum berarti interest.** Mengakui masalah relevan berbeda dengan tertarik ikut menyelesaikannya. Langkah berikutnya perlu menunjukkan bentuk solusi dan manfaatnya.
+
+**Perbandingan dengan konteks lain.** Dalam **komunikasi komunitas**, misalnya mengusulkan perbaikan fasilitas kos atau organisasi, prinsip yang sama berlaku: pilih orang yang berwenang, lalu bawa bukti. Dalam **konteks profesional**, target berwenang seperti atasan biasanya membutuhkan evidence yang lebih terukur, seperti jumlah orang terdampak atau biaya masalah, dibandingkan senior yang akrab.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun target map, kerangka pitch, dan analisis konsep.
+- **Bagian dari saya:** pemilihan isu, daftar orang dalam target map, kalimat pitch yang saya sesuaikan dengan gaya bahasa saya, pengiriman pitch, dan pertanyaan lanjutan.
+- **Pemeriksaan:** transkrip disalin sesuai screenshot, termasuk salah ketik asli.
+- **Privacy:** nama target disamarkan.
+- **Yang tetap saya pelajari:** memilih target berdasarkan relevansi dan otoritas, serta mengukur keberhasilan pitch dari respons target.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** B menilai isu “relevan sampai kapan pun”, membenarkan bahwa banyak mahasiswa belum memiliki portofolio, dan mengapresiasi kesadaran saya.
+
+**Adaptation/replay:** Jika mengulang, saya akan membawa evidence yang lebih kuat, misalnya hasil polling singkat di grup angkatan tentang berapa orang yang sudah dan belum memiliki portofolio, agar skala masalah tidak hanya berupa klaim saya.
+
+**Next practice:** Membawa B dari tahap *Attention* ke *Interest*: menunjukkan bentuk solusi yang konkret, misalnya sesi sharing singkat dengan kakak tingkat yang sudah memiliki portofolio, dan mengamati apakah B tertarik terlibat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Target dipilih dari peta empat orang berdasarkan relevansi dan otoritas |
+| Objective & State | 4 | State berubah dari netral menjadi problem aware dengan keterhubungan pribadi |
+| Repertoire, Language & AI | 4 | Pitch berpola konteks–evidence–masalah–pertanyaan; sumber evidence disebut |
+| Response & Adaptation | 3 | Pertanyaan lanjutan mengukur skala; adaptasi terhadap respons negatif belum teruji |
+| Agreement, Action & Relationship | 4 | Relevansi diakui eksplisit; relasi hangat dan B siap ke tahap berikutnya |
+
+**Total:** 19 / 20
