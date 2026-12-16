@@ -1,16 +1,18 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Current dan desired state, value chain, risk, dan evidence threshold."
 categories: [TAIDA, Desire]
 ---
 
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
+
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membuat target menginginkan perubahan dengan menghubungkan kondisi sekarang dan kondisi yang diinginkan, menyusun rantai fitur–manfaat–nilai–hasil, serta menggali risiko dan ambang bukti yang dibutuhkan target.
 
 ## Evidence wajib
 
@@ -18,8 +20,145 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 - Feature–benefit–value–outcome chain.
 - Risk, evidence threshold, response, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 17 Desember 2026, dua percakapan chat berurutan.
+
+**Persons dan relationship:**
+
+- **B**: kakak tingkat dan panitia acara, target utama sejak Minggu 6. Relasi akrab, senior–junior.
+- **K**: kakak tingkat yang memiliki web portofolio (narasumber Minggu 5), dihubungi untuk memastikan kesiapan narasumber.
+
+**Objective dan initial state:** Objective: membawa B dari *Interest* ke *Desire*, yaitu menilai bahwa sesi sharing layak diadakan dan mengungkap syarat yang membuatnya yakin. Initial state: B tertarik (“good idea banget”), tetapi menyimpan keraguan tersembunyi: “kalo beneran punya inisiatif itu” (Minggu 7).
+
+## Menjawab hidden concern dengan bukti inisiatif
+
+Keraguan B di Minggu 7 bukan pada ide, melainkan pada **apakah ide itu benar-benar dijalankan**. Karena itu, sebelum kembali ke B, saya lebih dulu memastikan narasumber bersedia. Dengan begitu, pitch Desire dibuka dengan **bukti tindakan**, bukan janji.
+
+## Current state dan desired state
+
+| | Current state | Desired state |
+|---|---|---|
+| **Mahasiswa angkatan** | Sebagian besar belum punya portofolio dan bingung mulai dari isi atau tampilan | Setelah sesi, minimal punya **draf bagian pengalaman dan proyek** |
+| **Kesiapan acara** | Masih ide | Narasumber **sudah bersedia**; format santai dan fleksibel disetujui |
+| **B** | Tertarik tetapi ragu apakah inisiatif ini serius | Menilai acara **worth it** dan tahu syarat yang membuatnya yakin |
+
+## Feature → benefit → value → outcome
+
+| Lapisan | Isi |
+|---|---|
+| **Feature** | Sesi sharing 30–45 menit, online, bersama kakak tingkat yang sudah punya web portofolio |
+| **Benefit** | Peserta belajar langsung dari pengalaman nyata dan praktik menyusun isi portofolio |
+| **Value** | Belajar **gratis** dari orang berpengalaman, bukan dari tebak-tebakan sendiri |
+| **Outcome** | Peserta pulang dengan **draf pengalaman dan proyek** yang bisa langsung dikembangkan menjadi web portofolio |
+
+B sendiri menyebut lapisan *value* ini: “kalo bisa belajar free dari orang yang udah berpengalaman ya why not kan”.
+
+## Evidence
+
+::: {.evidence-block}
+**Percakapan 1: memastikan narasumber (chat dengan K).** Nama disamarkan.
+
+> **Saya:** ce, mau nanya dong. kalo misalnya aku mau bikin sesi sharing santai 30–45 menit online, soal bikin web portofolio buat anak-anak angkatan aku, cece mau ga jadi narasumbernya? waktunya fleksibel kok ce  
+> **K:** mauu kok  
+> **K:** aman aja kalo nyantai dan fleksibel
+
+**Percakapan 2: pitch Desire (chat dengan B).** Nama disamarkan.
+
+> **Saya:** Bang, soal yang kemarin, gue udah tanya kating yang punya web porto, dan dia bersedia buat jadi narsum. Jadi bukan cuma wacana. Kondisinya sekarang kan mostly anak-anak masih bingung dan belum punya porto sama sekali. Targetnya abis sesi, minimal mereka udah punya draf bagian pengalaman bagian proyek. Menurut lo, kalo hasilnya kayak gitu, worth ga buat diadain?  
+> **B:** worth it lah  
+> **B:** kalo bisa belajar free dari orang yang udah berpengalaman ya why not kan  
+> **Saya:** Kalo menurut lo, apa risiko terbesarnya bang? Terus apa yang harus ada dulu supaya lo yakin acara ini bakal jalan, misalnya jumlah peminat atau tanggalnya?  
+> **B:** hhmm kalo mau lebih meyakinkan dan lebih terkonsep, coba lo buka analisis kondisi angkatan lo. entah itu survey atau polling aja  
+> **Saya:** i see, gue juga kepikiran gitu sih bang  
+> **B:** yaudah tinggal lo susun aja
+
+**Bagian kontribusi saya:** menghubungi narasumber lebih dulu sebagai jawaban atas keraguan B, menyusun pitch current–desired state, serta menanyakan risiko dan ambang bukti.
+
+**Keterbatasan bukti:** kesediaan narasumber dan penilaian “worth it” masih berupa pernyataan verbal. Klaim “mostly anak-anak belum punya porto” belum didukung data angkatan; inilah yang diminta B sebagai ambang bukti.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Risk dan evidence threshold
+
+| Aspek | Temuan |
+|---|---|
+| **Risiko utama (tersirat)** | Acara berjalan tanpa konsep dan tanpa kepastian kebutuhan peserta. B tidak menyebut risiko secara eksplisit, tetapi permintaannya agar acara “lebih meyakinkan dan lebih terkonsep” menunjukkan bahwa risiko yang ia lihat adalah **acara berdasarkan asumsi**. |
+| **Evidence threshold** | **Analisis kondisi angkatan**, berupa survey atau polling. B akan lebih yakin jika ada data, bukan hanya klaim “sebagian besar belum punya portofolio”. |
+| **Perubahan peran** | B menyerahkan penyusunan kepada saya: “yaudah tinggal lo susun aja”. Ini menunjukkan B mendukung, tetapi menempatkan saya sebagai pemilik inisiatif. |
+
+## Response dan state assessment
+
+| Aspek | Sebelum (Minggu 7) | Sesudah | Evidence |
+|---|---|---|---|
+| Penilaian kelayakan | Tertarik, bersyarat | **Worth it** | “worth it lah” |
+| Hidden concern | Ragu apakah inisiatif serius | Tidak diulang setelah bukti narasumber | Pitch dibuka dengan kesediaan K; B tidak lagi mempertanyakan keseriusan |
+| Syarat keyakinan | Tidak diketahui | **Jelas: data kondisi angkatan** | “coba lo buka analisis kondisi angkatan lo… survey atau polling” |
+| Peran B | Pemberi pendapat | Pendukung yang mendelegasikan | “yaudah tinggal lo susun aja” |
+
+**Kesimpulan state:** B berada di tahap **Desire**: ia menilai hasil yang dijanjikan layak dikejar dan menyebutkan bukti spesifik yang akan membuatnya yakin. Langkah berikutnya, tahap *Action*, adalah memenuhi ambang bukti itu dengan polling nyata.
+
+## Adaptation
+
+| Respons | Adaptasi |
+|---|---|
+| Keraguan B di Minggu 7 tentang inisiatif | Saya **mengubah urutan**: menghubungi narasumber lebih dulu, lalu membuka pitch dengan bukti kesediaannya. |
+| B meminta survey atau polling | Saya menyetujui arah itu dan menjadikannya tugas berikutnya. |
+| Kekurangan | Saya hanya menjawab “gue juga kepikiran gitu” tanpa langsung menawarkan rencana konkret, misalnya isi pertanyaan polling dan tenggatnya. Respons yang lebih kuat adalah langsung mengusulkan rencana, sehingga B melihat inisiatif dalam bentuk tindakan, bukan persetujuan. |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | B tampil sebagai **mentor yang realistis**: mendukung, tetapi menuntut konsep. K tampil sebagai **narasumber yang suportif**. Saya bergeser dari pengusul ide menjadi **pemilik inisiatif**. |
+| Objective & state | Objective Desire tercapai: B menilai acara worth it dan menyebut syarat keyakinannya. |
+| Repertoire & language | Pitch memakai kontras current vs desired state (“mostly anak-anak masih bingung” → “minimal udah punya draf”) dan kalimat penegas “Jadi bukan cuma wacana” yang langsung menjawab keraguan tersembunyi B. |
+| Response & adaptation | Urutan komunikasi diubah berdasarkan keraguan di minggu sebelumnya; risiko dan ambang bukti ditanyakan secara eksplisit. |
+| Agreement / action | Disepakati bahwa langkah berikutnya adalah polling atau survey kondisi angkatan, disusun oleh saya. |
+| Relationship outcome | Relasi dengan B menguat menjadi kolaborasi; K bersedia terlibat sebagai narasumber. |
+
+## Konsep dan batas penerapannya
+
+**Desire bergantung pada jarak antara kondisi sekarang dan kondisi yang diinginkan.** Target menginginkan perubahan ketika ia melihat jarak itu dengan jelas dan percaya bahwa solusi dapat menutupnya. Karena itu, pitch Desire menyebut kondisi sekarang secara spesifik (“bingung dan belum punya porto”) dan hasil yang terukur (“draf bagian pengalaman dan proyek”).
+
+**Rantai feature–benefit–value–outcome.** Fitur menarik perhatian, tetapi keputusan diambil berdasarkan nilai dan hasil. B merespons pada level nilai (“belajar free dari orang yang berpengalaman”), bukan pada fitur seperti durasi atau format online.
+
+**Evidence threshold.** Setiap target memiliki ambang bukti, yaitu jenis dan jumlah bukti yang membuatnya cukup yakin untuk bergerak. Menanyakan ambang ini secara langsung lebih efisien daripada menebak. Untuk B, ambangnya adalah **data kondisi angkatan**.
+
+**Menjawab hidden concern dengan tindakan.** Keraguan tentang keseriusan tidak dapat dijawab dengan kata-kata seperti “saya serius”, tetapi dengan bukti tindakan, seperti narasumber yang sudah bersedia.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika target sudah tertarik (Interest tercapai). Membahas risiko dan ambang bukti terlalu awal dapat membuat target merasa didesak.
+- **Terbatas oleh target yang akrab.** B dengan mudah mengatakan “worth it”; target yang lebih formal mungkin menuntut proposal tertulis sebelum menilai.
+- **Risiko yang tidak diucapkan.** B tidak menyebut risiko secara eksplisit. Risiko harus disimpulkan dari permintaannya, dan kesimpulan ini perlu dikonfirmasi ulang saat tahap Action.
+- **Desire belum berarti komitmen.** “Worth it” dan “tinggal lo susun aja” belum berarti B akan terlibat sebagai pelaksana. Peran B perlu disepakati secara eksplisit di tahap berikutnya.
+
+**Perbandingan dengan konteks lain.** Dalam **komunikasi profesional**, misalnya mengusulkan proyek kepada atasan, ambang bukti biasanya berupa data biaya, waktu, dan dampak. Dalam **komunitas mahasiswa**, ambang bukti lebih sederhana, seperti jumlah peminat, tetapi fungsinya sama: mengubah klaim menjadi dasar keputusan.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun kerangka pesan, pertanyaan risiko dan ambang bukti, serta analisis konsep.
+- **Bagian dari saya:** keputusan menghubungi narasumber lebih dulu, pengiriman pesan dengan penyesuaian bahasa saya sendiri, dan respons dalam percakapan.
+- **Pemeriksaan:** transkrip disalin sesuai screenshot; tidak ada respons yang ditambahkan.
+- **Privacy:** nama narasumber dan target disamarkan.
+- **Yang tetap saya pelajari:** keraguan tentang keseriusan dijawab dengan bukti tindakan, dan ambang bukti target sebaiknya ditanyakan langsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** B menilai acara “worth it” dan menyarankan analisis kondisi angkatan melalui survey atau polling agar acara lebih meyakinkan dan terkonsep. K bersedia menjadi narasumber.
+
+**Adaptation/replay:** Jika mengulang, saya akan langsung menanggapi saran polling dengan rencana konkret: pertanyaan polling, grup tujuan, dan tenggat hasilnya.
+
+**Next practice:** Tahap *Action*: membuat polling kondisi angkatan, lalu kembali ke B dan K dengan hasilnya untuk menyepakati waktu, pemilik tugas, dan tenggat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran B, K, dan saya berkembang jelas dari pengusul menjadi pemilik inisiatif |
+| Objective & State | 4 | Current dan desired state eksplisit; B menilai acara worth it |
+| Repertoire, Language & AI | 4 | Rantai feature–benefit–value–outcome; “bukan cuma wacana” menjawab hidden concern |
+| Response & Adaptation | 4 | Urutan komunikasi diubah berdasarkan keraguan minggu sebelumnya |
+| Agreement, Action & Relationship | 3 | Langkah berikutnya disepakati, tetapi belum ada rencana konkret dan tenggat |
+
+**Total:** 19 / 20
