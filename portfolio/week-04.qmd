@@ -1,16 +1,18 @@
 ---
 title: "Five-Language Translation Portfolio"
 week: 4
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Satu meaning untuk lima person atau character."
+description: "Evidence satu pesan yang diterjemahkan ke lima target tanpa distorsi makna."
 categories: [Fondasi, Language]
 ---
 
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
+
 ## Kompetensi target
 
-Mengadaptasi repertoire dan language tanpa mengubah core meaning.
+Menyampaikan satu makna yang sama kepada lima target berbeda dengan memilih language dan repertoire yang sesuai, tanpa mendistorsi pesan inti.
 
 ## Evidence wajib
 
@@ -18,8 +20,122 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 - Alasan perubahan language dan repertoire.
 - Feedback understanding dari sedikitnya satu target.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 16 Desember 2026. Versi 1 dan 2 dikirim lewat chat dan dibalas pada hari yang sama. Versi 3–5 disusun sebagai rancangan untuk target yang belum dihubungi.
+
+**Persons dan relationship:** (1) seorang teman sebaya (disebut **F**); (2) seorang kakak tingkat yang biasa saya panggil “Ce” (disebut **K**). Nama disamarkan.
+
+**Objective dan initial state:** Saya sedang merencanakan web portofolio pribadi dan belum menentukan arah tampilannya. Objective: memperoleh masukan tentang UI portofolio yang baik, dan memastikan setiap target menangkap permintaan yang sama.
+
+## Pesan inti (makna yang dijaga)
+
+> **“Saya sedang membuat web portofolio pribadi dan meminta masukan tentang tampilan (UI) yang paling baik.”**
+
+Tiga unsur makna yang tidak boleh hilang di versi mana pun: **(a)** web portofolio milik saya sendiri, **(b)** sedang dalam tahap perencanaan, **(c)** saya meminta masukan tentang tampilan.
+
+## Lima versi
+
+| Target | Versi pesan | Status |
+|---|---|---|
+| **1. Friend** (F, teman sebaya) | “boi, ini gue mau bikin web porto sendiri. menurut lo bagusnya tampilannya gimana ya? ada preferensi ga?” | Dikirim, dibalas |
+| **2. Technical / senior peer** (K, kakak tingkat) | “ce aku kan pengen bikin web ya. menurut cece bagusnya UI nya gimana? ada saran ga?” | Dikirim, dibalas |
+| **3. Manager** (dosen atau atasan) | “Selamat sore, Pak/Bu. Saya sedang menyusun web portofolio untuk menampilkan proyek-proyek saya. Bolehkah saya meminta masukan singkat mengenai tampilan atau bagian yang menurut Bapak/Ibu paling penting ditonjolkan? Terima kasih.” | Rancangan |
+| **4. Customer** (perekrut atau calon klien yang akan membuka portofolio) | “Saya sedang membuat web portofolio agar Anda dapat melihat proyek saya dengan cepat. Informasi apa yang paling ingin Anda temukan pertama kali saat membuka portofolio seseorang?” | Rancangan |
+| **5. Public** (unggahan media sosial) | “Lagi bikin web portofolio pertamaku! Kalian lebih suka portofolio yang simpel dan minimalis, atau yang penuh warna dan interaktif? Bagikan contoh favorit kalian ya.” | Rancangan |
+
+## Alasan perubahan language dan repertoire
+
+| Versi | Pilihan bahasa | Alasan |
+|---|---|---|
+| Friend | Sapaan “boi”, “gue/lo”, “porto”, pertanyaan terbuka “ada preferensi ga?” | Relasi setara dan akrab; bahasa santai menurunkan jarak dan mengundang pendapat spontan. Kata “preferensi” mengajak F menilai dari selera pribadi. |
+| Senior peer | Sapaan “ce/cece”, “aku”, istilah **UI**, permintaan “ada saran ga?” | Masih akrab, tetapi ada jenjang senioritas. Kata “saran” menempatkan K sebagai pihak yang lebih berpengalaman; istilah UI dipakai karena K dianggap memahaminya. |
+| Manager | Salam formal, “Bapak/Ibu”, kalimat lengkap, permintaan dibatasi (“masukan singkat”), ucapan terima kasih | Relasi berjenjang dan waktu target terbatas. Permintaan dibuat sempit dan sopan agar mudah dijawab, dan fokus pada **apa yang perlu ditonjolkan**, karena itu yang paling relevan bagi penilai karya. |
+| Customer | Sudut pandang manfaat untuk target (“agar Anda dapat…”), pertanyaan tentang kebutuhan mereka | Target adalah pengguna portofolio. Pertanyaannya dibalik dari “tampilan apa yang bagus” menjadi “informasi apa yang Anda cari”, karena UI yang baik bagi pengguna adalah yang menjawab kebutuhannya. |
+| Public | Kalimat pendek, nada antusias, pilihan biner (“simpel atau interaktif?”), ajakan berbagi | Khalayak luas tidak saling kenal dan cepat menggulir layar. Pilihan biner menurunkan usaha untuk menjawab dan meningkatkan partisipasi. |
+
+**Pemeriksaan distorsi makna.** Kelima versi tetap memuat unsur (a), (b), dan (c). Yang berubah adalah **sapaan, tingkat formalitas, istilah, dan bentuk pertanyaan**, bukan permintaannya. Satu pergeseran yang disengaja ada pada versi Customer: permintaan masukan tentang tampilan diterjemahkan menjadi pertanyaan tentang kebutuhan informasi. Ini tetap setia pada makna karena kebutuhan informasi itulah yang menentukan tampilan.
+
+## Evidence
+
+::: {.evidence-block}
+**Versi 1: Friend (F).** Nama dan foto disamarkan.
+
+> **Saya:** boi, ini gue mau bikin web porto sendiri. menurut lo bagusnya tampilannya gimana ya? ada preferensi ga?  
+> **F:** hhmm menurut gue ya  
+> **F:** yang simpel tapi tetep berkarakter aja sih  
+> **Saya:** oke paham paham. menurut lo nih kalo yang berkarakter, berarti harus yang iconic ya  
+> **F:** iyess, yang menggambarkan diri lo gitu  
+> **Saya:** oke paham paham. thankyou yak
+
+**Versi 2: Senior peer (K).** Nama dan foto disamarkan.
+
+> **Saya:** ce aku kan pengen bikin web ya. menurut cece bagusnya UI nya gimana? ada saran ga?  
+> **K:** halloo  
+> **K:** menurut cece yang penting menggambarkan kamu aja sih. kalo yang cece liat ya, kamu cocok yang simpel2 gitu, tapi tetep ada something that iconic for you  
+> **Saya:** berarti emang yang membuat orang tau bahwa itu memang web aku ya ce  
+> **K:** betul banget, ih pinter deh kamu  
+> **Saya:** hehe, makasihh ce
+
+**Bukti pemahaman (feedback understanding).** Pada kedua percakapan, saya memeriksa pemahaman dengan **parafrase**: “berarti harus yang iconic ya” dan “berarti emang yang membuat orang tau bahwa itu memang web aku ya”. Kedua target mengonfirmasi (“iyess”, “betul banget”). Ini menunjukkan bahwa (1) kedua target menangkap permintaan yang sama, yaitu masukan tentang tampilan web portofolio saya, dan (2) saya menangkap jawaban mereka dengan benar.
+
+**Bagian kontribusi saya:** penyusunan kelima versi, pengiriman versi 1 dan 2, serta pemeriksaan pemahaman melalui parafrase.
+
+**Keterbatasan bukti:** hanya versi 1 dan 2 yang diuji pada target nyata. Versi 3–5 adalah rancangan, sehingga efektivitasnya belum terbukti.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya tampil sebagai **teman sebaya** di hadapan F dan sebagai **adik tingkat** di hadapan K. Perbedaan character ini terlihat dari sapaan (“boi” vs “ce”) dan kata ganti (“gue” vs “aku”). |
+| Objective & state | Objective: mendapat arah UI. State awal: belum punya arah. State akhir: memiliki prinsip desain yang jelas, yaitu **simpel tetapi berkarakter dan menggambarkan diri saya**. |
+| Repertoire & language | Ke F saya meminta **preferensi** (selera); ke K saya meminta **saran** (pengalaman). Perbedaan kata kerja ini membuat jawaban K lebih personal dan berbasis pengamatan (“kalo yang cece liat ya, kamu cocok…”). |
+| Response & adaptation | Saya tidak berhenti pada jawaban pertama. Saya memparafrasekan jawaban untuk menguji pemahaman, dan parafrase saya disesuaikan dengan bahasa masing-masing target (“iconic ya” vs “orang tau bahwa itu memang web aku”). |
+| Agreement / action | Kedua target sepakat pada prinsip yang sama. Prinsip ini menjadi keputusan desain saya berikutnya: tampilan simpel dengan satu elemen khas yang mewakili diri saya. |
+| Relationship outcome | Interaksi berakhir hangat (“thankyou yak”, “makasihh ce”); K bahkan memberi apresiasi (“ih pinter deh kamu”). Relasi tetap terjaga sesuai jenjangnya. |
+
+## Konsep dan batas penerapannya
+
+**Satu makna, banyak bahasa.** Pesan yang sama dapat diterima berbeda tergantung **relasi, jenjang, pengetahuan, dan kebutuhan** penerimanya. Menyesuaikan language bukan berarti mengubah isi, melainkan memilih bentuk yang membuat isi itu paling mudah diterima.
+
+**Mengapa prinsip ini bekerja.** Penerima memproses pesan melalui “bingkai” relasinya dengan pengirim. Bahasa santai kepada atasan dapat terbaca tidak sopan, sedangkan bahasa formal kepada teman dapat terbaca berjarak. Ketika bingkai sesuai, perhatian penerima tercurah pada isi, bukan pada kejanggalan cara penyampaian.
+
+**Parafrase sebagai alat cek distorsi.** Distorsi tidak hanya terjadi saat mengirim, tetapi juga saat menerima. Parafrase menutup kedua sisi: penerima mengonfirmasi bahwa ia dipahami, dan pengirim memastikan ia menangkap jawaban dengan benar.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika relasi dan latar target cukup dikenali, seperti F dan K.
+- **Terbatas** pada target yang **tidak dikenal**, misalnya publik. Penyesuaian hanya bisa didasarkan pada dugaan umum, sehingga risiko salah bingkai lebih besar.
+- **Risiko berlebihan:** penyesuaian yang terlalu jauh dapat menggeser makna. Contohnya, versi publik yang hanya bertanya “simpel atau interaktif?” bisa menyempitkan permintaan menjadi soal gaya, bukan masukan menyeluruh. Karena itu, unsur makna (a)–(c) perlu diperiksa di setiap versi.
+- **Batas temuan:** dua target sama-sama dekat dengan saya, sehingga jawaban mereka (“menggambarkan diri lo”) bisa dipengaruhi pengenalan pribadi. Perekrut yang tidak mengenal saya mungkin lebih mementingkan kejelasan proyek daripada karakter.
+
+**Perbandingan dengan konteks lain.** Dalam **komunikasi publik**, misalnya pengumuman organisasi, prinsip yang sama berlaku: satu informasi resmi dapat dibuat dalam versi poster, caption media sosial, dan surat formal, dengan isi inti yang wajib identik. Dalam **komunikasi teknis**, sebaliknya, penyederhanaan untuk publik harus berhati-hati agar tidak menghilangkan syarat penting.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun rancangan versi 3–5, tabel alasan perubahan bahasa, dan analisis konsep.
+- **Bagian dari saya:** pesan inti, kalimat versi 1 dan 2 yang saya tulis dan kirim sendiri, parafrase dalam percakapan, serta balasan target.
+- **Pemeriksaan:** saya memastikan kutipan percakapan sesuai screenshot dan unsur makna (a)–(c) ada di setiap versi.
+- **Privacy:** nama dan foto target disamarkan.
+- **Yang tetap saya pelajari:** cara menyesuaikan sapaan dan kata kerja permintaan dengan relasi, serta parafrase sebagai pemeriksa pemahaman.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** F: “yang simpel tapi tetep berkarakter”, “yang menggambarkan diri lo”. K: “yang penting menggambarkan kamu”, “simpel2 gitu, tapi tetep ada something that iconic for you”.
+
+**Adaptation/replay:** Jawaban kedua target konvergen, sehingga saya menetapkan prinsip desain: **simpel dengan satu elemen ikonik pribadi**. Untuk menguji batas temuan, versi 4 (Customer) akan saya kirim ke target yang tidak mengenal saya secara pribadi.
+
+**Next practice:** Mengirim versi Manager dan Customer ke target nyata dan membandingkan apakah mereka juga menekankan karakter, atau justru kejelasan proyek.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Character teman sebaya vs adik tingkat terlihat dari sapaan dan kata ganti |
+| Objective & State | 4 | Dari belum ada arah menjadi prinsip desain yang dikonfirmasi dua target |
+| Repertoire, Language & AI | 4 | Lima versi dengan alasan; pemeriksaan distorsi makna; AI dinyatakan |
+| Response & Adaptation | 4 | Parafrase disesuaikan dengan bahasa tiap target dan dikonfirmasi |
+| Agreement, Action & Relationship | 3 | Kesepakatan prinsip tercapai; versi 3–5 belum diuji pada target nyata |
+
+**Total:** 19 / 20
