@@ -1,16 +1,18 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
-categories: [Professional, Discovery]
+description: "Evidence discovery kebutuhan sebelum menawarkan solusi."
+categories: [Publik, Discovery]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
+Menggali masalah, dampak, dan batasan dari sudut pandang partner sebelum menawarkan solusi, lalu merumuskan problem statement bersama yang dikonfirmasi partner.
 
 ## Evidence wajib
 
@@ -18,8 +20,130 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 - Transcript/paraphrase serta problem impact dan constraint.
 - Shared problem statement yang dikonfirmasi partner.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 16 Desember 2026, wawancara lewat chat.
+
+**Persons dan relationship:** Saya dan seorang kakak tingkat (disebut **K**), dua tingkat di atas saya, yang pernah membuat web portofolio sendiri. Relasi: akrab, dengan jenjang senioritas; saya memanggilnya “Ce”.
+
+**Objective dan initial state:** Saya sedang merencanakan web portofolio. Objective wawancara: memahami **masalah yang biasa muncul** saat membuat portofolio dan **apa yang dicari pembacanya**, sebelum saya memutuskan desain. State awal: saya sudah punya dugaan tentang isi yang penting, tetapi belum mengujinya.
+
+## Initial assumption
+
+> “Menurutku hal paling penting untuk portofolioku adalah deskripsi singkat diriku, pengalamanku, projek yang pernah kukerjakan, dan tools yang kugunakan.”
+
+Dugaan ini berangkat dari **sudut pandang pembuat**: daftar isi yang ingin saya tampilkan. Dugaan ini belum memperhitungkan urutan kerja, bagian yang paling sulit, dan apa yang membuat pembaca bertahan.
+
+## Pertanyaan discovery
+
+| No. | Fokus | Pertanyaan yang diajukan |
+|---|---|---|
+| 1 | Pengalaman | “ce mau nanya lagi. dulu pas cece bikin porto tuh gimana?” |
+| 2 | Masalah | “paling susah di bagian apa ce?” |
+| 3 | Dampak | “kalo UI nya ga maksimal, efeknya apa ce? Kayak ga dilirik kah?” |
+| 4 | Kebutuhan pembaca | “biasanya yang dicari pertama sama orang yang liat tuh apa sih ce” |
+| 5 | Batasan | “biasanya lama ga sih ce baca porto? atau kadang bisa males baca juga?” |
+| 6 | Konfirmasi | “i see... berarti intinya tentuin isi dulu. tapi UI juga penting karena itu yang bikin orang stay ya?” |
+
+## Evidence
+
+::: {.evidence-block}
+**Transkrip wawancara (chat).** Nama dan foto disamarkan.
+
+> **Saya:** ce mau nanya lagi. dulu pas cece bikin porto tuh gimana?  
+> **K:** tentuin dulu mau diisi apa webnya. abis itu baru mulai mikirin UI nya  
+> **Saya:** paling susah di bagian apa ce?  
+> **K:** jujur di UI juga sih, sama kayak kamu  
+> **Saya:** kalo UI nya ga maksimal, efeknya apa ce? Kayak ga dilirik kah?  
+> **K:** iya itu salah satunya. nanti orang yang baca pun juga ga interest  
+> **Saya:** biasanya yang dicari pertama sama orang yang liat tuh apa sih ce  
+> **K:** yang utama pasti pengalaman, trus proyek proyek juga buat penunjang  
+> **Saya:** biasanya lama ga sih ce baca porto? atau kadang bisa males baca juga?  
+> **K:** semakin bagus, semakin bikin tertarik, makin lama bisa bacanya  
+> **Saya:** i see... berarti intinya tentuin isi dulu. tapi UI juga penting karena itu yang bikin orang stay ya?  
+> **K:** pinter banget kamu. iyess gitu, kalo ada apa apa tanya cece lagi aja yaa  
+> **Saya:** okee thankyouu ce
+
+**Bagian kontribusi saya:** merumuskan dugaan awal, menyusun dan mengajukan pertanyaan, serta merangkum problem statement untuk dikonfirmasi.
+
+**Keterbatasan bukti:** hanya satu partner, yang juga mengenal saya secara pribadi. Temuannya belum mewakili perekrut profesional yang tidak mengenal saya.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Problem, impact, dan constraint
+
+| Unsur | Temuan dari partner |
+|---|---|
+| **Problem** | Bagian tersulit saat membuat portofolio adalah **UI**, bukan isi. Masalah ini dialami partner dan juga saya. |
+| **Proses yang dianjurkan** | **Tentukan isi dulu, baru UI.** Urutan ini mencegah desain dibuat sebelum tahu apa yang akan ditampilkan. |
+| **Impact** | UI yang tidak maksimal membuat portofolio **tidak dilirik** dan pembaca **tidak tertarik**. |
+| **Kebutuhan pembaca** | Yang dicari pertama adalah **pengalaman**; **proyek** menjadi penunjang. |
+| **Constraint** | Lama membaca **tidak tetap**: tergantung kualitas. Semakin menarik tampilannya, semakin lama orang bertahan membaca. |
+
+## Shared problem statement
+
+> **“Isi portofolio perlu ditentukan lebih dulu, dengan pengalaman sebagai bagian utama dan proyek sebagai penunjang. Setelah itu, UI menjadi penentu apakah pembaca tertarik dan bertahan membaca.”**
+
+**Konfirmasi partner:** “iyess gitu”.
+
+## Dugaan awal vs temuan
+
+| Dugaan awal | Temuan | Koreksi |
+|---|---|---|
+| Empat isi setara: deskripsi diri, pengalaman, proyek, tools | Pengalaman adalah yang utama; proyek penunjang; tools tidak disebut | Isi perlu **diprioritaskan**, bukan hanya didaftar |
+| Fokus pada **apa** yang ditampilkan | Masalah terbesar justru **bagaimana** menampilkannya (UI) | UI bukan hiasan, melainkan penentu perhatian pembaca |
+| Tidak memikirkan urutan kerja | Isi dulu, baru UI | Rencana kerja saya diubah mengikuti urutan ini |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya mengambil character **penanya yang belajar**, bukan character yang sudah punya jawaban. K diposisikan sebagai pihak yang berpengalaman. |
+| Objective & state | Objective tercapai: dari dugaan yang belum teruji menjadi problem statement yang dikonfirmasi. State saya berubah dari “daftar isi” menjadi “prioritas isi dan urutan kerja”. |
+| Repertoire & language | Pertanyaan bergerak dari pengalaman, masalah, dampak, kebutuhan pembaca, ke batasan. Bahasa tetap santai dan sopan sesuai relasi dengan kakak tingkat. |
+| Response & adaptation | Saya tidak menawarkan solusi selama wawancara dan menutup dengan rangkuman untuk dikonfirmasi. Kelemahan: pertanyaan dampak (“Kayak ga dilirik kah?”) bersifat **menggiring**, karena sudah menyodorkan jawaban. |
+| Agreement / action | Problem statement disetujui K. Tindak lanjut: saya menyusun daftar isi berprioritas sebelum mendesain UI. |
+| Relationship outcome | K menawarkan bantuan lanjutan (“kalo ada apa apa tanya cece lagi aja yaa”). Relasi menguat dan pintu konsultasi tetap terbuka. |
+
+## Konsep dan batas penerapannya
+
+**Discovery sebelum solusi.** Discovery adalah tahap memahami kebutuhan, masalah, dampak, dan batasan dari sudut pandang orang lain sebelum menawarkan apa pun. Tanpa discovery, solusi dibangun di atas dugaan pembuatnya sendiri, seperti daftar isi awal saya.
+
+**Mengapa prinsip ini bekerja.** Pertanyaan terbuka memberi ruang bagi partner untuk menyebut hal yang tidak terpikir oleh penanya, misalnya urutan “isi dulu, baru UI”. Rangkuman di akhir menguji apakah pemahaman penanya sama dengan maksud partner, sehingga problem statement benar-benar milik bersama.
+
+**Pertanyaan terbuka vs menggiring.** Pertanyaan “efeknya apa ce?” sudah terbuka, tetapi tambahan “Kayak ga dilirik kah?” menyodorkan jawaban. Partner memang menambahkan dampak lain (“ga interest”), tetapi jawaban pertamanya mengikuti tawaran saya. Versi yang lebih baik: “Kalau UI-nya kurang, apa yang biasanya terjadi?”
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika masalah belum jelas dan partner punya pengalaman relevan.
+- **Terbatas** ketika partner **tidak mewakili pengguna akhir**. K pernah membuat portofolio, tetapi bukan perekrut. Untuk keputusan desain akhir, discovery perlu dilengkapi dengan pembaca sungguhan.
+- **Risiko:** satu narasumber yang dekat cenderung memberi jawaban yang mendukung dan sopan. Konfirmasi “iyess gitu” menunjukkan kesepahaman, tetapi belum membuktikan bahwa rumusan itu benar untuk semua pembaca.
+
+**Perbandingan dengan konteks lain.** Dalam **proyek tim** seperti UAS KIPP, discovery yang sama diperlukan sebelum membuat artefak: siapa penggunanya, apa kesulitannya, dan bagaimana mengukur keberhasilan. Dalam **layanan pelanggan**, discovery juga mencegah penjual langsung menawarkan produk sebelum memahami masalah pembeli.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun daftar pertanyaan discovery, struktur laporan, dan analisis konsep.
+- **Bagian dari saya:** dugaan awal, pengiriman dan penyesuaian kalimat pertanyaan dengan gaya saya sendiri, rangkuman konfirmasi, dan percakapan dengan K.
+- **Pemeriksaan:** kutipan transkrip dicocokkan dengan screenshot.
+- **Privacy:** nama dan foto K disamarkan.
+- **Yang tetap saya pelajari:** perbedaan pertanyaan terbuka dan menggiring, serta pentingnya memisahkan dugaan pembuat dari kebutuhan pembaca.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** K mengonfirmasi rangkuman saya dan menyatakan rumusan itu tepat (“pinter banget kamu. iyess gitu”).
+
+**Adaptation/replay:** Rencana portofolio saya berubah: pengalaman diletakkan sebagai bagian utama, proyek sebagai penunjang, dan desain UI baru dikerjakan setelah isi ditetapkan.
+
+**Next practice:** Menghindari pertanyaan menggiring, dan melakukan satu wawancara tambahan dengan pembaca yang tidak mengenal saya, misalnya perekrut atau alumni, untuk menguji problem statement ini.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Character penanya yang belajar; partner diposisikan sebagai ahli |
+| Objective & State | 4 | Dari dugaan menjadi problem statement yang dikonfirmasi |
+| Repertoire, Language & AI | 3 | Urutan pertanyaan lengkap; satu pertanyaan dampak bersifat menggiring |
+| Response & Adaptation | 4 | Tidak menawarkan solusi; dugaan awal dikoreksi berdasarkan temuan |
+| Agreement, Action & Relationship | 4 | Problem statement disetujui; rencana kerja berubah; relasi terbuka |
+
+**Total:** 19 / 20
