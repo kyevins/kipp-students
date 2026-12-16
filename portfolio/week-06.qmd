@@ -61,6 +61,8 @@ Pitch sengaja **tidak meminta acara atau bantuan**, agar B menilai isu secara te
 ::: {.evidence-block}
 **Transkrip pitch (chat).** Nama disamarkan.
 
+![Screenshot asli pitch kepada B](bukti/1797419706158_image.png){width=50%}
+
 > **Saya:** Bang, pengen nanya nih. Jadi kan gue lagi riset dikit buat web gue, web portofolio gitu. Sebelumnya gue sempet nanya ke kating yang udah lebih dulu punya web sendiri. Katanya yang pertama dicari tuh experience sama tampilan web nya yang nentuin sebarapa orang tertarik buat baca. Masalahnya nih, gue dan sebagian besar temen gue belum punya web sendiri dan bingung mau mulai dari isi atau tmapilan. Menurut lo ini relevan ga buat angkatan gue?  
 > **B:** Relevan sih, sampe kapanpun menurut gue relevan  
 > **Saya:** Menurut lo nih bang, seberapa banyak anak yang ngalamin ini?  
