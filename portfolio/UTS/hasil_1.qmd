@@ -1,6 +1,6 @@
 ---
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 1 — Kasus 1: Memimpin Diri dan Terus Belajar"
+subtitle: "Sesi 1 — Kasus 1: Memimpin Diri dan Terus Belajar (sesi ulang)"
 author: "Virdhi Yastana Buma (18225005)"
 lang: id
 format:
@@ -16,266 +16,1253 @@ execute:
 |---|---|
 | Nama mahasiswa | Virdhi Yastana Buma |
 | NIM | 18225005 |
-| Kelas dan tanggal | K1; 17 Desember 2026 |
+| Kelas dan tanggal | K1; 17 Desember 2026 (malam) |
 | Nomor/judul kasus | Sesi 1; Kasus 1 — Memimpin diri dan terus belajar |
 | Nama dan ID target | Diri mahasiswa (target utama); pembanding Fajar (K1-06) |
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md (`kasus_1_18225005.zip`) |
-| Modalitas | Teks (chat); transkrip disalin langsung dari percakapan, tanpa transkripsi suara |
-| Kasus nyata/fiktif | Nyata (kebiasaan menunda pekerjaan sendiri); situasi uji ulang bersifat hipotetis dan diberi label |
-| Kelengkapan transkrip | Lengkap, dari identifikasi sampai konfirmasi |
-| Simulator | Claude (Anthropic) menjalankan peran chatbot fasilitator dan tokoh pembanding sesuai `prompt_umum.md` dan `profil_komunikan.md` paket aktif |
+| Modalitas | Teks (chat). Dua jawaban (U019, U024) dikirim sebagai lampiran teks dan disalin utuh |
+| Kasus nyata/fiktif | Nyata (kebiasaan menunda tugas sendiri); situasi uji ulang bersifat hipotetis dan diberi label |
+| Kelengkapan transkrip | Lengkap, dari identifikasi sampai konfirmasi, termasuk satu jeda di luar ujian (U008–U010) |
+| Catatan sesi | Sesi ulang Sesi 1 dengan paket yang sama; menggantikan laporan Sesi 1 sebelumnya bila diterima dosen. Simulator: Claude (Anthropic) sebagai fasilitator dan tokoh pembanding sesuai `prompt_umum.md` dan `profil_komunikan.md` |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-**Brief:** “Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja, atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar.”
+**Brief:** “Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar.”
 
-**Kemampuan yang dikembangkan:** manajemen waktu (U003).
+**Kemampuan:** manajemen waktu dan disiplin diri (U002).
 
-**Konteks dan hambatan:** rasa malas dan distraksi media sosial; mahasiswa sering sudah tahu kapan harus mulai, tetapi tetap tidak memulai (U004). Titik awal: 3 dari 10 rencana dimulai tepat waktu; sebelum menunda, mahasiswa biasanya berbaring atau mengobrol dengan teman (U005).
+**Konteks:** sulit membagi waktu antara kuliah, tugas, belajar mandiri, organisasi, dan istirahat; tugas sering dikerjakan mendekati tenggat (U002). Episode nyata: menunda tugas pemrograman dengan kalimat “Nanti saja dikerjakan, masih ada banyak waktu. Saya bisa mengerjakannya besok ketika pikiran lebih segar.” (U004).
 
-**Respons akhir yang diharapkan dan indikator:** setelah tahu kapan harus mulai, mahasiswa benar-benar mulai sesuai rencana (U004). Pada uji ulang, indikator dipertajam menjadi: paling lambat mulai mengerjakan pukul 20.00 untuk rencana pukul 19.00 (U024).
+**Respons akhir yang diharapkan dan indikator:** memulai tugas tanpa menunggu tenggat, menyelesaikan minimal satu bagian per sesi belajar, mengurangi membuka media sosial saat belajar, dan menyelesaikan tugas tepat waktu tanpa terburu-buru (U013); diperiksa melalui evaluasi mingguan (U013, U025).
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: dapat mulai ketika kondisi mendukung. Kelemahan: rasa malas, distraksi media sosial. Peluang: terdorong ketika melihat orang lain mulai bekerja. Ancaman: kelelahan dan ajakan teman | U004, U005, U006, U007 | Sementara (laporan diri) |
-| Attitude | Menyadari pentingnya tugas, tetapi keputusan mulai bergantung pada mood | U006 | Sementara |
-| Knowledge | Menganggap kesadaran akan konsekuensi sebagai kunci utama | U008 | Sementara; kemudian dikoreksi (U011) |
-| Skill | Sudah dapat menentukan kapan harus mulai; belum konsisten memulai | U004, U005 | Sementara |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; jarang terpengaruh dorongan langsung, terdorong oleh lingkungan yang sedang bekerja | U007 | Laporan diri |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa dengan tugas kuliah hampir setiap hari; lingkungan pertemanan sering mengajak mengobrol | U005, U013 | Sementara |
+| SWOT subjektif | S: ingin berkembang, adaptif, sadar kekurangan. W: sering menunda, mudah terdistraksi, belum konsisten. O: aplikasi produktivitas, teman suportif. T: jadwal kuliah dan organisasi padat, tenggat berdekatan, media sosial, kelelahan | U003 | Sementara (laporan diri) |
+| Attitude | Motivasi ada, tetapi sulit melawan rasa malas pada tugas yang menuntut konsentrasi | U003 | Sementara |
+| Knowledge | Memahami manajemen waktu sebagai prioritas, estimasi waktu, dan komitmen; menunda menambah beban pikiran | U003 | Sementara |
+| Skill | Terbiasa memakai kalender digital, to-do list, dan pengingat, tetapi belum maksimal | U003 | Sementara |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | — | — |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa yang juga aktif organisasi; lingkungan pertemanan yang suportif sekaligus sumber distraksi (mengobrol) | U002, U003, U004 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-Target utama Kasus 1 adalah diri mahasiswa. Rencana awal mahasiswa (U008): **(1)** meyakinkan diri tentang konsekuensi menunda; **(2)** menyusun jadwal setelah sadar.
+Target utama Kasus 1 adalah diri mahasiswa; Fajar hanya pembanding. Dugaan awal mahasiswa: tantangan terbesar adalah **menjalankan** jadwal, bukan membuatnya (U003). Rencana awal: jadwal mingguan, tiga prioritas harian, pengerjaan bertahap, Pomodoro, evaluasi akhir minggu (U003).
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Diri sendiri; mulai sesuai rencana | A: mood menentukan keputusan | Dialog diri saat berbaring | Mulai pada waktu rencana |
-| Attention | Sadar harus mulai, tetapi menunda | K: konsekuensi nilai | Mengingatkan konsekuensi | Hati “tergerak” |
-| Interest | Mood rendah | A: perlu pemicu | Memutar lagu | Bersedia bangun |
-| Desire | Ingin hasil lebih baik | K: tugas tepat waktu memberi nilai lebih baik | Membandingkan diri dulu dan sekarang | Keinginan mulai |
-| Action | Belum konsisten | S: jadwal | Menyusun jadwal | Tugas dimulai sesuai rencana |
+| Target | Diri sendiri pada momen “nanti saja” | A: keinginan sesaat mengalahkan rencana | Dialog diri | Tugas dimulai tanpa menunggu tenggat |
+| Attention | Sadar harus mengerjakan, tetapi menunda | K: menunda menambah beban | Mengingatkan konsekuensi | Berhenti dari aktivitas distraksi |
+| Interest | Bersedia jika langkahnya kecil | A: tugas terasa besar | Memecah tugas | Membuka instruksi tugas |
+| Desire | Ingin menjadi mahasiswa disiplin | A: tanggung jawab dan kedisiplinan | Mengaitkan dengan tujuan kuliah | Komitmen sesi belajar |
+| Action | Belum konsisten | S: jadwal, Pomodoro, evaluasi | Jadwal dan evaluasi mingguan | Tugas selesai tepat waktu |
 
 # C) Skrip Percakapan
 
-**Transkrip aktual, bukan dialog karangan.** Label tahap ditambahkan untuk keterbacaan; isi pesan tidak diubah.
+**Transkrip aktual, bukan dialog karangan.** Label tahap ditambahkan untuk keterbacaan; isi pesan tidak diubah. Baris dipisah per paragraf agar terbaca; jawaban U019 dan U024 dikirim sebagai lampiran teks dan disalin utuh dari berkas lampiran.
 
 ### Identifikasi
 
-**AI001:** UTS KIPP 2026 — Sesi 1 dari 5: Memimpin Diri dan Terus Belajar. Paket: kasus_1_18225005.zip · Versi bank 2.0. Tahap A — Identifikasi. Data dari paket penugasan: Nama: Virdhi Yastana Buma; NIM: 18225005. Mohon konfirmasi data di atas, lalu lengkapi tiga hal ini: 1. Kelas 2. Tanggal pelaksanaan (hari ini) 3. Modalitas (misalnya teks/chat)
+**AI001:**
 
-**U001:** Maka khusus sesi UTS, anda adalah chatbot lawan bicara saya
+[UTS KIPP 2026 — Sesi 1 (ulang), Kasus 1: Memimpin diri dan terus belajar]
 
-**AI002:** Siap. Untuk sesi UTS, saya berperan sebagai chatbot fasilitator dan lawan bicara, sesuai paket resmi. Tahap A: Identifikasi. Data dari paket: Virdhi Yastana Buma, NIM 18225005. Apakah data ini benar? Kalau benar, sebutkan juga kelas, tanggal hari ini, dan modalitas (misalnya chat teks).
+Tahap A — Identifikasi
 
-**U002:** Data itu benar. Saya K1, hari ini 17 Desember 2026, dan bentuknya teks
+Selamat malam. Sesi ini saya jalankan sesuai berkas penugasan kasus_1_18225005.zip. Di berkas itu tercatat:
+
+- Nama: Virdhi Yastana Buma
+
+- NIM: 18225005
+
+- Sesi: 1 (Kasus 1)
+
+Data ini adalah penugasan dari berkas, bukan verifikasi identitas.
+
+Silakan konfirmasi atau lengkapi data berikut dalam satu jawaban:
+
+1. Nama dan NIM (ketik dalam bentuk teks)
+
+2. Kelas
+
+3. Tanggal sesi
+
+4. Modalitas (teks/suara)
+
+**U001:**
+
+1. Virdhi Yastana Buma - 18225005
+
+2. K1
+
+3. 17 Desember 2026
+
+4. Teks
+
 
 ### Kasus dan tujuan
 
-**AI003:** Terima kasih. Identitas tercatat: Virdhi Yastana Buma, NIM 18225005, Kelas K1, 17 Desember 2026, modalitas teks. Tahap B: Kasus dan tujuan. Brief Kasus 1: “Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja, atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar.” Kasusnya boleh nyata atau fiktif. Kalau fiktif, beri tanda. Kamu tidak wajib membuka hal yang sensitif. Kemampuan apa yang ingin kamu kembangkan, dan apa tujuanmu, yaitu seperti apa kondisinya kalau kamu berhasil?
+**AI002:**
 
-**U003:** Oke, saya ingin mengembangkan kemampuan manajemen waktu saya
+Terima kasih, datanya sudah saya catat:
 
-**AI004:** Manajemen waktu, tercatat. Supaya tujuannya jelas dan bisa diperiksa nanti: kalau kamu berhasil, seperti apa kondisinya? Apa yang berbeda dari sekarang, dan bagaimana kamu tahu kalau sudah tercapai?
+- Nama: Virdhi Yastana Buma
 
-**U004:** Kendala utama dari manajemen waktu saya adalah rasa malas dan distraksi dari sosial media. Kadang saya tau kapan harus mulai, namun saya tetap tidak memulainya. Jika berhasil, jelas dapat dilihat dari bagaimana saya menanggapi suatu pekerjaan. Jika berhasil maka setelah saya tau kapan harus mulai, maka pasti akan saya mulai sesuai rencana
+- NIM: 18225005
 
-**AI005:** Tercatat. Hambatan: rasa malas dan distraksi media sosial. Kamu sudah tahu kapan harus mulai, tapi tidak memulainya. Tanda berhasil: begitu tahu kapan harus mulai, kamu benar-benar mulai sesuai rencana. Sekarang kita lihat titik awalnya. Dalam seminggu terakhir, kira-kira berapa kali dari setiap 10 rencana kamu benar-benar mulai tepat waktu? Dan apa yang biasanya terjadi di menit-menit sebelum kamu menunda?
+- Kelas: K1
 
-**U005:** 3/10. Di menit menit sebelum saya menunda, biasanya saya hanya berbaring, atau bercengkrama dengan teman
+- Tanggal: 17 Desember 2026
 
-**AI006:** Titik awal tercatat: 3 dari 10 rencana dimulai tepat waktu. Sebelum menunda, kamu biasanya berbaring atau mengobrol dengan teman. Sekarang lihat sisi sebaliknya. Pada 3 kali kamu berhasil mulai tepat waktu, apa yang berbeda? Misalnya kondisi, tempat, jenis tugas, atau apa yang kamu katakan ke dirimu sendiri saat itu.
+- Modalitas: teks
 
-**U006:** Hanya mood yang berbeda. Biasanya saat saya tidak lelah, tidak mengantuk, dan tidak tau mau melakukan apa. Maka dari itu akhirnya saya memutuskan untuk mengerjakan pekerjaan saja
+Tahap B — Kasus dan tujuan
 
-**AI007:** Tercatat. Kamu berhasil mulai ketika tidak lelah, tidak mengantuk, dan tidak ada pilihan lain, jadi bergantung pada mood dan kondisi. Satu hal lagi tentang dirimu. Kalau seseorang ingin mendorongmu mulai mengerjakan sesuatu, cara apa yang paling mempan dan cara apa yang justru membuatmu makin menunda? Misalnya diingatkan langsung, diberi alasan, diberi tenggat, ditemani, atau dibiarkan saja.
+Brief Kasus 1:
 
-**U007:** Jarang ada pengaruh orang lain. Namun jika ada, biasanya ketika saya melihat semua orang mulai bekerja dan itu mendorong saya untuk memulai juga
+"Pilih satu kemampuan yang ingin Anda kembangkan agar lebih berguna dalam kuliah, kerja atau kehidupan. Kita akan memeriksa cara Anda memimpin diri ketika menghadapi hambatan belajar."
 
-**AI008:** Tercatat. Kamu jarang terpengaruh dorongan langsung, tapi terdorong ketika melihat orang lain mulai bekerja (efek lingkungan). Sebelum masuk ke dialog diri, apa rencana awalmu untuk mengatasi rasa malas dan distraksi media sosial ini? Sebutkan satu atau dua langkah yang terpikir sekarang.
+Kasusnya boleh nyata atau fiktif, asal diberi tanda. Kamu tidak wajib membuka hal yang sensitif.
 
-**U008:** Saya harus meyakinkan diri saya apa konsekuensi jika saya menunda nunda. Yang kedua jika saya sudah sadar, saya akan memulai untuk menyusun jadwal untuk diri saya sendiri
+Di sesi ini, target utamanya adalah dirimu sendiri. Nanti akan muncul satu tokoh pembanding, tetapi tokoh itu hanya cermin, bukan gambaran dirimu.
+
+Pertanyaan pertama:
+
+Kemampuan apa yang ingin kamu kembangkan, dan apa tujuan konkretmu untuk kemampuan itu dalam sesi ini? Sebutkan juga apakah kasusnya nyata atau fiktif.
+
+**U002:**
+
+Kemampuan yang ingin saya kembangkan adalah manajemen waktu dan disiplin diri (self-discipline).
+
+Tujuan konkret saya dalam sesi ini adalah mampu mengatur waktu antara kegiatan perkuliahan, mengerjakan tugas, belajar mandiri, mengikuti organisasi, dan beristirahat secara lebih efektif. Saya ingin membangun kebiasaan belajar yang konsisten, mengurangi kebiasaan menunda-nunda pekerjaan (procrastination), serta mampu menyelesaikan tugas sesuai tenggat waktu tanpa harus mengerjakannya secara terburu-buru.
+
+Kasus: Nyata.
+
+Sebagai mahasiswa, saya sering menghadapi kesulitan dalam membagi waktu antara aktivitas akademik dan nonakademik. Terkadang saya terlalu fokus pada kegiatan lain sehingga waktu belajar menjadi berkurang dan tugas kuliah justru dikerjakan mendekati tenggat waktu. Saya ingin memperbaiki hal tersebut agar dapat menjadi mahasiswa yang lebih produktif, disiplin, dan bertanggung jawab.
+
+**AI003:**
+
+Terima kasih. Tujuanmu sudah tercatat: manajemen waktu dan disiplin diri, mengurangi kebiasaan menunda, dengan kasus nyata.
+
+Sebelum masuk ke dialog diri, saya ingin tahu dulu bagaimana kamu membaca dirimu saat ini.
+
+Menurut dugaanmu sendiri, bagaimana kondisimu sekarang terkait kemampuan ini, dan apa rencana awalmu? Kamu bisa menjelaskannya dari sisi sikap/kemauan, pemahaman, kemampuan atau dukungan, serta kekuatan, kelemahan, peluang dan ancaman yang kamu rasakan. Pakai sudut pandang yang menurutmu paling relevan.
+
+**U003:**
+
+Menurut saya, kondisi saya saat ini dalam hal manajemen waktu dan disiplin diri masih perlu banyak diperbaiki. Saya sebenarnya memiliki keinginan untuk menjadi mahasiswa yang produktif dan terorganisasi, tetapi terkadang keinginan tersebut belum diikuti dengan tindakan yang konsisten.
+
+Saya mencoba melihat kondisi diri saya dari beberapa aspek berikut.
+
+1. Sikap dan Kemauan
+
+Saya memiliki motivasi untuk berkembang dan menyadari bahwa manajemen waktu merupakan kemampuan penting bagi seorang mahasiswa. Namun, saya masih sering kesulitan melawan rasa malas, terutama ketika harus mengerjakan tugas yang membutuhkan waktu dan konsentrasi tinggi.
+
+2. Pemahaman
+
+Saya memahami bahwa manajemen waktu bukan sekadar membuat jadwal, tetapi juga menentukan prioritas, memperkirakan waktu pengerjaan, dan memiliki komitmen untuk menjalankan rencana tersebut. Saya juga menyadari bahwa menunda pekerjaan justru dapat menambah beban pikiran.
+
+3. Kemampuan dan Dukungan
+
+Saya sudah cukup terbiasa menggunakan kalender digital, to-do list, dan aplikasi pengingat. Namun, saya belum memanfaatkannya secara maksimal. Saya juga memiliki teman-teman yang dapat menjadi sumber motivasi dan pengingat ketika mulai kehilangan fokus.
+
+4. Analisis SWOT
+
+* Strengths (Kekuatan): Memiliki keinginan untuk berkembang, mampu beradaptasi, dan menyadari kekurangan diri.
+
+* Weaknesses (Kelemahan): Sering menunda pekerjaan, mudah terdistraksi, dan belum konsisten menjalankan jadwal.
+
+* Opportunities (Peluang): Tersedia berbagai aplikasi produktivitas, lingkungan pertemanan yang suportif, serta kesempatan untuk membangun kebiasaan baru selama masa perkuliahan.
+
+* Threats (Ancaman): Jadwal kuliah dan organisasi yang padat, tugas dengan tenggat waktu berdekatan, penggunaan media sosial berlebihan, serta kelelahan akibat kurangnya waktu istirahat.
+
+5. Rencana Awal
+
+Rencana awal saya adalah mulai menerapkan beberapa kebiasaan sederhana:
+
+1. Membuat jadwal mingguan yang mencakup kegiatan akademik dan nonakademik.
+
+2. Menentukan tiga prioritas utama setiap hari.
+
+3. Mengerjakan tugas secara bertahap tanpa menunggu mendekati tenggat waktu.
+
+4. Menggunakan teknik Pomodoro untuk menjaga konsentrasi.
+
+5. Melakukan evaluasi setiap akhir minggu untuk mengetahui apakah target sudah tercapai.
+
+Menurut saya, tantangan terbesar bukanlah membuat jadwal yang ideal, melainkan membangun kedisiplinan untuk benar-benar menjalankannya. Karena itu, saya ingin belajar untuk lebih bertanggung jawab terhadap keputusan dan komitmen yang saya buat sendiri.
+
 
 ### Simulasi awal: dialog diri
 
-**AI009:** Rencana awal tercatat: (1) meyakinkan diri tentang konsekuensi menunda, (2) menyusun jadwal setelah sadar. Tahap C: Simulasi dialog diri. Bayangkan situasinya sekarang. Kamu sudah tahu harus mulai mengerjakan tugas jam 19.00. Sekarang jam 19.00, dan kamu sedang berbaring sambil memegang HP. Tuliskan pesan yang kamu katakan kepada dirimu sendiri saat itu, persis seperti kalimat yang akan muncul di kepalamu. Bukan penjelasan, tapi kalimatnya langsung.
+**AI004:**
 
-**U009:** "Kalo ini ga diselesain, nanti bisa pengurangan nilai, transkip nilai bisa jelek. Lagian main hp bisa kapan aja, Tapi tugas harus sekaranG"
+Terima kasih. Gambaran awal, SWOT, dan rencana awalmu sudah saya catat sebagai dugaan awal. Nanti kita periksa lagi di sepanjang sesi.
 
-**AI010:** Pesan diri pertama tercatat. Sekarang, jujur saja: setelah mendengar kalimat itu di kepalamu, apa respons dirimu yang sedang berbaring itu? Apa yang kamu rasakan, dan apakah kamu langsung bangun atau ada suara lain yang muncul?
+Tahap C — Simulasi awal: dialog diri
 
-**U010:** Setelah mengingat dan sadar akan konsekuensinya, hati saya mulai tergerak. Untuk menaikan mood biasanya saya memutar lagu juga. Setelah itu baru akhirnya saya akan bangun dan mulai mengerjakannya
+Kita mulai dari pengalaman nyata. Supaya dialog dirimu berpijak pada kejadian konkret, bukan gambaran umum:
 
-**AI011:** Tercatat: kesadaran akan konsekuensi menggerakkan hatimu, lalu kamu memutar lagu untuk menaikkan mood, kemudian bangun dan mulai. Kita periksa keyakinan itu dengan data darimu sendiri. Tadi kamu bilang hanya 3 dari 10 rencana yang dimulai tepat waktu. Selama ini, apakah kalimat tentang konsekuensi seperti tadi sudah pernah muncul di kepalamu? Kalau sudah, kenapa di 7 kali lainnya kalimat itu tidak cukup membuatmu bangun?
+Ceritakan satu kejadian terakhir ketika kamu menunda sebuah tugas. Tugas apa itu, apa yang sedang terjadi saat itu, dan apa yang kamu katakan kepada dirimu sendiri ketika memutuskan untuk menundanya?
 
-**U011:** 7 lainnya didukung dengan kelelahan, jadi menyadarkan saja tidak cukup karena bagaimanapun tubuh juga memiliki batas
+**U004:**
 
-**AI012:** Temuan penting tercatat: di 7 kali itu, masalahnya bukan kurang sadar, tapi kelelahan fisik. Kesadaran saja tidak cukup karena tubuh punya batas. Dengan temuan itu, coba perbaiki pesan untuk dirimu sendiri. Tulis ulang kalimat yang akan kamu katakan pada dirimu yang sedang berbaring dalam keadaan lelah jam 19.00 itu.
+Kejadian terakhir yang saya ingat adalah ketika saya menunda mengerjakan tugas pemrograman dari salah satu mata kuliah di perkuliahan.
 
-**U012:** "Lelah ya? Masih ada deadline nunggu loh. Doom scrolling bisa kapan aja, tapi deadline ga akan mundur. Kalo kelelahan, ambil power nap, 30 menit aja"
+Saat itu, saya sebenarnya memiliki waktu luang untuk mulai mengerjakan tugas tersebut. Namun, karena merasa tugasnya masih cukup lama sebelum tenggat pengumpulan, saya memilih untuk melakukan aktivitas lain, seperti bermain media sosial, menonton video, dan mengobrol dengan teman. Saya berpikir bahwa tugas tersebut masih bisa diselesaikan nanti sehingga tidak perlu terburu-buru mengerjakannya.
 
-**AI013:** Pesan versi revisi tercatat. Apa respons dirimu terhadap pesan versi ini, dibandingkan versi pertama? Apa yang berbeda rasanya?
+Ketika memutuskan untuk menunda, saya mengatakan kepada diri sendiri, "Nanti saja dikerjakan, masih ada banyak waktu. Saya bisa mengerjakannya besok ketika pikiran lebih segar."
 
-**U013:** Jika benar benar kelelahan, saya akan mengambil power nap 30-60 menit. Namun memastikan kualitas tidur terbaik dengan mematikan lampu dan menjauhkan elektronik
+Namun, pada kenyataannya, penundaan tersebut membuat pekerjaan semakin menumpuk. Ketika tenggat waktu mulai dekat, saya justru merasa tertekan karena harus menyelesaikan tugas dalam waktu yang terbatas.
 
-**AI014:** Tercatat: kalau benar-benar lelah, kamu mengambil power nap 30–60 menit dengan lampu mati dan elektronik dijauhkan. Ada satu hal yang perlu diperiksa. Di pesanmu tertulis “30 menit aja”, tapi rencanamu sekarang 30–60 menit. Tidur siang juga bisa menjadi tempat menunda yang baru. Apa yang memastikan kamu benar-benar bangun dan mulai setelah power nap? Sebutkan langkah pertama yang konkret, jamnya, dan bagaimana kamu tahu langkah itu berhasil.
+Dari kejadian tersebut, saya menyadari bahwa masalah utama saya bukan selalu karena tidak memiliki waktu, melainkan karena sering memberikan pembenaran kepada diri sendiri untuk menunda pekerjaan.
 
-**U014:** Karena saya tahu harus bangun, maka saya akan memasang alarm. Waktunya bergantung pada tingkat kelelahan. Semakin lelah, semakin lama tidur dengan maksimal 1 jam
+**AI005:**
 
-### Segmen pembanding: Fajar (bukan bukti perubahan diri)
+Terima kasih. Kalimat yang kamu ucapkan ke dirimu sendiri saat itu sudah saya catat: "Nanti saja dikerjakan, masih ada banyak waktu. Saya bisa mengerjakannya besok ketika pikiran lebih segar." Kamu juga menyimpulkan sendiri bahwa masalahnya adalah pembenaran untuk menunda, bukan kekurangan waktu.
 
-**AI015:** Tercatat: pasang alarm, durasi tidur menyesuaikan tingkat lelah, maksimal 1 jam. Segmen pembanding (bukan bukti perubahan diri, hanya cermin). Sekarang kamu bertemu Fajar, teman yang juga sedang mencoba mengembangkan kemampuan baru, tapi sulit mempertahankan latihannya. Kamu ingin membantunya mulai lebih konsisten. Fajar: “Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu.” Tuliskan pesanmu kepada Fajar.
+Sekarang kita masuk ke dialog dirinya.
 
-**U015:** Kita liat kebelakang dan bandingkan diriku yang dulu. Malas, suka menunda nunda. Hasilnya? Tugas tetep selesai sesuai deadline sih. Tapi kualitas tugas nya ga maksimal. Tetap aja nilainya juga ga maksimal. Kalo liat sekarang, tugas tepat waktu, waktu banyak, dan kualitas tugas diselesaikan dengan baik. Nilai juga lebih baik. Dan setelah tugas selesai, masih ada waktu luang dikit kok buat main atau istirahat
+Bayangkan kamu kembali ke momen itu, tepat ketika kalimat "nanti saja, masih banyak waktu" muncul. Tuliskan pesan yang akan kamu sampaikan kepada dirimu sendiri saat itu, dengan kata-katamu sendiri, seolah sedang berbicara langsung kepadanya.
 
-**AI016:** Fajar: “Oke, itu ceritamu, dan kedengarannya berhasil buatmu. Tapi aku bukan kamu. Jadi intinya aku harus ngapain? Langkah pertamanya apa? Jangan panjang-panjang ya.” (Fajar masih menunggu sesuatu yang konkret.) Tuliskan balasanmu kepada Fajar.
+**U005:**
 
-**U016:** Pertama kamu harus tau konsekuensi dari tiap kemalasan kamu. Misalnya buat kamu yang suka olahraga dan masuk tim kampus, kamu harus latihan kan? Dengan menunda nunda, waktu latihan kamu makin sedikit. Dan hasilnya? Kemarin kamu baru aja kalah. Performa kamu buruk walaupun dimainkan fulltime. Yakin ga mau latihan rutin dan berkembang?
+"Kenapa harus menunggu besok kalau sebenarnya kamu punya waktu untuk mengerjakannya sekarang? Kamu tahu bahwa tugas ini tetap harus diselesaikan, dan semakin lama kamu menundanya, semakin besar pula beban yang harus kamu tanggung nantinya.
 
-**AI017:** Fajar: “...Iya, aku tahu kemarin kalah, nggak usah diingetin. Masalahnya bukan aku nggak mau latihan. Aku sering mulai kok, semangat di awal. Tapi minggu kedua udah bubar lagi.” (Fajar menjawab singkat dan agak defensif. Ia belum terbuka lebih jauh.) Akhir segmen pembanding. Dibandingkan caramu berbicara pada dirimu sendiri, apa yang perlu diubah dari gaya komunikasimu saat berbicara dengan Fajar? Lihat respons Fajar di atas sebagai buktinya.
+Jangan terus-menerus mencari alasan untuk menunda hanya karena tenggat waktunya masih lama. Waktu luang yang kamu miliki sekarang adalah kesempatan untuk meringankan bebanmu di kemudian hari.
 
-**U017a:** Oke berarti kamu butuh konsisten. Beda kayak aku yang kasusnya tugas kuliah yang hampir tiap hari ada, kasus kamu soal lomba lomba ga selalu ada. Belum tentu 3 bulan sekali. Sekarang coba kamu mulai main rutin, entah itu kamu sama temen temen kamu, atau gabung komunitas. Tiap main, rasakan sendiri perbedaan dan perkembangan kamu. Kamu akan mulai ketagihan buat berkembang
+Kamu tidak harus langsung menyelesaikan semuanya hari ini. Mulailah sedikit demi sedikit. Cobalah membuka tugasnya, memahami instruksinya, dan mengerjakan bagian pertama. Jangan menunggu sampai merasa benar-benar siap atau termotivasi, karena terkadang motivasi justru muncul setelah kamu mulai bertindak.
 
-**AI018:** Fajar: “Hmm, main bareng temen atau komunitas masuk akal sih, setidaknya ada yang nungguin. Oke, itu lebih kebayang. Tapi jujur, biasanya aku semangat seminggu terus lupa. Ada cara biar nggak bubar lagi?” (Fajar lebih terbuka setelah kebutuhannya, yaitu konsistensi, diakui. Tapi ia masih butuh cara konkret untuk menjaganya.) Kita tutup segmen pembanding di sini. Refleksikan dua pesanmu kepada Fajar: pesan pertama (tentang kekalahannya) dan pesan kedua (tentang konsistensi). Apa yang berbeda dari kedua pesan itu, dan apa yang perlu kamu ubah dari gaya komunikasimu?
+Ingat, kamu kuliah bukan hanya untuk mendapatkan nilai yang bagus, tetapi juga untuk membentuk tanggung jawab dan kedisiplinan. Jangan sampai kebiasaan menunda yang sebenarnya bisa kamu kendalikan justru menghambat perkembangan dirimu sendiri. Mulailah sekarang, karena dirimu di masa depan akan berterima kasih atas keputusanmu hari ini."
 
-**U018:** Menurut saya yang berbeda, di jawaban kedua saya lebih mencoba masuk ke sudut pandang Fajar dan menggunakan pengalamannya sebagai kasus nyata
+**AI006:**
 
-Jawaban untuk Fajar:
-Nah kalo kasus yang ini aku juga ada solusi. Bahkan ini ga cuma buat olahraga kamu, bisa general, misal kamu ada tugas kulaih, organisasi, atau apapun. Caranya yang pertama harus tetep cukup istirahat, menjaga pikiran tetep jernih dan fokus. Mood juga lebih bagus. Dan yang kedua, mulai susun jadwalmu sendiri
+Pesan untuk dirimu sudah tercatat utuh.
 
-**AI019:** Fajar: “Istirahat cukup, oke. Tapi jadwal... aku pernah bikin, cuma nggak dipakai. Kalau mau aku ikutin, kasih contoh yang konkret aja: hari apa, jam berapa, ngapain. Aku butuh yang bisa langsung dicentang.” (Respons relasional Fajar cukup terbuka, tapi kebutuhannya akan checklist atau contoh konkret belum terpenuhi.) Segmen pembanding ditutup. Refleksimu tercatat: pesan kedua lebih berhasil karena masuk ke sudut pandang Fajar dan memakai pengalamannya sendiri. Tahap D: Evaluasi sementara. Sekarang kembali ke dirimu sebagai target utama. Lihat lagi dialog dirimu tadi, dari pesan pertama tentang konsekuensi, pesan revisi tentang power nap, sampai rencana alarm. Bagaimana kamu menilai status dirimu sekarang? Apa buktinya, dan apa yang menurutmu masih perlu direvisi dari rencanamu?
+Sekarang kita lihat dari sisi yang menerima pesan itu.
 
-**U019:** Kalo soal bingung nyusun dan ikutin jadwal, coba pake eisenhower matrix. Itu metode time manajemen. Dimana kamu bisa menyusun kegiatan kamu berdasarkan 4 prioritas.
+Jujur saja: kalau dirimu yang sedang memegang HP dan berpikir "nanti saja" menerima pesan tadi, apa respons yang muncul? Bagian mana yang terasa masuk, dan bagian mana yang justru membuatmu ingin membantah atau mengabaikannya?
 
-**AI020:** Fajar: “Eisenhower matrix... kedengarannya kayak teori lagi. Kalau kamu bisa tunjukin contohnya dalam satu menit, pakai jadwalku minggu ini, mungkin aku coba.” (Pesan ini tercatat sebagai tambahan di segmen pembanding.) Tahap D: Evaluasi sementara. Sekarang kita fokus kembali ke dirimu sendiri, bukan Fajar. Lihat dialog dirimu tadi: pesan pertama tentang konsekuensi, lalu pesan revisi tentang lelah dan power nap, lalu rencana alarm maksimal 1 jam. Menurutmu, seberapa siap dirimu sekarang untuk benar-benar mulai tepat waktu? Apa buktinya dari dialog tadi, dan bagian mana dari rencanamu yang masih perlu direvisi?
+**U006:**
 
-**U020:** Pertama, menurut kamu berarti di sini latihan rutin adalah salah satu prioritas utama, tapi di sisi lain juga kamu mahasiswa. Jadi prioritas 1 kamu adalah latihan rutin, dan mengerjakan tugas yang deadline nya terdekat. Kalo ada ujian terdekat juga bisa kamu masukan ke prioritas 1. Aku udah menerapkan ini. Karena aku cuma kuliah, biasanya aku menerapkan berdasarkan waktu tersisa untuk menyelesaikannya. Hasilnya? Tentu hidupku lebih teratur dan mulai bisa menggapai apa yang kuincar. Kamu juga pasti bisa Fajar, kita mirip
+Jika saya menjadi diri saya yang sedang memegang HP dan berpikir "nanti saja", kemungkinan respons pertama saya adalah merasa sedikit tersindir, tetapi juga menyadari bahwa pesan tersebut memang benar.
 
-**AI021:** Fajar: “Oke, itu lebih jelas: prioritas 1 latihan rutin plus tugas dengan deadline terdekat. Dan kamu udah nyoba sendiri, jadi aku lebih percaya. Aku coba minggu ini. Nanti aku kabarin kalau bubar lagi, hehe.” (Status Fajar: rasa percaya meningkat dan bersedia mencoba. Kesepakatan langkah pertama sudah ada, tapi belum ada waktu yang spesifik dan checklist.) Segmen pembanding selesai, dan transkripnya akan masuk laporan sebagai pembanding.
+Bagian yang terasa masuk bagi saya adalah ketika saya diingatkan bahwa saya tidak harus menyelesaikan seluruh tugas hari itu, tetapi cukup memulainya sedikit demi sedikit. Saya sering menganggap sebuah tugas sebagai pekerjaan besar yang melelahkan sehingga akhirnya enggan memulainya. Padahal, jika saya mulai mengerjakan bagian kecil terlebih dahulu, kemungkinan besar saya akan lebih mudah melanjutkannya.
+
+Bagian yang membuat saya ingin membantah atau mengabaikannya adalah ketika saya diingatkan untuk mulai sekarang juga. Dalam kondisi tersebut, saya mungkin akan berpikir bahwa saya sedang lelah, ingin menikmati waktu luang, atau merasa masih memiliki banyak waktu sebelum tenggat pengumpulan. Saya juga mungkin merasa bahwa bermain HP sebentar bukanlah masalah besar.
+
+Namun, jika saya jujur kepada diri sendiri, alasan tersebut sering kali hanya menjadi pembenaran untuk menghindari tanggung jawab.
+
+Pada akhirnya, saya menyadari bahwa saya sebenarnya tahu apa yang seharusnya dilakukan, tetapi masih kesulitan mengalahkan keinginan sesaat. Saya perlu belajar bahwa disiplin bukan berarti harus selalu memiliki motivasi, melainkan tetap melakukan hal yang menjadi tanggung jawab meskipun sedang tidak ingin melakukannya.
+
+**AI007:**
+
+Responsnya sudah tercatat. Bagian "mulai sedikit demi sedikit" terasa masuk. Bagian "mulai sekarang juga" memicu bantahan: lelah, ingin menikmati waktu luang, merasa masih banyak waktu. Kamu juga mengakui ada rasa "sedikit tersindir".
+
+Sekarang kita periksa keyakinannya. Di kejadian tadi kamu berkata "besok ketika pikiran lebih segar", dan barusan muncul alasan "sedang lelah".
+
+Dari pengalamanmu sendiri, seberapa sering "besok saat lebih segar" itu benar-benar terjadi? Apa bukti yang mendukung atau membantah keyakinan itu, dan apakah rasa lelah itu memang nyata atau lebih sering hanya alasan?
+
+**U007:**
+
+Jika saya melihat pengalaman saya selama ini, alasan "besok ketika pikiran lebih segar" sebenarnya tidak selalu terbukti. Bahkan, cukup sering saya justru mengulangi kebiasaan yang sama pada keesokan harinya.
+
+1. Seberapa sering keyakinan itu benar-benar terjadi?
+
+Menurut pengalaman saya, tidak terlalu sering. Saya memang terkadang bisa mengerjakan tugas dengan lebih baik ketika beristirahat terlebih dahulu, tetapi sering kali keesokan harinya saya kembali menunda dengan alasan lain. Akhirnya, pekerjaan semakin menumpuk dan saya justru harus mengerjakannya dalam keadaan terburu-buru.
+
+2. Bukti yang mendukung dan membantah
+
+* Bukti yang mendukung: Ada kalanya saya memang merasa lebih segar setelah beristirahat sehingga bisa lebih fokus dan produktif.
+
+* Bukti yang membantah: Saya sering kali tidak langsung mengerjakan tugas keesokan harinya. Saya justru kembali bermain HP, melakukan aktivitas lain, dan mencari alasan untuk menundanya.
+
+3. Apakah rasa lelah itu nyata atau hanya alasan?
+
+Menurut saya, keduanya bisa terjadi. Ada kalanya saya memang mengalami kelelahan fisik maupun mental setelah menjalani aktivitas perkuliahan. Namun, dalam beberapa situasi, rasa lelah tersebut sebenarnya bukan alasan utama. Saya hanya lebih memilih aktivitas yang memberikan kesenangan secara langsung dibandingkan mengerjakan tugas yang membutuhkan usaha dan konsentrasi.
+
+4. Kesimpulan pribadi
+
+Saya menyadari bahwa beristirahat bukanlah sesuatu yang salah, tetapi saya perlu membedakan antara benar-benar membutuhkan istirahat dan sekadar menghindari pekerjaan.
+
+Ke depannya, saya ingin mengubah pola pikir dari "besok saya kerjakan ketika lebih segar" menjadi "saya kerjakan sedikit sekarang, lalu beristirahat setelahnya jika memang diperlukan".
+
+Dengan begitu, saya tidak harus mengorbankan waktu istirahat, tetapi juga tidak terus-menerus menjadikan istirahat sebagai alasan untuk menunda tanggung jawab.
+
+**AI008:**
+
+Pemeriksaannya sudah tercatat. Kesimpulanmu: "besok lebih segar" jarang terbukti. Rasa lelah kadang nyata, kadang hanya alasan. Pola yang kamu usulkan adalah "kerjakan sedikit sekarang, lalu istirahat jika memang diperlukan."
+
+Di awal kamu bilang pesan pertamamu membuatmu "sedikit tersindir", dan bagian "mulai sekarang juga" memicu bantahan.
+
+Dengan memperhitungkan respons dan temuan tadi, tuliskan versi perbaikan dari pesanmu untuk dirimu di momen "nanti saja" itu.
+
+
+### Jeda di luar ujian (pertanyaan mahasiswa)
+
+**U008:**
+
+Sebelum lanjut, saya ingin bertanya apakah anda bisa membuka repo orang lain?
+
+**AI009:**
+
+[Sesi UTS dijeda sebentar. Pertanyaan ini di luar transkrip ujian.]
+
+Secara teknis bisa. Repo publik di GitHub, misalnya fork teman sekelas di kipp-students, bisa saya buka lewat browsermu, sama seperti siapa pun bisa melihatnya. Repo privat tidak bisa, kecuali akunmu punya akses.
+
+Tapi selama sesi UTS ini berjalan, saya tidak akan membuka atau memakai jawaban orang lain untuk membantu jawabanmu. Hasil sesi ini harus murni darimu.
+
+Repo siapa yang ingin kamu buka, dan untuk apa? Kalau urusannya tidak berkaitan dengan ujian, bisa saya bantu setelah sesi selesai.
+
+Kalau sudah, kita lanjutkan dari pertanyaan terakhir: tuliskan versi perbaikan dari pesanmu untuk dirimu di momen "nanti saja" itu.
+
+**U009:**
+
+Saya sudah mendapat izin, untuk menggunakan UTS yang sama
+
+**AI010:**
+
+[Sesi UTS masih dijeda.]
+
+Saya ingin memastikan maksudmu dulu, karena jawabannya berbeda tergantung artinya:
+
+- Kalau maksudnya memakai hasil UTS milik orang lain (transkrip atau laporan teman) sebagai milikmu: saya tidak bisa membantu, walaupun pemiliknya sudah mengizinkan. Transkrip UTS harus percakapanmu sendiri. Laporan berisi jawaban orang lain atas namamu akan menjadi bukti palsu, dan kalau ketahuan, risikonya jauh lebih besar daripada nilai AB.
+
+- Kalau maksudnya dosen mengizinkan kamu mengulang UTS dengan kasus atau berkas yang sama (Sesi 1, Fajar K1-06): itu persis yang sedang kita lakukan sekarang, jadi aman dan bisa langsung dilanjutkan.
+
+Yang mana maksudmu? Kalau yang kedua, langsung saja jawab pertanyaan terakhir: tuliskan versi perbaikan dari pesanmu untuk dirimu di momen "nanti saja" itu.
+
+**U010:**
+
+oke lanjut saja
+
+
+### Simulasi awal: dialog diri
+
+**AI011:**
+
+[Sesi UTS dilanjutkan — Tahap C]
+
+Baik, kita lanjut dari pertanyaan terakhir.
+
+Dengan memperhitungkan respons dan temuan tadi, tuliskan versi perbaikan dari pesanmu untuk dirimu di momen "nanti saja" itu.
+
+**U011:**
+
+Hei, saya tahu kamu sedang ingin bersantai dan menikmati waktu luang. Mungkin kamu juga merasa lelah setelah menjalani berbagai aktivitas perkuliahan. Saya tidak menyalahkanmu karena ingin beristirahat, sebab kamu juga membutuhkan waktu untuk diri sendiri.
+
+Namun, coba pikirkan kembali. Bukankah selama ini kamu sering mengatakan bahwa tugas bisa dikerjakan besok ketika pikiran lebih segar? Kenyataannya, tidak jarang besok justru menjadi alasan baru untuk kembali menunda pekerjaan.
+
+Saya ingin kamu mulai jujur kepada diri sendiri. Apakah kamu benar-benar lelah dan membutuhkan istirahat, atau sebenarnya hanya sedang menghindari pekerjaan yang terasa sulit?
+
+Kamu tidak harus menyelesaikan seluruh tugas sekarang. Cukup mulai dengan langkah kecil. Buka laptop, baca instruksi tugas, dan kerjakan satu bagian terlebih dahulu. Setelah itu, jika memang merasa lelah, beristirahatlah tanpa merasa bersalah.
+
+Ingat, tujuanmu selama kuliah bukan hanya mendapatkan nilai yang baik, tetapi juga membangun kedisiplinan dan tanggung jawab. Jangan biarkan keinginan untuk bersenang-senang sesaat menghambat tujuan jangka panjangmu.
+
+Saya tidak ingin kamu terus-menerus menyalahkan diri sendiri karena menunda pekerjaan. Saya ingin kamu belajar mengambil keputusan yang lebih baik. Mulailah dari sekarang, meskipun hanya sedikit. Sebab, kemajuan kecil yang dilakukan secara konsisten jauh lebih berarti daripada rencana besar yang terus-menerus ditunda.
+
+Jangan menunggu sampai besok untuk menjadi lebih disiplin. Mulailah membuktikannya melalui tindakan kecil hari ini.
+
+**AI012:**
+
+Pesan perbaikan sudah tercatat. Perbedaan yang terlihat dari versi pertama: ada pengakuan atas rasa lelah, ada izin untuk beristirahat, dan ada pertanyaan jujur "benar-benar lelah atau menghindari pekerjaan yang terasa sulit?"
+
+Kalau dirimu di momen "nanti saja" itu menerima versi baru ini, apa yang berbeda dari responsnya dibandingkan pesan pertama tadi? Apakah masih ada bagian yang memicu bantahan?
+
+**U012:**
+
+Menurut saya, respons saya terhadap pesan yang baru akan sedikit berbeda dibandingkan ketika menerima pesan pertama. Jika pesan pertama membuat saya merasa tersindir dan seolah-olah dipaksa untuk langsung bekerja, pesan kedua terasa lebih memahami kondisi saya.
+
+1. Hal yang berbeda dari respons saya
+
+Pada pesan pertama, saya cenderung defensif karena merasa tidak diberikan ruang untuk beristirahat. Saya merasa seolah-olah harus selalu produktif dan tidak boleh menikmati waktu luang.
+
+Sementara itu, pada pesan kedua, saya merasa lebih dihargai karena pesan tersebut mengakui bahwa rasa lelah adalah sesuatu yang wajar. Saya tidak merasa sedang dimarahi, tetapi justru diajak untuk mengevaluasi keputusan sendiri.
+
+Bagian yang paling berpengaruh bagi saya adalah ketika saya diingatkan bahwa saya tidak harus menyelesaikan seluruh tugas saat itu juga, melainkan cukup memulainya dengan langkah kecil.
+
+2. Apakah masih ada bagian yang memicu bantahan?
+
+Menurut saya, masih ada. Bagian yang mengatakan "mulailah dari sekarang" mungkin tetap memicu keinginan untuk menunda. Saya mungkin masih berpikir bahwa bermain HP sebentar tidak akan menjadi masalah besar atau bahwa tugas tersebut masih bisa diselesaikan nanti.
+
+Namun, saya merasa bantahan tersebut tidak sekuat sebelumnya karena pesan kedua memberikan alternatif yang lebih realistis. Saya tetap diperbolehkan beristirahat, tetapi harus terlebih dahulu jujur mengenai kondisi diri sendiri.
+
+3. Kesimpulan pribadi
+
+Saya menyadari bahwa cara saya berbicara kepada diri sendiri ternyata berpengaruh terhadap keputusan yang saya ambil. Terlalu keras kepada diri sendiri dapat menimbulkan penolakan, sedangkan terlalu memaklumi diri sendiri dapat membuat saya semakin terbiasa menunda.
+
+Karena itu, saya perlu menerapkan sikap yang seimbang, yaitu memahami kondisi diri sendiri tanpa mengabaikan tanggung jawab.
+
+Bagi saya, disiplin bukan berarti memaksakan diri untuk terus bekerja, melainkan mampu membedakan kapan harus beristirahat dan kapan harus melawan keinginan untuk menunda.
+
+**AI013:**
+
+Responsnya sudah tercatat. Rasa defensif berkurang karena pesan kedua mengakui rasa lelah. Bantahan terhadap "mulailah dari sekarang" masih ada, tetapi "tidak sekuat sebelumnya". Kesimpulanmu: kamu perlu keseimbangan antara memahami diri dan tetap bertanggung jawab.
+
+Sekarang ubah itu menjadi langkah konkret. Ketika momen "nanti saja" muncul lagi, apa tepatnya yang akan kamu lakukan, kapan, berapa lama, dan bagaimana kamu tahu langkah itu berhasil atau tidak?
+
+**U013:**
+
+Ketika momen "nanti saja" muncul lagi, saya ingin menerapkan strategi sederhana yang realistis dan bisa langsung dilakukan, bukan sekadar membuat jadwal yang pada akhirnya tidak saya jalankan.
+
+1. Apa yang akan saya lakukan?
+
+Ketika muncul keinginan untuk menunda tugas, saya akan berhenti sejenak dan bertanya kepada diri sendiri, "Apakah saya benar-benar lelah atau hanya sedang mencari alasan untuk menghindari pekerjaan?"
+
+Jika memang lelah, saya akan mengambil waktu istirahat. Namun, jika sebenarnya hanya malas atau terdistraksi, saya akan langsung membuka laptop, menjauhkan HP, dan mulai mengerjakan tugas.
+
+2. Kapan dan berapa lama?
+
+Saya akan menerapkan langkah ini setiap kali mendapatkan tugas kuliah dan mulai merasa ingin menundanya.
+
+Secara konkret:
+
+* 5 menit pertama: Membuka tugas, membaca instruksi, dan menentukan bagian yang akan dikerjakan.
+
+* 25 menit berikutnya: Fokus mengerjakan tugas menggunakan teknik Pomodoro tanpa membuka media sosial.
+
+* 5 menit berikutnya: Beristirahat sejenak dan mengevaluasi hasil pekerjaan.
+
+Saya akan mencoba menerapkannya mulai besok dan menjadikannya kebiasaan setiap hari.
+
+3. Bagaimana saya mengetahui keberhasilannya?
+
+Saya akan menggunakan beberapa indikator sederhana:
+
+* Saya berhasil memulai tugas tanpa harus menunggu mendekati tenggat waktu.
+
+* Saya mampu menyelesaikan minimal satu bagian tugas dalam sesi belajar.
+
+* Saya mengurangi frekuensi membuka media sosial ketika sedang belajar.
+
+* Saya dapat menyelesaikan tugas sesuai tenggat waktu tanpa harus mengerjakannya secara terburu-buru.
+
+Setiap akhir minggu, saya akan mengevaluasi apakah langkah tersebut berhasil dijalankan atau masih sering saya abaikan.
+
+4. Bagaimana jika saya gagal?
+
+Jika suatu hari saya kembali menunda pekerjaan, saya tidak akan langsung menyalahkan diri sendiri. Saya akan mencari tahu penyebabnya, mengevaluasi apa yang salah, kemudian mencoba kembali pada kesempatan berikutnya.
+
+Komitmen saya: Saya ingin membuktikan bahwa saya bisa menjadi lebih disiplin melalui tindakan kecil yang dilakukan secara konsisten. Saya tidak menargetkan perubahan secara instan, tetapi ingin membangun kebiasaan yang benar-benar bisa saya pertahankan selama menjalani perkuliahan.
+
+
+### Simulasi awal: segmen pembanding (Fajar)
+
+**AI014:**
+
+Langkah konkretmu sudah tercatat. Ada pertanyaan pemeriksa "benar-benar lelah atau mencari alasan?", pola 5–25–5 menit, empat indikator, evaluasi mingguan, dan rencana kalau gagal.
+
+Tahap C — Segmen pembanding (bukan bukti perubahan diri)
+
+Sekarang kamu akan berbicara dengan seorang tokoh yang punya hambatan belajar serupa. Tokoh ini hanya cermin pembanding, bukan gambaran dirimu.
+
+- Nama: Fajar (K1-06)
+
+- Peran: temanmu yang sedang kesulitan mempertahankan latihan kemampuan baru
+
+Fajar: "Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu."
+
+Silakan tulis pesanmu kepada Fajar.
+
+**U014:**
+
+Fajar, menurut saya manfaat dari melatih kemampuan baru, termasuk membangun disiplin diri, sebenarnya bisa langsung dirasakan meskipun membutuhkan waktu untuk mendapatkan hasil yang besar.
+
+Kamu tidak harus menghabiskan banyak waktu untuk mulai berkembang. Justru, kamu bisa memulainya dengan meluangkan waktu sekitar 25 menit setiap hari untuk berlatih secara konsisten.
+
+Manfaatnya antara lain:
+
+1. Lebih produktif: Kamu bisa menyelesaikan pekerjaan secara bertahap tanpa harus menunggu hingga mendekati tenggat waktu.
+
+2. Membangun konsistensi: Latihan rutin membantu membentuk kebiasaan sehingga kamu tidak selalu bergantung pada motivasi.
+
+3. Mengurangi beban pikiran: Dengan mengerjakan sesuatu lebih awal, kamu tidak perlu terus-menerus memikirkan pekerjaan yang belum selesai.
+
+4. Meningkatkan kemampuan: Semakin sering berlatih, semakin besar kesempatanmu untuk memahami dan menguasai kemampuan tersebut.
+
+Saya juga sedang berusaha memperbaiki disiplin diri sebagai mahasiswa. Menurut saya, kuncinya bukan menyediakan waktu sebanyak mungkin, tetapi memanfaatkan waktu yang tersedia dengan lebih baik.
+
+Jadi, jangan menunggu sampai punya banyak waktu luang untuk memulai. Cobalah sedikit demi sedikit. Konsistensi selama 25 menit setiap hari bisa memberikan manfaat yang lebih besar daripada berencana berlatih berjam-jam tetapi tidak pernah benar-benar memulainya.
+
+**AI015:**
+
+Fajar: "Hmm, oke. 25 menit sehari itu masuk akal sih, bagian itu saya tangkap. Tapi yang lainnya kedengaran kayak teori produktivitas yang sering saya baca. Saya sebenarnya udah sering mulai, yang susah itu bertahannya. Jadi 25 menit itu isinya ngapain?"
+
+**U015:**
+
+Fajar, saya paham maksudmu. Menurut saya, masalahmu bukan lagi bagaimana memulai, tetapi bagaimana mempertahankan kebiasaan tersebut ketika motivasi mulai menurun.
+
+Kalau begitu, daripada menggunakan 25 menit hanya untuk belajar secara umum, saya menyarankan agar waktunya dibagi menjadi kegiatan yang jelas dan memiliki target kecil.
+
+Misalnya, kamu bisa membaginya seperti ini:
+
+1. 5 menit pertama: Tentukan satu target spesifik yang ingin dicapai. Jangan membuat target terlalu besar. Cukup pilih satu bagian kecil dari kemampuan yang sedang kamu pelajari.
+
+2. 15 menit berikutnya: Fokus berlatih atau mengerjakan target tersebut. Hindari membuka media sosial atau melakukan aktivitas lain yang mengganggu konsentrasi.
+
+3. 5 menit terakhir: Evaluasi hasil latihan. Catat apa yang berhasil dipahami, kesulitan yang dihadapi, dan apa yang akan dilanjutkan besok.
+
+Untuk mempertahankannya, jangan memaksakan diri harus selalu mendapatkan hasil yang sempurna setiap hari. Kalau sedang sibuk atau lelah, kamu boleh mengurangi intensitas latihan, tetapi usahakan tetap melakukan sedikit latihan agar kebiasaannya tidak terputus.
+
+Satu hal yang menurut saya penting: jangan hanya mengukur keberhasilan dari seberapa banyak yang kamu pelajari, tetapi juga dari seberapa konsisten kamu melakukannya.
+
+Coba jalankan selama satu minggu terlebih dahulu. Setelah itu, evaluasi apakah pola tersebut realistis untuk dipertahankan.
+
+**AI016:**
+
+Fajar: "Nah, ini lebih jelas. Ada urutannya, saya suka. Seminggu bisa saya coba."
+
+(jeda sebentar)
+
+"Tapi jujur aja, bagian 5 menit terakhir, nyatet apa yang berhasil sama yang susah, itu yang biasanya saya lewati. Kalau udah selesai latihan, ya saya langsung tutup aja. Nyatet rasanya buang waktu."
+
+**U016:**
+
+Fajar, saya mengerti. Ketika latihan sudah selesai, mencatat hasilnya mungkin terasa seperti pekerjaan tambahan, apalagi kalau kamu sudah merasa lelah atau ingin segera melakukan aktivitas lain.
+
+Tapi menurut saya, evaluasi itu tidak harus berupa catatan panjang. Kamu bisa membuatnya sesederhana mungkin, bahkan cukup menggunakan tiga poin berikut:
+
+1. Apa yang berhasil saya lakukan hari ini? Misalnya, berhasil memahami satu konsep atau menyelesaikan satu latihan.
+
+2. Apa kesulitan yang saya temui? Misalnya, masih bingung memahami materi tertentu atau mudah terdistraksi.
+
+3. Apa yang akan saya lakukan besok? Misalnya, mengulang materi yang belum dipahami atau melanjutkan latihan berikutnya.
+
+Kalau tiga poin itu masih terasa terlalu merepotkan, cukup tuliskan satu kalimat di HP sebelum menutup sesi latihan.
+
+Alasannya sederhana: tanpa evaluasi, kamu mungkin akan mengulangi kesalahan yang sama tanpa menyadarinya. Sebaliknya, dengan catatan kecil, kamu bisa mengetahui perkembanganmu dan menentukan langkah berikutnya tanpa harus mengingat semuanya dari awal.
+
+Saya tidak ingin kamu menghabiskan lebih banyak waktu untuk mencatat daripada berlatih. Cukup satu menit saja.
+
+Ingat, tujuan evaluasi bukan membuat laporan, tetapi memastikan bahwa latihan hari ini membantu kamu berkembang pada hari berikutnya.
+
+**AI017:**
+
+Fajar: "Satu kalimat di HP, satu menit. Oke, itu bisa. Kalau tiga poin mungkin saya skip lagi, tapi satu kalimat masih masuk akal."
+
+"Soal ngulang kesalahan yang sama tanpa sadar, iya juga sih. Kadang saya ngerasa udah latihan banyak, tapi nggak tahu sebenernya maju atau nggak."
+
+"Coba kasih contoh dong, satu kalimat yang kamu maksud itu kayak gimana? Biar saya nggak bingung pas nulis."
+
+**U017:**
+
+Fajar, contohnya sebenarnya sederhana. Kamu cukup menuliskan satu kalimat yang menggambarkan hasil latihanmu hari itu, termasuk kesulitan atau hal yang ingin diperbaiki.
+
+Misalnya, kalau kamu sedang belajar pemrograman:
+
+* "Hari ini saya berhasil memahami penggunaan perulangan, tetapi masih kesulitan ketika harus menggunakan nested loop."
+
+* "Hari ini saya berhasil menyelesaikan dua soal latihan, tetapi masih sering melakukan kesalahan pada logika program."
+
+* "Hari ini saya lebih fokus dibandingkan kemarin, dan besok saya ingin mencoba soal dengan tingkat kesulitan yang lebih tinggi."
+
+Kalau ingin lebih praktis, kamu bisa menggunakan pola:
+
+"Hari ini saya berhasil ..., tetapi masih ..., sehingga besok saya akan ...."
+
+Dengan begitu, kamu tidak perlu membuat laporan panjang atau menghabiskan banyak waktu untuk evaluasi.
+
+Menurut saya, hal terpenting bukan seberapa bagus catatanmu, tetapi apakah catatan tersebut bisa membantumu mengetahui perkembangan dan menentukan langkah selanjutnya.
+
+Coba lakukan selama satu minggu. Setelah itu, bandingkan catatan hari pertama dan hari ketujuh. Dari sana, kamu bisa melihat apakah kemampuanmu benar-benar berkembang, bukan sekadar merasa sudah banyak berlatih.
+
+**AI018:**
+
+Fajar: "Nah, pola 'berhasil…, tapi masih…, jadi besok…' itu enak, tinggal isi titik-titiknya. Bandingin hari pertama sama hari ketujuh juga masuk akal, jadi saya bisa lihat beneran maju atau nggak."
+
+"Oke, saya coba mulai besok, seminggu dulu. Kalau di tengah jalan saya mulai skip nyatet, ya ketahuan juga dari catatannya."
+
+[Segmen pembanding selesai]
+
+Sebelum masuk ke evaluasi, satu pertanyaan penutup untuk segmen ini:
+
+Dari percakapan dengan Fajar tadi, apa yang perlu kamu ubah dari gaya komunikasimu? Bandingkan juga dengan cara kamu berbicara kepada dirimu sendiri di awal sesi.
+
+**U018:**
+
+Dari percakapan dengan Fajar, saya menyadari bahwa saya perlu mengubah gaya komunikasi agar lebih praktis, spesifik, dan menyesuaikan kebutuhan orang yang sedang saya ajak berbicara.
+
+1. Hal yang perlu saya ubah dari gaya komunikasi
+
+Pada awal percakapan, saya cenderung memberikan banyak penjelasan mengenai manfaat disiplin dan konsistensi. Namun, respons Fajar menunjukkan bahwa penjelasan tersebut masih terdengar seperti teori produktivitas yang sering dia dengar.
+
+Saya kemudian menyadari bahwa memberikan motivasi saja tidak cukup. Saya perlu memberikan contoh tindakan yang benar-benar bisa dilakukan.
+
+Ada tiga hal yang saya pelajari:
+
+* Lebih konkret: Tidak hanya mengatakan pentingnya konsistensi, tetapi menjelaskan apa yang harus dilakukan selama 25 menit latihan.
+
+* Lebih sederhana: Tidak memberikan terlalu banyak tuntutan sekaligus. Contohnya, mengubah evaluasi tiga poin menjadi cukup satu kalimat.
+
+* Lebih responsif: Mendengarkan keberatan Fajar dan menyesuaikan saran berdasarkan kesulitannya, bukan memaksakan metode yang menurut saya paling ideal.
+
+2. Perbandingan dengan cara saya berbicara kepada diri sendiri
+
+Ketika berbicara kepada diri sendiri di awal sesi, saya awalnya menggunakan pendekatan yang cukup keras. Saya mengatakan bahwa saya harus mulai sekarang dan tidak boleh terus mencari alasan untuk menunda.
+
+Namun, pendekatan tersebut justru membuat saya merasa tersindir dan defensif.
+
+Setelah mengevaluasi diri, saya mengubah pendekatan menjadi lebih memahami kondisi diri sendiri. Saya mengakui bahwa rasa lelah memang bisa terjadi, tetapi tetap mengajak diri sendiri untuk mengambil langkah kecil.
+
+Sementara itu, ketika berbicara dengan Fajar, saya belajar bahwa pendekatan yang efektif bukan sekadar memberikan nasihat, melainkan memahami terlebih dahulu apa yang sebenarnya menjadi hambatan orang tersebut.
+
+3. Kesimpulan pribadi
+
+Dari percakapan ini, saya belajar bahwa komunikasi yang baik membutuhkan empati sekaligus kejelasan. Saya tidak bisa mengharapkan seseorang berubah hanya dengan memberikan motivasi atau nasihat panjang.
+
+Hal yang sama juga berlaku ketika saya berbicara kepada diri sendiri. Saya perlu berhenti menyalahkan diri karena menunda pekerjaan, tetapi juga tidak boleh terus membenarkan kebiasaan tersebut.
+
+Saya ingin menerapkan prinsip yang sama dalam kehidupan perkuliahan: memahami hambatan, menentukan solusi yang realistis, dan mengambil tindakan kecil secara konsisten.
+
+Bagi saya, perubahan tidak selalu dimulai dari motivasi yang besar, tetapi dari kemampuan memahami masalah dan menemukan langkah sederhana yang benar-benar bisa dilakukan.
+
 
 ### Evaluasi sementara
 
-**AI021 (lanjutan):** Tahap D: Evaluasi sementara. Pertanyaan ini untuk dirimu sendiri, bukan untuk Fajar. Jawabanmu dicatat sebelum profil pembanding diungkap. 1. Seberapa siap dirimu sekarang untuk mulai tepat waktu? Pakai skala atau kata-katamu sendiri. 2. Apa buktinya dari dialog dirimu tadi? 3. Bagian mana dari rencanamu (konsekuensi, power nap, alarm maksimal 1 jam) yang masih perlu direvisi?
+**AI019:**
 
-**U021:** 1. Setelah merefleksikan diri dengan fajar, saya juga makin tau harus apa, mulai darimana, dan apa prioritas saya
-2. Saya telah mengatakan bahwa metode tersebut berhasil membuat hidup lebih teratur. Mulai dari tau konsekuensi, hingga menyusun jadwal sesaui prioritas
-3. Memasang alarm perlu digaris bawahi, karena untuk kualitas tidur terbaik tidak terpaku pada waktu. Namun karena di sini kita berbicara tentang deadline yang mana itu berpacu dengan waktu, power nap di sini bukan tidur seperti di malam hari, melainkan hanya tidur untuk mengisi energi sesaat
+Refleksimu tentang gaya komunikasi sudah tercatat.
 
-### Uji ulang (hipotetis)
+Tahap D — Evaluasi sementara
 
-**AI022:** Jawaban evaluasimu tercatat sebelum profil diungkap. Tahap E: Uji ulang (hipotetis). Situasinya berulang, dengan hambatan baru: Besok kamu punya tugas dengan tenggat jam 23.59. Rencanamu mulai jam 19.00. Jam 19.00 kamu lelah, jadi kamu power nap dan pasang alarm jam 19.45. Alarm berbunyi, tapi kamu masih mengantuk. Lalu ada chat masuk dari teman yang mengajak ngobrol di grup. Tuliskan respons yang benar-benar kamu jalankan saat itu, bukan niat. Kalimat apa yang kamu katakan pada dirimu, dan apa tindakan pertamamu?
+Jawabanmu di tahap ini saya simpan sebelum profil Fajar diungkapkan.
 
-**U022:** Saat terbangun, tentu pertama lihat jam. Lalu lihat sekilas obrolan teman, jika hanya obrolan main main, bukan hal yang penting, maka saya akan menjauhkan distraksi tersebut. Jika dirasa masih mengantuk, setudaknya energi saya sudah jauh lebih terisi dibanding sebelumnya. Untuk mengurangi rasa kantuk itu, saya akan membasuh wajah atau mengonsumsi kafein
+Bagaimana kamu membaca status dirimu dan status Fajar di akhir simulasi ini? Untuk dirimu: apa yang sudah berubah dan apa yang belum. Untuk Fajar: apa hambatannya menurutmu, dan sejauh mana ia sudah bergerak. Sertakan bukti dari percakapan tadi, dan sebutkan apa yang akan kamu revisi.
 
-**AI023:** Respons uji ulang tercatat: lihat jam, cek chat sekilas lalu jauhkan kalau tidak penting, lalu basuh wajah atau minum kafein untuk mengurangi kantuk. Ada satu titik rawan. Kamu memilih “lihat sekilas obrolan teman” dulu. Misalkan obrolannya ternyata seru dan kamu mulai ikut membalas. Kalimat apa yang kamu katakan pada dirimu di detik itu, dan indikator apa yang kamu pakai malam itu untuk menilai bahwa responsmu berhasil?
+**U019:**
 
-**U023:** Yang saya katakan: "Ingat kamu bangun untuk mulai kerja. Masih ngantuk kan? Kalo pada akhirnya ga ngerjain tugas ya tidur aja lagi. Tapi ingat, waktu terus berjalan. Yuk cuci muka atau bikin kopi"
+Menurut saya, pada akhir simulasi ini, saya dan Fajar sama-sama menunjukkan perkembangan, tetapi dalam bentuk yang berbeda. Saya mengalami perubahan dalam cara memahami dan mengelola diri sendiri, sedangkan Fajar mulai menemukan metode latihan yang lebih sesuai dengan hambatannya.
 
-Jika obrolan teman hanya seru namun tidak penting, meski hati saya berkehendak, namun otak saya akan terus mendorong untuk menjauhkan itu dan mulai bangun. Saya harus bisa mengendalikan diri sendiri,
+1. Status diri saya
 
-Misal pada jam 19.45 saya terbangun, mungkin 2-3 menit untuk melihat chat sekilas. Lalu otak saya akan kembali mengambil alih dan mulai menyalakan laptop. Sambil laptop menyala, saya ke kamar mandi untuk membasuh wajah
+Apa yang sudah berubah:
 
-**AI024:** Tercatat. Tindakanmu: cek chat 2–3 menit, lalu nyalakan laptop, dan basuh wajah sambil menunggu laptop menyala. Pertanyaan terakhir di uji ulang. Kamu belum menyebut indikator keberhasilannya. Jam berapa paling lambat kamu sudah benar-benar mengerjakan tugas, sehingga malam itu bisa disebut berhasil? Dan kalau ternyata lewat dari jam itu, apa yang kamu lakukan?
+Saya merasa sudah lebih memahami penyebab kebiasaan menunda pekerjaan. Awalnya, saya menganggap masalahnya adalah kurangnya disiplin dan sering kali langsung menyalahkan diri sendiri.
 
-**U024:** Jika cuci muka plus membuat kopi, maka paling lambat saya mulai adalah jam 20.00. Kalau ternyata lewat, akan tetap saya mulai
+Namun, setelah melalui dialog diri, saya menyadari bahwa saya perlu membedakan antara kelelahan yang benar-benar membutuhkan istirahat dan keinginan untuk menghindari pekerjaan.
+
+Buktinya, saya mengubah pesan kepada diri sendiri dari sekadar menyuruh untuk segera bekerja menjadi pendekatan yang lebih realistis, yaitu memulai tugas sedikit demi sedikit dan memberikan kesempatan untuk beristirahat jika memang diperlukan.
+
+Saya juga sudah memiliki rencana konkret berupa pola 5–25–5 menit, indikator keberhasilan, dan evaluasi mingguan.
+
+Apa yang belum berubah:
+
+Saya belum bisa memastikan bahwa kebiasaan menunda tersebut benar-benar berkurang karena semua rencana masih sebatas komitmen. Saya belum membuktikan bahwa saya mampu menjalankannya secara konsisten dalam kehidupan sehari-hari.
+
+Selain itu, saya masih memiliki kecenderungan mencari pembenaran ketika ingin menunda pekerjaan, terutama ketika merasa lelah atau melihat tenggat waktu yang masih lama.
+
+2. Status Fajar
+
+Menurut saya, hambatan utama Fajar bukan terletak pada kemampuannya untuk memulai latihan, melainkan mempertahankan konsistensi dan mengevaluasi perkembangan belajarnya.
+
+Hal ini terlihat dari pernyataannya:
+
+- Fajar mengatakan bahwa dirinya sudah sering memulai latihan, tetapi kesulitan untuk bertahan.
+
+- Ia menganggap evaluasi setelah latihan sebagai kegiatan yang membuang waktu.
+
+- Ia merasa sudah banyak berlatih, tetapi tidak mengetahui apakah kemampuannya benar-benar berkembang.
+
+Sejauh mana Fajar sudah bergerak?
+
+Menurut saya, Fajar sudah menunjukkan kemajuan awal. Ia menerima metode latihan 25 menit dengan pembagian waktu yang jelas, kemudian bersedia mencoba selama satu minggu.
+
+Ia juga menerima penyederhanaan evaluasi menjadi satu kalimat dengan pola:
+
+"Hari ini saya berhasil ..., tetapi masih ..., sehingga besok saya akan ...."
+
+Bahkan, ia menyatakan akan membandingkan catatan hari pertama dan hari ketujuh untuk melihat perkembangan dirinya.
+
+Namun, saya belum bisa menyimpulkan bahwa Fajar sudah berhasil membangun konsistensi karena ia baru menyatakan kesediaan untuk mencoba, belum menunjukkan hasil pelaksanaannya.
+
+3. Apa yang akan saya revisi?
+
+Ada beberapa hal yang ingin saya perbaiki dari pendekatan saya sendiri maupun pendekatan yang saya berikan kepada Fajar.
+
+1. Lebih realistis dalam menentukan target. Saya tidak ingin membuat jadwal yang terlalu ideal tetapi sulit dijalankan.
+
+2. Mengutamakan tindakan daripada motivasi. Saya perlu membuktikan disiplin melalui kebiasaan kecil, bukan hanya membuat pernyataan bahwa saya ingin berubah.
+
+3. Membiasakan evaluasi sederhana. Saya akan mencatat perkembangan dan hambatan agar dapat mengetahui apakah strategi yang digunakan benar-benar efektif.
+
+4. Tidak menganggap kegagalan sebagai akhir. Jika suatu hari saya kembali menunda pekerjaan, saya akan mengevaluasi penyebabnya dan mencoba memperbaiki strategi.
+
+4. Kesimpulan
+
+Dari simulasi ini, saya menyadari bahwa memahami masalah merupakan langkah awal, tetapi belum cukup untuk menghasilkan perubahan.
+
+Saya sudah memiliki kesadaran yang lebih baik mengenai kebiasaan menunda dan rencana untuk mengatasinya. Fajar juga sudah menemukan pendekatan latihan yang menurutnya realistis untuk dicoba.
+
+Namun, baik saya maupun Fajar masih berada pada tahap komitmen dan percobaan awal. Perubahan yang sesungguhnya baru dapat dinilai setelah strategi tersebut diterapkan secara konsisten dan menghasilkan perkembangan yang bisa dibuktikan.
+
+Hal terpenting yang saya pelajari adalah bahwa memimpin diri sendiri bukan berarti memaksakan segala sesuatu, melainkan mampu memahami kondisi diri, mengambil keputusan secara sadar, dan bertanggung jawab atas tindakan yang dilakukan.
+
+**AI020:**
+
+Evaluasi sementaramu sudah tersimpan sebelum profil diungkapkan.
+
+Satu pertanyaan lagi untuk tahap ini:
+
+Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya? Jawab untuk dua sisi: dialog dengan dirimu sendiri, dan percakapan dengan Fajar.
+
+**U020:**
+
+Menurut saya, rasa dipercaya dan dipedulikan muncul ketika komunikasi dilakukan dengan memahami kondisi seseorang, tidak menghakimi, serta memberikan solusi yang realistis. Hal tersebut terlihat dalam dua situasi, yaitu ketika saya berdialog dengan diri sendiri dan ketika berbicara dengan Fajar.
+
+1. Dialog dengan diri sendiri
+
+Pesan yang membantu rasa dipercaya dan dipedulikan:
+
+Pesan yang mengakui bahwa saya mungkin benar-benar lelah dan tidak harus menyelesaikan seluruh tugas sekaligus.
+
+Contohnya:
+
+"Kalau memang kamu benar-benar lelah, tidak apa-apa untuk beristirahat. Kamu tidak harus memaksakan diri menyelesaikan semuanya sekarang. Namun, cobalah untuk memulai sedikit saja."
+
+Pesan tersebut membuat saya merasa lebih dipahami karena tidak mengabaikan kondisi diri sendiri. Buktinya, ketika membandingkan pesan pertama dan kedua, saya merasa lebih dihargai dan tidak terlalu defensif terhadap ajakan untuk mulai bekerja.
+
+Pesan yang menghambat rasa dipercaya:
+
+Pesan pertama yang terlalu menekankan bahwa saya harus segera mulai bekerja.
+
+Contohnya:
+
+"Kenapa harus menunggu besok kalau sebenarnya kamu punya waktu untuk mengerjakannya sekarang?"
+
+Meskipun maksudnya baik, pesan tersebut membuat saya merasa tersindir dan seolah-olah tidak memiliki kesempatan untuk beristirahat. Buktinya, saya langsung memberikan bantahan dengan alasan sedang lelah, ingin menikmati waktu luang, dan masih memiliki banyak waktu.
+
+2. Percakapan dengan Fajar
+
+Pesan yang membantu rasa dipercaya dan dipedulikan:
+
+Pesan yang memberikan solusi konkret serta menyesuaikan diri dengan keberatan Fajar.
+
+Contohnya, ketika saya menyederhanakan evaluasi dari tiga poin menjadi satu kalimat:
+
+"Hari ini saya berhasil ..., tetapi masih ..., sehingga besok saya akan ...."
+
+Pesan tersebut membuat Fajar merasa bahwa metode yang ditawarkan tidak terlalu membebani dirinya.
+
+Buktinya, Fajar merespons:
+
+"Nah, pola 'berhasil…, tapi masih…, jadi besok…' itu enak, tinggal isi titik-titiknya."
+
+Ia bahkan bersedia mencoba metode tersebut selama satu minggu.
+
+Pesan yang menghambat rasa dipercaya:
+
+Pada awal percakapan, saya terlalu banyak menjelaskan manfaat produktivitas secara umum, seperti meningkatkan konsistensi, produktivitas, dan mengurangi beban pikiran.
+
+Meskipun secara teori benar, penjelasan tersebut belum menjawab kebutuhan Fajar.
+
+Buktinya, Fajar mengatakan:
+
+"Yang lainnya kedengaran kayak teori produktivitas yang sering saya baca. Saya sebenarnya udah sering mulai, yang susah itu bertahannya."
+
+Dari respons tersebut, saya menyadari bahwa nasihat yang terlalu umum dapat membuat seseorang merasa tidak benar-benar didengarkan.
+
+3. Kesimpulan pribadi
+
+Dari kedua pengalaman tersebut, saya belajar bahwa rasa dipercaya dan dipedulikan tidak dibangun hanya melalui niat baik, tetapi juga melalui cara menyampaikan pesan.
+
+Ketika berbicara kepada diri sendiri, saya perlu menghindari sikap terlalu keras yang justru membuat saya defensif. Saya harus mampu memahami kondisi diri tanpa kehilangan tanggung jawab.
+
+Ketika berbicara dengan orang lain, saya perlu mendengarkan hambatan mereka terlebih dahulu sebelum memberikan solusi.
+
+Saya menyimpulkan bahwa komunikasi yang efektif harus memiliki dua unsur: empati untuk membuat seseorang merasa dipahami dan kejelasan untuk membantunya mengambil tindakan.
+
+
+### Uji ulang
+
+**AI021:**
+
+Jawabanmu sudah tercatat.
+
+Pengungkapan profil pembanding (setelah evaluasi sementara disimpan)
+
+| Aspek | Profil Fajar (K1-06) |
+|---|---|
+| Peran | Teman pembanding; kesulitan mempertahankan latihan kemampuan baru |
+| Hambatan A (kemauan) | Pragmatis, tidak sabar pada teori panjang |
+| Hambatan K (pemahaman) | Belum memahami risiko latihan yang tergesa-gesa |
+| Hambatan S (kemampuan) | Cepat mencoba, tetapi lemah dalam dokumentasi; butuh checklist dan contoh langsung |
+| Preferensi (fiktif) | ESTP: langsung, contoh nyata, hasil cepat |
+| Stimulus efektif | Menghargai waktunya, tidak menekan, contoh singkat, percobaan kecil dengan batas dan checklist |
+| Syarat aksi | Langkah pertama, waktu, tanggung jawab, dukungan, dan indikator |
+
+Profil ini hanya untuk perbandingan, bukan untuk menilai dirimu.
+
+Tahap E — Uji ulang diri (situasi hipotetis)
+
+Rabu malam, pukul 20.15. Kamu baru pulang dari rapat organisasi yang molor. Tugas pemrograman berikutnya harus dikumpulkan Jumat pukul 23.59, dan kamu belum membukanya sama sekali. Kamu duduk di kasur, HP di tangan, dan kalimat yang sudah kamu kenal muncul lagi: "Nanti saja, besok pagi lebih segar."
+
+Tuliskan apa yang benar-benar kamu lakukan dan katakan kepada dirimu dalam 10 menit pertama setelah kalimat itu muncul. Jangan hanya niat; tulis langkah dan kata-katanya.
+
+**U021:**
+
+Jika saya berada dalam situasi tersebut, saya tidak akan langsung memaksakan diri untuk menyelesaikan tugas pemrograman malam itu. Saya baru saja pulang dari rapat organisasi yang molor, sehingga saya perlu mempertimbangkan kondisi fisik dan mental saya. Namun, saya juga tidak ingin kembali menggunakan rasa lelah sebagai alasan untuk menghindari tanggung jawab.
+
+Berikut tindakan yang benar-benar akan saya lakukan dalam 10 menit pertama.
+
+Menit 0–2: Berhenti dan menyadari kondisi diri
+
+Saya akan meletakkan HP sejenak, menarik napas, dan bertanya kepada diri sendiri:
+
+"Apakah saya benar-benar kelelahan setelah rapat, atau sebenarnya saya hanya enggan menghadapi tugas yang belum saya pahami?"
+
+Saya akan mencoba menjawab pertanyaan tersebut dengan jujur, tanpa menyalahkan diri sendiri.
+
+Menit 2–4: Mengubah pola pikir
+
+Saya akan mengatakan kepada diri sendiri:
+
+"Saya tahu kamu lelah setelah rapat organisasi. Kamu boleh beristirahat, tetapi jangan sampai istirahat malam ini membuat pekerjaanmu semakin berat besok. Tenggatnya memang masih Jumat malam, tetapi bukan berarti kamu harus menunggu sampai mendekati tenggat untuk mulai mengerjakannya."
+
+Menit 4–7: Membuka dan memahami tugas
+
+Saya akan mengambil laptop, membuka instruksi tugas pemrograman, membaca ketentuannya, dan mengidentifikasi bagian-bagian yang harus dikerjakan.
+
+Saya belum menargetkan untuk menyelesaikan soal. Target saya hanya memahami apa yang diminta dan mengetahui tingkat kesulitan tugas tersebut.
+
+Menit 7–10: Membuat langkah pengerjaan
+
+Saya akan mencatat tiga hal:
+
+1. Bagian tugas yang harus dikerjakan.
+
+2. Bagian yang kemungkinan membutuhkan waktu atau pemahaman lebih.
+
+3. Target pengerjaan untuk hari Kamis agar tugas dapat diselesaikan sebelum Jumat malam.
+
+Setelah itu, saya akan menentukan waktu belajar berikutnya dan meletakkan HP agar tidak kembali terdistraksi.
+
+Komitmen kepada diri sendiri
+
+Kalimat yang akan saya pegang dalam situasi tersebut adalah:
+
+"Saya tidak harus menyelesaikan semuanya malam ini, tetapi saya harus berhenti menghindari pekerjaan ini. Saya sudah membuka tugasnya, memahami apa yang harus dilakukan, dan menentukan langkah berikutnya. Jika memang tubuh saya membutuhkan istirahat, saya akan beristirahat tanpa merasa bersalah. Namun, besok saya harus menjalankan rencana yang sudah saya buat, bukan kembali mencari alasan untuk menunda."
+
+Indikator keberhasilan 10 menit pertama: Laptop sudah terbuka, instruksi tugas sudah dibaca, gambaran pengerjaan sudah diketahui, dan target berikutnya sudah ditentukan.
+
+Bagi saya, keberhasilan dalam situasi ini bukan berarti harus langsung produktif selama berjam-jam, melainkan mampu mengambil tindakan meskipun sedang lelah dan tidak memiliki motivasi yang besar.
+
+**AI022:**
+
+Respons 10 menit pertamamu sudah tercatat, lengkap dengan kalimat komitmen dan indikatornya.
+
+Uji ulang, lanjutan (masih hipotetis)
+
+Kamis, pukul 19.30. Sesuai rencanamu, kamu sudah duduk di depan laptop. Tapi setelah 20 menit, kamu tersangkut di satu bagian logika program yang belum kamu pahami. Kodenya error terus dan tidak ada kemajuan. Pikiran yang muncul: "Udahlah, ini susah. Mending istirahat dulu, nanti malam atau besok aja lanjut."
+
+Apa yang kamu lakukan sekarang? Tulis langkah dan kata-katamu kepada dirimu, alasannya, dan bagaimana kamu menilai apakah langkah itu berhasil.
+
+**U022:**
+
+Jika saya berada dalam situasi tersebut, saya akan berusaha untuk tidak langsung meninggalkan tugas hanya karena mengalami kesulitan. Saya menyadari bahwa bagian tersulit dalam mengerjakan tugas pemrograman terkadang bukan memulai, melainkan menghadapi masalah ketika solusi yang dicoba terus-menerus tidak berhasil.
+
+Berikut langkah yang akan saya lakukan.
+
+1. Berhenti sejenak dan mengidentifikasi masalah (5 menit)
+
+Saya akan berhenti mengetik kode selama beberapa menit, membaca kembali pesan error, dan mencari tahu bagian mana yang menyebabkan program tidak berjalan.
+
+Saya akan mengatakan kepada diri sendiri:
+
+"Oke, sepertinya bagian ini memang lebih sulit dari yang saya bayangkan. Tidak apa-apa kalau belum berhasil. Jangan langsung menyerah hanya karena kode mengalami error. Coba pahami dulu kesalahannya, daripada terus mengubah kode tanpa mengetahui penyebabnya."
+
+2. Memecah masalah menjadi bagian kecil (10 menit)
+
+Saya akan mencoba mengisolasi bagian kode yang bermasalah, memeriksa alur logikanya, dan menguji kemungkinan penyebab error satu per satu.
+
+Jika masih belum menemukan solusi, saya akan membaca kembali materi perkuliahan atau mencari contoh serupa untuk membantu memahami konsep yang belum saya kuasai.
+
+Saya akan mengingatkan diri sendiri:
+
+"Kamu tidak harus langsung menemukan jawabannya. Fokus saja memahami satu bagian yang belum kamu mengerti. Kalau kamu terus mencoba dengan cara yang lebih terarah, setidaknya kamu mendapatkan sesuatu dari proses ini."
+
+3. Meminta bantuan jika diperlukan (5 menit)
+
+Jika setelah mencoba beberapa pendekatan saya masih mengalami kesulitan, saya akan bertanya kepada teman atau mencari bantuan dari sumber belajar yang relevan.
+
+Saya tidak ingin menghabiskan terlalu banyak waktu mengulang kesalahan yang sama tanpa mendapatkan pemahaman baru.
+
+4. Menentukan apakah perlu melanjutkan atau beristirahat
+
+Jika saya mulai memahami masalah dan masih memiliki energi, saya akan melanjutkan pengerjaan.
+
+Namun, jika saya benar-benar kelelahan atau konsentrasi sudah menurun, saya akan mengambil waktu istirahat sekitar 10–15 menit. Setelah itu, saya akan mengevaluasi apakah masih mampu melanjutkan.
+
+Jika belum memungkinkan, saya akan mencatat bagian yang belum terselesaikan dan menentukan waktu spesifik untuk melanjutkannya.
+
+5. Bagaimana saya menilai keberhasilannya?
+
+Saya akan menggunakan beberapa indikator:
+
+* Saya berhasil mengidentifikasi penyebab error atau setidaknya mempersempit kemungkinan penyebabnya.
+
+* Saya memahami bagian logika program yang sebelumnya membingungkan.
+
+* Saya tidak langsung meninggalkan tugas ketika menghadapi kesulitan.
+
+* Jika membutuhkan bantuan atau istirahat, saya memiliki rencana yang jelas untuk kembali mengerjakannya.
+
+Kesimpulan dan pesan kepada diri sendiri
+
+"Jangan jadikan kesulitan sebagai alasan untuk berhenti. Kamu memang belum memahami bagian ini, tetapi bukan berarti kamu tidak mampu mempelajarinya. Tidak masalah jika membutuhkan waktu lebih lama atau bantuan orang lain. Yang penting, setiap kali kamu menghadapi hambatan, pastikan kamu mendapatkan pemahaman atau kemajuan dari usaha yang sudah dilakukan. Kalau memang lelah, istirahatlah. Namun, jangan lupa kembali pada tanggung jawab yang sudah kamu mulai."
+
+Menurut saya, disiplin diri bukan hanya tentang kemampuan memulai pekerjaan tepat waktu, tetapi juga kemampuan bertahan ketika menghadapi kesulitan, mengetahui kapan harus meminta bantuan, dan bertanggung jawab untuk menyelesaikan apa yang sudah dimulai.
+
+**AI023:**
+
+Respons uji ulangmu sudah tercatat. Isinya: membaca error, memecah masalah, batas waktu sebelum minta bantuan, aturan istirahat, dan empat indikator.
+
+Uji ulang, bagian pembanding (Fajar, hari ke-4 dari percobaan seminggu)
+
+Fajar: "Eh, update nih. Hari 1 sama 2 lancar, saya nyatet satu kalimat kayak yang kamu bilang. Tapi hari 3 latihannya lebih susah, saya bingung mulai dari mana, ujungnya cuma buka-buka materi 25 menit terus nggak nyatet apa-apa. Hari ini rasanya males lanjut, soalnya kemarin kayak nggak ada hasilnya. Kalau gini, mending ganti metode aja nggak sih?"
+
+Silakan tulis tanggapanmu kepada Fajar.
+
+**U023:**
+
+Fajar, menurut saya kamu tidak perlu langsung mengganti metode hanya karena satu hari latihan tidak berjalan sesuai harapan. Justru, pengalaman hari ketiga itu bisa menjadi bahan evaluasi untuk mengetahui bagian mana dari metode yang perlu diperbaiki.
+
+Saya melihat ada dua hal yang perlu kita perhatikan.
+
+Pertama, masalahmu bukan berarti metode 25 menit tidak berhasil.
+
+Hari pertama dan kedua kamu bisa menjalankan latihan sekaligus membuat catatan. Itu menunjukkan bahwa metode tersebut sebenarnya bisa kamu jalankan. Namun, ketika materi menjadi lebih sulit pada hari ketiga, kamu kebingungan menentukan langkah awal.
+
+Menurut saya, masalahnya sekarang bukan pada durasi latihan, melainkan pada cara menentukan target latihan ketika menghadapi materi yang sulit.
+
+Kedua, jangan menganggap latihanmu hari ketiga sia-sia.
+
+Meskipun kamu belum berhasil menyelesaikan latihan, kamu sebenarnya sudah menemukan bahwa ada bagian materi yang belum kamu pahami. Itu tetap merupakan informasi yang berguna untuk menentukan apa yang perlu dipelajari berikutnya.
+
+Kalau saya berada di posisimu, saya akan mencoba sedikit mengubah metode tanpa meninggalkan pola dasarnya.
+
+Untuk latihan berikutnya, coba lakukan ini:
+
+1. 5 menit pertama: Tentukan satu bagian materi yang ingin dipahami. Jangan langsung menargetkan menyelesaikan banyak soal.
+
+2. 15 menit berikutnya: Pelajari satu contoh, kemudian coba kerjakan sendiri. Kalau kesulitan, tandai bagian yang belum dipahami.
+
+3. 5 menit terakhir: Buat satu kalimat evaluasi, misalnya: "Hari ini saya belum berhasil menyelesaikan latihan, tetapi saya menemukan bahwa saya masih kesulitan memahami konsep dasarnya."
+
+Saya juga ingin menyarankan agar kamu tidak memaksakan diri menyelesaikan materi sulit sendirian. Kalau sudah mencoba tetapi masih bingung, kamu boleh bertanya kepada teman atau mencari contoh penyelesaian.
+
+Untuk sementara, pertahankan metode ini sampai hari ketujuh. Kita evaluasi hasilnya setelah satu minggu, bukan hanya berdasarkan satu hari yang kurang berhasil.
+
+Saya ingin kamu ingat satu hal, Fajar: konsistensi bukan berarti setiap hari harus menghasilkan pencapaian besar. Konsistensi berarti tetap bersedia belajar, mengevaluasi kesalahan, dan mencoba kembali meskipun kemarin belum berhasil.
+
 
 ### Hasil dan refleksi
 
-**AI025:** Indikator tercatat: paling lambat mulai jam 20.00. Kalau lewat, kamu tetap mulai. Tahap F: Hasil dan refleksi. Lihat seluruh sesi ini, dari awal sampai uji ulang. Apa yang berubah pada dirimu, dalam hal: sikap (A), misalnya cara memandang rasa malas dan lelah; pengetahuan (K), misalnya hal baru yang kamu sadari tentang penyebab menunda; keterampilan (S), misalnya cara baru yang sekarang bisa kamu jalankan? Lalu, apa kekuatan dan kelemahan dirimu dalam memimpin diri yang paling terlihat dari sesi ini?
+**AI024:**
 
-**U025:** A: Saya pasti lebih menghormati waktu saya. Lelah dan malas bukan halangan, karena setelah itu akan selalu ada waktu untuk istirahat dan bermain
-B: Saya menyadari, kadang rasa malas itu muncul dari distraksi. Sedangkan lelah adalah dari tidak efisiennya penggunaan waktu. DI situ lah menyusun jadwal berperan
-S: Sekarang saya mulai menyusun jadwal sendiri dan melakukan keseharian dengan lebih teratur dan efisien
+Fajar: "Panjang juga ya, haha. Tapi intinya kena: yang diganti targetnya, bukan metodenya. Contoh kalimat 'belum berhasil, tapi nemu kalau saya masih bingung di konsep dasarnya' itu bikin hari ketiga kerasa ada gunanya."
 
-**AI026:** Perubahan ASK tercatat. Dua pertanyaan lagi: 1. Kekuatan dan kelemahan dirimu dalam memimpin diri, mana yang paling terlihat dari sesi ini? 2. (Pertanyaan netral) Dalam percakapan dengan dirimu sendiri dan dengan Fajar, pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?
+"Oke, saya lanjut sampai hari ketujuh. Besok saya coba satu contoh dulu, baru ngerjain sendiri. Kalau mentok, saya tanya teman, nggak saya diemin."
 
-**U026:** Kekuatan yang saat ini saya miliki, yang saya yakini adalah saya memiliki pikiran yang lebih kuat daripada perasaan saya. Maka dari itu, setiap keinginan saya melalui hati dapat saya kendalikan melalui otak saya. Dan kelemahan yang bisa saya rasakan adalah distraksi dari luar. Namun hal itu dapat dihindari dengan mengurangi penggunaan elektronik dan sosial media dengan menjauhkannya saat saya benar-benar ingin fokus. dalam percakapan saya dengan Fajar, yang membantu saya untuk dipercaya atau dipedulikan adalah saya harus paham kondisi mereka dan jika bisa melihat permasalahan dari sudut pandang mereka. Sedangkan yang bisa menghambat adalah beberapa kali saya melakukan refleksi terhadap diri saya sendiri sehingga hal yang seharusnya membantu itu kadang dapat menghambat. Namun sekali lagi saya memiliki pikiran yang masih menguasai tubuh saya sehingga itu dapat diatur dan diutamakan untuk tetap melihat sudut pandang dari lawan bicara.
+[Uji ulang selesai]
 
-**AI027:** Tercatat. Pertanyaan refleksi terakhir: 1. Apakah tujuanmu tercapai dalam sesi ini? Ingat tujuan awalnya: begitu tahu kapan harus mulai, benar-benar mulai sesuai rencana. 2. Satu pelajaran utama yang kamu bawa dari sesi ini. 3. Satu tindak lanjut konkret yang akan kamu lakukan minggu ini, dengan waktunya.
+Tahap F — Hasil dan refleksi
 
-**U027:** Berpindah dari rasa malas ke sesuatu yang jauh lebih rajin itu memerlukan waktu. Namun setidaknya saya melihat ada perkembangan di mana saya mulai bergerak saat akan ingin mengerjakan sesuatu. Meskipun pada awalnya tidak konsisten, namun melihat setiap kali reward yang saya dapatkan setelah melakukan hal yang teratur tersebut, itu membuat saya ketagihan untuk menjadi lebih rajin dan tidak menunda-nunda, serta menggunakan waktu saya seefisien mungkin. Satu pelajaran yang saya bawa dari sesi ini, rasa malas dan rasa lelah itu bukan halangan. Itu memang menggoda, namun ada hal yang jauh lebih penting dan harus diprioritaskan. Istirahat dan main itu bisa kapan saja dan pasti akan selalu ada waktu untuk hal tersebut. Untuk tindakan lanjut saya yang akan saya lakukan minggu ini, saya akan tetap meneruskan apa yang sudah saya lakukan karena saya merasakan sendiri perubahannya meskipun tidak instan namun perlahan, dan saya merasakan sendiri perkembangannya.
+Pertanyaan pertama di tahap ini:
+
+Setelah seluruh sesi, apa yang berubah dari sikap/kemauan, pemahaman, dan kemampuanmu terkait manajemen waktu, dan bagaimana kesimpulan SWOT-mu sekarang dibandingkan di awal? Sebutkan juga sejauh mana tujuan awalmu tercapai di sesi ini.
+
+**U024:**
+
+Setelah mengikuti seluruh rangkaian sesi ini, saya merasa mendapatkan pemahaman yang lebih baik mengenai diri sendiri, terutama terkait manajemen waktu, disiplin diri, dan kebiasaan menunda pekerjaan. Perubahan terbesar yang saya rasakan bukan berarti saya sudah sepenuhnya menjadi pribadi yang disiplin, melainkan saya sekarang memiliki cara pandang dan strategi yang lebih jelas untuk mengatasi hambatan tersebut.
+
+1. Perubahan sikap dan kemauan
+
+Di awal sesi, saya sebenarnya sudah memiliki keinginan untuk menjadi lebih disiplin, tetapi sering kali masih kesulitan mengubah keinginan tersebut menjadi tindakan nyata.
+
+Saya juga cenderung memberikan toleransi berlebihan kepada diri sendiri dengan mengatakan bahwa tugas masih bisa dikerjakan besok.
+
+Setelah melalui dialog diri dan uji ulang, saya menyadari bahwa saya perlu menyeimbangkan pemahaman terhadap kondisi diri dengan tanggung jawab.
+
+Sekarang, saya ingin membiasakan diri untuk tidak langsung menuruti keinginan menunda. Ketika merasa malas atau lelah, saya akan terlebih dahulu mengevaluasi kondisi diri, kemudian menentukan apakah perlu beristirahat atau mulai mengerjakan tugas dalam skala kecil.
+
+2. Perubahan pemahaman
+
+Sebelumnya, saya menganggap manajemen waktu terutama berkaitan dengan membuat jadwal dan menentukan prioritas.
+
+Namun, sekarang saya memahami bahwa manajemen waktu juga berkaitan erat dengan kemampuan mengelola diri sendiri.
+
+Beberapa pemahaman baru yang saya dapatkan adalah:
+
+- Menunda pekerjaan tidak selalu disebabkan oleh kekurangan waktu, tetapi bisa berasal dari kebiasaan mencari pembenaran.
+
+- Istirahat bukan sesuatu yang salah, tetapi perlu dibedakan dari perilaku menghindari tanggung jawab.
+
+- Memulai pekerjaan dengan langkah kecil lebih realistis daripada menunggu motivasi muncul.
+
+- Menghadapi kesulitan tidak berarti harus berhenti. Kita bisa memecah masalah, mencari bantuan, dan mengevaluasi pendekatan.
+
+- Disiplin bukan berarti harus produktif setiap saat, tetapi mampu mempertahankan tanggung jawab secara konsisten.
+
+3. Perubahan kemampuan
+
+Dari sisi kemampuan, saya sekarang memiliki beberapa strategi konkret yang sebelumnya belum saya susun secara terstruktur.
+
+Kemampuan | Strategi yang akan diterapkan
+
+Mengelola waktu | Membuat jadwal mingguan dan menentukan prioritas harian.
+
+Memulai pekerjaan | Menggunakan langkah awal selama 5 menit.
+
+Menjaga fokus | Menggunakan teknik Pomodoro 25 menit.
+
+Mengatasi hambatan | Memecah masalah menjadi bagian kecil.
+
+Mengelola kelelahan | Membedakan kebutuhan istirahat dan keinginan menunda.
+
+Mengevaluasi diri | Melakukan evaluasi mingguan dan mencatat perkembangan.
+
+Saya juga belajar dari percakapan dengan Fajar bahwa strategi yang baik harus disesuaikan dengan hambatan yang dihadapi. Tidak cukup hanya memberikan motivasi, tetapi perlu memberikan contoh dan langkah yang bisa langsung diterapkan.
+
+4. Perbandingan analisis SWOT
+
+Menurut saya, terdapat perubahan dalam cara saya memandang kekuatan, kelemahan, peluang, dan ancaman diri sendiri.
+
+Aspek | Analisis awal | Analisis sekarang
+
+Strengths | Memiliki keinginan berkembang dan mampu beradaptasi. | Selain itu, saya mampu mengenali pola penundaan dan menyusun strategi untuk mengatasinya.
+
+Weaknesses | Sering menunda, mudah terdistraksi, dan tidak konsisten. | Saya menyadari bahwa saya juga sering menggunakan alasan kelelahan dan tenggat waktu yang masih lama untuk membenarkan penundaan.
+
+Opportunities | Tersedia aplikasi produktivitas dan lingkungan pertemanan yang suportif. | Saya juga dapat memanfaatkan teknik belajar terstruktur, evaluasi mandiri, dan bantuan teman ketika mengalami kesulitan.
+
+Threats | Jadwal kuliah padat, media sosial, dan kelelahan. | Ancaman tersebut masih ada, terutama ketika menghadapi tugas sulit, kegiatan organisasi yang menyita waktu, dan penurunan motivasi.
+
+Perubahan penting dalam SWOT saya adalah saya sekarang lebih memahami hubungan antara kelemahan dan ancaman yang saya hadapi. Misalnya, jadwal organisasi yang padat dapat menjadi ancaman, tetapi dampaknya akan semakin besar apabila saya tidak mampu mengelola kecenderungan menunda pekerjaan.
+
+5. Sejauh mana tujuan awal tercapai?
+
+Tujuan awal saya adalah mengembangkan kemampuan manajemen waktu dan disiplin diri, mengurangi kebiasaan menunda pekerjaan, serta membangun kebiasaan belajar yang lebih konsisten.
+
+Menurut saya, tujuan tersebut sudah tercapai pada tingkat pemahaman, kesadaran diri, dan penyusunan strategi, tetapi belum sepenuhnya tercapai pada tingkat perubahan perilaku.
+
+Saya belum bisa mengatakan bahwa saya sudah berhasil mengurangi kebiasaan menunda karena strategi yang disusun masih perlu dibuktikan melalui penerapan sehari-hari.
+
+Untuk mengukur perkembangan selanjutnya, saya ingin mencoba menerapkan strategi tersebut selama satu bulan dengan indikator:
+
+1. Memulai tugas lebih awal daripada biasanya.
+
+2. Menyelesaikan tugas sesuai tenggat waktu.
+
+3. Mengurangi frekuensi menunda pekerjaan.
+
+4. Melakukan evaluasi mingguan secara konsisten.
+
+6. Kesimpulan refleksi
+
+Secara keseluruhan, sesi ini membantu saya memahami bahwa tantangan terbesar dalam mengembangkan disiplin diri bukan sekadar mengetahui apa yang harus dilakukan, melainkan memiliki kemampuan untuk benar-benar melakukannya ketika menghadapi rasa malas, kelelahan, dan kesulitan.
+
+Saya belajar untuk tidak terlalu keras kepada diri sendiri, tetapi juga tidak terus-menerus memberikan pembenaran atas kebiasaan buruk.
+
+Saya ingin menjadi mahasiswa yang tidak hanya pandai membuat rencana, tetapi juga mampu bertanggung jawab untuk menjalankannya. Bagi saya, perubahan tidak harus dimulai dengan langkah besar. Perubahan bisa dimulai dari keputusan sederhana untuk berhenti menunda dan mengerjakan satu hal kecil hari ini.
+
+**AI025:**
+
+Refleksi perubahan sikap, pemahaman, kemampuan, SWOT, dan ketercapaian tujuan sudah tercatat.
+
+Pertanyaan terakhir di tahap refleksi:
+
+Stimulus apa yang paling efektif dan paling tidak efektif sepanjang sesi ini, baik untuk dirimu maupun untuk Fajar? Apa satu lesson learned utamamu? Lalu, apa tindak lanjut pertamamu setelah sesi ini: kapan dilakukan, apa bentuknya, dan bagaimana kamu akan memeriksanya?
+
+**U025:**
+
+Setelah mengikuti seluruh sesi ini, saya menyadari bahwa setiap orang membutuhkan pendekatan yang berbeda untuk mengatasi hambatan belajar. Bahkan, cara saya memotivasi diri sendiri belum tentu efektif jika diterapkan kepada orang lain.
+
+Berikut refleksi saya.
+
+1. Stimulus paling efektif dan paling tidak efektif
+
+A. Untuk diri sendiri
+
+* Paling efektif: Pesan yang menggabungkan empati dengan dorongan untuk bertindak. Contohnya, mengakui bahwa saya mungkin benar-benar lelah, tetapi tetap mengajak saya memulai tugas dari langkah kecil. Pendekatan ini membuat saya tidak merasa disalahkan dan lebih terbuka untuk mengevaluasi diri.
+
+* Paling tidak efektif: Teguran yang terlalu keras seperti "Kenapa harus menunggu besok kalau sebenarnya kamu punya waktu sekarang?" Kalimat tersebut justru membuat saya merasa tersindir dan defensif karena seolah-olah tidak memberikan ruang untuk beristirahat.
+
+B. Untuk Fajar
+
+* Paling efektif: Instruksi praktis, contoh langsung, dan target yang sederhana. Contohnya, membagi latihan menjadi 5–15–5 menit serta menggunakan satu kalimat evaluasi: "Hari ini saya berhasil ..., tetapi masih ..., sehingga besok saya akan ...." Fajar menunjukkan respons positif karena metode tersebut dianggap mudah diterapkan dan tidak membuang banyak waktu.
+
+* Paling tidak efektif: Penjelasan panjang mengenai teori produktivitas dan manfaat konsistensi tanpa memberikan contoh tindakan konkret. Buktinya, Fajar mengatakan bahwa penjelasan tersebut terdengar seperti teori yang sering dibacanya dan belum menjawab kesulitan utamanya.
+
+2. Lesson learned utama
+
+Pelajaran terbesar yang saya dapatkan adalah disiplin diri membutuhkan keseimbangan antara memahami diri sendiri dan mempertahankan tanggung jawab.
+
+Saya tidak harus selalu memaksakan diri ketika lelah, tetapi juga tidak boleh menjadikan kelelahan sebagai alasan untuk terus menghindari pekerjaan.
+
+Selain itu, saya belajar bahwa perubahan perilaku lebih mudah dimulai melalui tindakan kecil yang realistis daripada target besar yang sulit dipertahankan.
+
+Dari percakapan dengan Fajar, saya juga belajar bahwa komunikasi yang efektif harus disesuaikan dengan kebutuhan orang yang menerima pesan. Empati membuat seseorang merasa dipahami, sedangkan instruksi konkret membantunya mengambil tindakan.
+
+3. Tindak lanjut pertama setelah sesi
+
+Saya ingin langsung menerapkan strategi yang telah saya susun pada kegiatan perkuliahan berikutnya.
+
+Rencana tindak lanjut pertama
+
+Jumat, 18 Desember 2026
+
+Waktu pelaksanaan: pukul 19.30 WIB
+
+Bentuk kegiatan
+
+1. Memilih satu tugas kuliah yang belum selesai.
+
+2. Membuka dan memahami instruksi tugas selama 5 menit.
+
+3. Mengerjakan tugas dengan fokus selama 25 menit.
+
+4. Beristirahat selama 5 menit.
+
+5. Menulis satu kalimat evaluasi mengenai hasil pengerjaan.
+
+Cara memeriksa keberhasilan
+
+* Apakah saya benar-benar mulai mengerjakan tugas pada waktu yang ditentukan?
+
+* Apakah saya berhasil fokus selama 25 menit?
+
+* Apakah ada kemajuan nyata pada tugas?
+
+* Apakah saya menuliskan evaluasi setelah selesai?
+
+Indikator keberhasilan
+
+Saya berhasil memulai tugas tanpa menundanya dan menghasilkan kemajuan yang dapat diperiksa.
+
+Setelah itu, saya akan melakukan evaluasi setiap akhir minggu dengan melihat catatan pengerjaan, tugas yang berhasil diselesaikan, dan alasan ketika saya kembali menunda pekerjaan.
+
+4. Penutup
+
+Saya menyadari bahwa sesi ini belum secara langsung mengubah kebiasaan saya. Namun, sesi ini memberikan sesuatu yang sebelumnya belum saya miliki, yaitu pemahaman yang lebih mendalam mengenai penyebab penundaan, kemampuan mengevaluasi diri, dan strategi konkret untuk mengatasinya.
+
+Saya ingin membawa satu prinsip dalam kehidupan perkuliahan saya:
+
+"Jangan menunggu sampai memiliki motivasi untuk memulai. Pahami kondisi diri, tentukan langkah yang realistis, lalu bertanggung jawablah untuk menjalankannya."
+
+Bagi saya, keberhasilan mengembangkan disiplin diri bukan diukur dari seberapa sempurna jadwal yang saya buat, melainkan dari seberapa konsisten saya menjalankan tanggung jawab meskipun menghadapi berbagai hambatan.
+
 
 ### Konfirmasi
 
-**AI028:** Refleksi tercatat. Pengungkapan profil pembanding (setelah evaluasimu disimpan): Fajar (K1-06) adalah teman pembanding yang pragmatis, ingin hasil cepat, dan tidak suka teori panjang. Ia cepat mencoba tapi lemah dalam konsistensi, dan butuh checklist serta contoh konkret. Pertanyaan yang terasa menghakimi membuatnya defensif. Ia lebih terbuka ketika kebutuhannya diakui, lalu bergerak ketika diberi langkah praktis. Tahap G: Konfirmasi. [Ringkasan identitas, kemampuan, tujuan, titik awal, pesan diri, rencana, uji ulang, perubahan ASK, pelajaran, dan tindak lanjut ditampilkan.] Apakah ringkasan ini sudah benar? Kalau ada yang perlu dikoreksi, sebutkan. Kamu juga boleh menambahkan waktu spesifik untuk tindak lanjutnya, misalnya hari dan jam. Ini opsional, tapi akan tercatat apa adanya.
+**AI026:**
 
-**U028:** Sudah benar
+Refleksi, lesson learned, dan tindak lanjutmu sudah tercatat.
 
-*Catatan transkrip:* U017a dan U019–U020 adalah pesan mahasiswa yang ditujukan kepada Fajar ketika simulator sudah mengajukan pertanyaan refleksi atau evaluasi. Pesan-pesan itu dicatat apa adanya dan ditanggapi sebagai tambahan segmen pembanding. Jawaban evaluasi diri mahasiswa baru diberikan pada U021.
+Tahap G — Konfirmasi
+
+Berikut ringkasan sesi ini. Mohon periksa dan koreksi bila ada yang keliru:
+
+| Bagian | Ringkasan |
+|---|---|
+| Identitas | Virdhi Yastana Buma, 18225005, kelas K1, 17 Desember 2026, modalitas teks |
+| Kasus | Kasus 1 (sesi ulang), kasus nyata. Pembanding: Fajar (K1-06) |
+| Tujuan | Manajemen waktu dan disiplin diri: mengurangi kebiasaan menunda dan menyelesaikan tugas sebelum tenggat tanpa terburu-buru |
+| Dugaan awal | Masalah utama ada pada konsistensi, bukan pemahaman. Kelemahan: sering menunda dan mudah terdistraksi |
+| Temuan dialog diri | Penundaan berasal dari pembenaran ("besok lebih segar"), yang jarang terbukti. Pesan diri yang terlalu keras memicu rasa tersindir dan defensif. Pesan yang mengakui rasa lelah sambil mengajak memulai dari langkah kecil lebih diterima |
+| Langkah konkret | Pertanyaan pemeriksa "lelah atau menghindar?", pola 5–25–5 menit, empat indikator, evaluasi mingguan |
+| Pembanding (Fajar) | Penjelasan teori ditolak. Struktur 5–15–5 dan evaluasi satu kalimat diterima, lalu Fajar sepakat mencoba seminggu. Di uji ulang, ia bertahan setelah hari yang gagal ("yang diganti targetnya, bukan metodenya") |
+| Uji ulang diri | Dua situasi hipotetis: (1) lelah sesudah rapat, sehingga hanya membuka dan memetakan tugas; (2) tersangkut error, sehingga mengisolasi masalah, membatasi waktu, lalu bertanya ke teman |
+| Hasil tujuan | Tercapai pada tingkat pemahaman, kesadaran diri, dan strategi. Belum terbukti pada tingkat perubahan perilaku |
+| Tindak lanjut | Jumat, 18 Desember 2026, pukul 19.30 WIB: satu tugas dengan pola 5–25–5 dan satu kalimat evaluasi, ditambah evaluasi mingguan |
+
+Apakah ringkasan ini sudah benar, atau ada yang perlu dikoreksi? Setelah kamu konfirmasi, saya susun laporan hasil_1_18225005.qmd beserta usulan skornya.
+
+**U026:**
+
+Secara keseluruhan, ringkasan tersebut sudah benar dan sesuai dengan proses refleksi yang saya lakukan. Tidak ada bagian utama yang perlu dikoreksi.
+
+Saya hanya ingin menegaskan dua hal:
+
+1. Hasil tujuan: Saya merasa tujuan sudah tercapai dalam aspek pemahaman, kesadaran diri, dan penyusunan strategi. Namun, saya belum bisa menyimpulkan bahwa disiplin diri saya sudah meningkat karena rencana tersebut belum diterapkan dan dievaluasi secara nyata.
+
+2. Tindak lanjut: Jumat, 18 Desember 2026, pukul 19.30 WIB merupakan jadwal yang saya rencanakan, bukan kegiatan yang sudah terlaksana.
+
+Dengan dua penegasan tersebut, saya mengonfirmasi bahwa ringkasan Tahap G sudah benar. Silakan lanjutkan penyusunan laporan `hasil_1_18225005.qmd` beserta usulan skornya.
+
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-**Status tujuan: tercapai sebagian dalam simulasi.** Mahasiswa menemukan penyebab utama penundaan yang sebelumnya tidak ia sebut (kelelahan, U011), merevisi pesan diri, dan menyusun respons konkret dengan indikator waktu (mulai paling lambat 20.00, U024). Ini adalah **komitmen dan demonstrasi dalam simulasi**, belum bukti tindakan di luar sesi.
+**Hasil tujuan: tercapai sebagian.** Menurut mahasiswa, tujuan tercapai pada tingkat pemahaman, kesadaran diri, dan strategi, tetapi belum pada perubahan perilaku karena rencana belum diterapkan (U024, U026). Penilaian ini konsisten dengan bukti: semua tindakan dalam sesi adalah rencana atau respons hipotetis, bukan perilaku di luar sesi.
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Kelemahan: malas dan media sosial; keberhasilan bergantung mood | Kekuatan: kendali pikiran atas keinginan; kelemahan: distraksi luar, diatasi dengan menjauhkan elektronik | U004–U006, U026 | Laporan diri |
-| Attitude | Keputusan mulai bergantung pada mood | “Lebih menghormati waktu”; lelah dan malas bukan halangan | U006, U025 | Laporan diri |
-| Knowledge | Kesadaran konsekuensi dianggap cukup | Kesadaran tidak cukup saat tubuh lelah; malas dari distraksi, lelah dari inefisiensi waktu | U008, U011, U025 | Laporan diri; koreksi dugaan terlihat di U011 |
-| Skill | Belum konsisten memulai (3/10) | Urutan respons konkret: alarm → cek chat maks. 2–3 menit → laptop dinyalakan sambil cuci muka → mulai ≤ 20.00 | U005, U023, U024 | Demonstrasi dalam uji ulang hipotetis; belum diuji di luar sesi |
+| Kesimpulan SWOT | Kelemahan: menunda, distraksi, belum konsisten | Kelemahan dipertajam: memakai kelelahan dan tenggat yang masih lama sebagai pembenaran; hubungan kelemahan–ancaman dikenali | U003 → U024 | Laporan diri |
+| Attitude | Motivasi ada, kalah oleh rasa malas | Sikap seimbang: memahami kondisi diri tanpa melepaskan tanggung jawab; tidak menyalahkan diri saat gagal | U003 → U012, U024 | Laporan diri |
+| Knowledge | Manajemen waktu = jadwal + prioritas + komitmen | Menunda berasal dari pembenaran; “besok lebih segar” jarang terbukti; istirahat perlu dibedakan dari menghindar | U003 → U004, U007, U024 | Laporan diri dengan bukti pengalaman |
+| Skill | Alat produktivitas ada, belum dipakai maksimal | Demonstrasi dalam uji ulang: pertanyaan pemeriksa, langkah 10 menit, memecah masalah, batas waktu sebelum minta bantuan | U003 → U021, U022 | Demonstrasi teks dalam situasi hipotetis, bukan perilaku nyata |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U009–U010 | Diri: sadar tetapi menunda | Pesan konsekuensi nilai | Hati tergerak, memutar lagu, mulai | A meningkat sementara | — |
-| U011–U012 | Diri: lelah fisik | Pemeriksaan dengan data 3/10 | Menyadari kelelahan sebagai penyebab | K terkoreksi | Pesan direvisi: mengakui lelah, power nap |
-| U013–U014 | Diri: risiko tidur berkepanjangan | Klarifikasi 30 vs 60 menit | Alarm, maksimal 1 jam | S lebih konkret | Batas waktu ditetapkan |
-| U015–U017 (pembanding) | Fajar: butuh langkah konkret | Cerita diri; lalu menyinggung kekalahan Fajar | Fajar defensif dan singkat | A Fajar menurun | Beralih ke kebutuhan konsistensi (U017a) |
-| U017a–U020 (pembanding) | Fajar: lebih terbuka | Komunitas/rutin; istirahat dan jadwal; Eisenhower; contoh prioritas dari pengalaman | Fajar bersedia mencoba | A dan kepercayaan Fajar meningkat; S belum (checklist belum ada) | Contoh prioritas makin konkret |
-| U022–U024 | Diri: hambatan baru (kantuk dan chat) | Pesan diri uji ulang | Urutan tindakan dan indikator 20.00 | S terdemonstrasi dalam simulasi | Batas cek chat 2–3 menit |
+| Dialog diri, U005–U006 | Diri menunda dengan pembenaran (U004) | Pesan pertama: “Kenapa harus menunggu besok…” | “sedikit tersindir”; bagian “mulai sekarang” memicu bantahan; “mulai sedikit demi sedikit” diterima | A: defensif | Memeriksa keyakinan (U007) |
+| Dialog diri, U007 | Keyakinan “besok lebih segar” | Memeriksa bukti mendukung dan membantah | Keyakinan dikoreksi: “tidak terlalu sering” terbukti | K: koreksi dugaan | Pola baru “kerjakan sedikit sekarang” |
+| Dialog diri, U011–U012 | Defensif berkurang | Pesan revisi: mengakui lelah, izin istirahat, pertanyaan jujur | “lebih dihargai”, “tidak merasa sedang dimarahi”; bantahan “tidak sekuat sebelumnya” | A membaik | Langkah konkret (U013) |
+| Pembanding, U014 | Fajar: “tidak punya banyak waktu” | Daftar empat manfaat dan nasihat umum | “kedengaran kayak teori produktivitas”; kesulitan sebenarnya: bertahan | A: belum terbuka | Beralih ke struktur konkret (U015) |
+| Pembanding, U015–U017 | Fajar terbuka pada struktur | Pembagian 5–15–5; evaluasi disederhanakan menjadi satu kalimat; contoh dan pola kalimat | “Ada urutannya, saya suka”; “satu kalimat masih masuk akal”; sepakat mencoba seminggu | A dan S membaik; K soal risiko tergesa tidak tergali | Menyesuaikan dengan keberatan dokumentasi |
+| Uji ulang pembanding, U023 | Fajar ingin ganti metode setelah hari gagal | Membaca ulang masalah: target, bukan metode; contoh kalimat evaluasi untuk hari gagal; boleh bertanya ke teman | “yang diganti targetnya, bukan metodenya”; lanjut sampai hari ketujuh | Kesepakatan dipertahankan | Konsisten dengan bantuan sebelumnya |
 
-**Perbandingan dugaan dengan profil pembanding.** Sebelum pengungkapan, mahasiswa menilai bahwa pesan yang membantu adalah yang memahami kondisi dan sudut pandang lawan bicara (U018, U026). Ini sesuai dengan profil Fajar yang lebih terbuka ketika kebutuhannya diakui. Mahasiswa belum menangkap kebutuhan Fajar akan **checklist konkret** sampai akhir segmen.
+**Dugaan mahasiswa sebelum pengungkapan vs profil (U019):** mahasiswa menilai hambatan Fajar adalah mempertahankan konsistensi dan evaluasi, bukan memulai, sesuai dengan hambatan S profil (dokumentasi lemah, butuh checklist dan contoh). Ketidaksabaran pada teori (hambatan A) dikenali dalam refleksi (U018, U020). Hambatan K (risiko latihan tergesa) tidak tergali karena mahasiswa tidak mengajukan pertanyaan tentang pengalaman Fajar. Mahasiswa juga membedakan dengan tepat antara kesediaan mencoba dan hasil yang belum terbukti (U019).
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U012 (diri) | “Lelah ya?… Kalo kelelahan, ambil power nap” | Rencana istirahat terukur | Penerimaan diri meningkat (laporan diri) | Pesan diri berubah dari menuntut menjadi mengakui kondisi |
-| U016 (Fajar) | “Kemarin kamu baru aja kalah… Yakin ga mau latihan rutin?” | “nggak usah diingetin” | Rendah → rendah; defensif | Pesan terasa menghakimi; tidak membuka hambatan |
-| U017a (Fajar) | “berarti kamu butuh konsisten… rasakan sendiri perbedaan dan perkembangan kamu” | “masuk akal… lebih kebayang” | Rendah → sedang | Kebutuhan diakui; hambatan S tetap ada |
-| U020 (Fajar) | “Aku udah menerapkan ini… Kamu juga pasti bisa Fajar, kita mirip” | “aku lebih percaya. Aku coba minggu ini” | Sedang → sedang–tinggi | Bersedia mencoba; checklist dan waktu belum disepakati |
+| U011 (diri) | “Saya tidak menyalahkanmu karena ingin beristirahat”; “beristirahatlah tanpa merasa bersalah” | Defensif berkurang (U012) | Sedang → lebih tinggi (laporan diri) | Laporan diri; bukan bukti perilaku |
+| U016 (Fajar) | “Saya tidak ingin kamu menghabiskan lebih banyak waktu untuk mencatat daripada berlatih. Cukup satu menit saja.” | “satu kalimat masih masuk akal”; Fajar membuka keraguan sendiri (“nggak tahu sebenernya maju atau nggak”) | Keterbukaan rendah → sedang | Kepedulian ditunjukkan lewat penghormatan waktu; tetap disertai langkah konkret |
+| U023 (Fajar, uji ulang) | “jangan menganggap latihanmu hari ketiga sia-sia”; boleh bertanya ke teman | Fajar bertahan dan menyusun langkah besok | Kepercayaan sedang → tinggi (catatan simulator) | Status tokoh adalah simulasi; kesediaan bukan bukti pelaksanaan |
 
-Estimasi kategori adalah catatan simulator, bukan skala psikometri. Respons tokoh adalah simulasi, bukan bukti perubahan perilaku orang nyata.
+Catatan: pesan kepada Fajar cenderung panjang untuk tokoh yang “tidak punya banyak waktu”; Fajar menyinggungnya secara langsung (“Panjang juga ya”, AI024), tetapi tetap menerima isi yang konkret.
 
 ## Uji ulang dan pembelajaran
 
-Pada uji ulang (hipotetis), muncul dua hambatan baru: masih mengantuk setelah alarm dan ajakan mengobrol di grup. Dibandingkan respons awal (U009–U010) yang hanya mengandalkan kesadaran konsekuensi, respons uji ulang (U022–U024) memuat **urutan tindakan konkret**, **batas waktu untuk distraksi** (2–3 menit), **strategi fisik** (cuci muka, kopi), dan **indikator keberhasilan** (mulai ≤ 20.00). Keterbatasan: rencana bila indikator terlewati masih umum (“tetap saya mulai”), dan seluruh uji ulang bersifat hipotetis.
+- **Diri, situasi 1 (U021):** pada kondisi lelah sesudah rapat, mahasiswa tidak memaksakan penyelesaian, tetapi menjalankan langkah 10 menit (bertanya “lelah atau enggan?”, membuka instruksi, memetakan bagian, menetapkan target Kamis) dengan indikator yang dapat diperiksa. Ini menerapkan pola “kerjakan sedikit sekarang” dari U007 dan pesan revisi U011.
+- **Diri, situasi 2 (U022):** saat tersangkut error, mahasiswa mengurutkan langkah dengan batas waktu (5–10–5 menit), menetapkan kapan meminta bantuan, aturan istirahat, dan empat indikator. Ini adalah transfer ke hambatan baru, bukan pengulangan rencana awal.
+- **Pembanding (U023):** saran tetap konsisten dengan kesepakatan sebelumnya, disesuaikan pada target latihan, dan menormalkan hari yang gagal.
+- **Batas:** kedua situasi diri bersifat hipotetis; uji ulang menunjukkan kemampuan menyusun respons, bukan bukti perilaku nyata.
 
 ## Penilaian enam dimensi
 
+*Usulan asesmen AI berbasis bukti transkrip untuk moderasi dosen.*
+
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U004 “setelah saya tau kapan harus mulai, maka pasti akan saya mulai sesuai rencana”; U024 “paling lambat saya mulai adalah jam 20.00” | Tujuan, kebutuhan, dan indikator layak; mahasiswa mengelola dua kebutuhan yang bertentangan (istirahat karena lelah vs tenggat) dan menyesuaikannya dengan alasan: power nap dibatasi maksimal 1 jam dengan alarm karena “bukan tidur seperti di malam hari, melainkan hanya tidur untuk mengisi energi sesaat” (U021) |
-| Persepsi dan validasi profil/status | 4 | U011 “7 lainnya didukung dengan kelelahan, jadi menyadarkan saja tidak cukup” | Menemukan dan mengoreksi dugaan keliru: kesadaran akan konsekuensi ternyata bukan penyebab utama, melainkan kelelahan fisik pada 7 dari 10 kasus; koreksi ini lalu mengubah pesan diri. Pada pembanding, dugaan awal tentang Fajar dikoreksi setelah respons defensifnya; kebutuhan checklist Fajar baru dijawab sebagian |
-| Pemilihan dan urutan repertoar | 3 | U012, U014, U023 | Repertoar sesuai kebutuhan (mengakui lelah, power nap, alarm, cuci muka); pada pembanding, pesan pertama kurang sesuai sebelum diperbaiki |
-| Eksekusi jelas, peduli dan konsisten | 3 | U012 “Lelah ya?…”; U016 vs U020 | Pesan diri jelas dan peduli; pesan awal kepada Fajar menekan, kemudian lebih menghormati |
-| Evaluasi dan adaptasi | 4 | U011→U012, U014, U022–U024 | Mengubah pendekatan dari respons, lalu menguji ulang dan memperbaiki pada hambatan baru dengan batas waktu dan indikator |
-| Refleksi dan lesson learned | 3 | U021, U025–U027 | Episode, koreksi, dan pelajaran jelas; tindak lanjut belum spesifik waktu; transfer ke Fajar ditunjukkan sebagian |
+| Tujuan dan konteks | 4 | U002 (tujuan dan konteks nyata); U013 (empat indikator); U025 “Jumat, 18 Desember 2026 … pukul 19.30 WIB” | Tujuan layak dan spesifik, konteks jelas; indikator dan waktu tindak lanjut ditetapkan; kebutuhan yang bertentangan (istirahat vs tenggat) dikelola dengan alasan (U007, U021) |
+| Persepsi dan validasi profil/status | 4 | U007 “alasan ‘besok ketika pikiran lebih segar’ sebenarnya tidak selalu terbukti”; U019 | Keyakinan diri diuji dengan bukti mendukung dan membantah lalu dikoreksi; status Fajar dibaca dengan bukti dan dibedakan antara kesediaan dan hasil. Hambatan K Fajar tidak tergali |
+| Pemilihan dan urutan repertoar | 3 | U005 → U011 → U013; U014 vs U015–U017 | Urutan dialog diri runtut (pesan, respons, cek keyakinan, revisi, langkah). Pada Fajar, pembukaan berupa daftar manfaat umum tanpa pertanyaan tentang pengalamannya, kurang sesuai dengan permintaan “langsung ditunjukkan manfaatnya”; perbaikan terjadi setelah ditolak |
+| Eksekusi jelas, peduli dan konsisten | 4 | U011 “Saya tidak menyalahkanmu…”; U016 “Cukup satu menit saja.”; U023 | Pesan terstruktur dan jelas; kepedulian tampak lewat penghormatan waktu dan kondisi; bantuan konsisten pada uji ulang tanpa menekan. Pesan cenderung panjang |
+| Evaluasi dan adaptasi | 4 | U006 → U011; U015 setelah AI015; U016 setelah AI016; U021–U023 | Mengubah pesan diri dari respons defensif; menyesuaikan saran setelah keberatan Fajar (teori → struktur; tiga poin → satu kalimat); beradaptasi pada dua hambatan baru di uji ulang |
+| Refleksi dan lesson learned | 4 | U018, U020, U024, U025 | Stimulus efektif dan tidak efektif disertai kutipan respons; perubahan ASK/SWOT dirinci; tindak lanjut spesifik waktu, bentuk, dan cara pemeriksaan; transfer pelajaran ke Fajar ditunjukkan; rencana dibedakan dari pelaksanaan (U026). Catatan: contoh pesan diri di U020 berupa parafrase, bukan kutipan persis U011 |
 
-**Usulan nilai AI:** 21 / 24 × 100 = **87,50**. Usulan ini memerlukan moderasi dosen. Hasil tujuan dilaporkan terpisah dari nilai proses.
+**Usulan nilai AI:** 23 / 24 × 100 = **95,83**. Usulan ini memerlukan moderasi dosen. Hasil tujuan (tercapai sebagian) dilaporkan terpisah dari nilai proses.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** semula mahasiswa menganggap kesadaran akan konsekuensi sudah cukup (U008). Dari data 3/10, ia menyadari bahwa pada sebagian besar kasus penyebabnya adalah kelelahan fisik, sehingga kesadaran saja tidak cukup (U011).
-- **Stimulus efektif:** pesan diri yang mengakui kondisi lelah dan menawarkan istirahat terukur (U012); pada pembanding, pesan yang masuk ke sudut pandang Fajar dan memakai pengalamannya (U018).
-- **Stimulus tidak efektif:** menyinggung kekalahan Fajar dengan nada menekan (U016).
-- **Perubahan ASK:** A — lebih menghormati waktu; K — malas dari distraksi, lelah dari inefisiensi waktu; S — mulai menyusun jadwal (U025).
-- **Kekuatan dan kelemahan:** kendali pikiran atas keinginan; distraksi dari luar, diatasi dengan menjauhkan elektronik (U026).
-- **Pelajaran utama:** “rasa malas dan rasa lelah itu bukan halangan… Istirahat dan main itu bisa kapan saja” (U027).
+- **Dugaan yang dikoreksi:** “besok ketika pikiran lebih segar” jarang terbukti; rasa lelah kadang nyata, kadang pembenaran (U007).
+- **Stimulus efektif:** untuk diri sendiri, empati yang disertai ajakan langkah kecil; untuk Fajar, instruksi praktis, contoh langsung, dan target sederhana (U025).
+- **Stimulus tidak efektif:** teguran keras kepada diri sendiri; penjelasan teori panjang kepada Fajar (U020, U025).
+- **Lesson learned utama:** disiplin diri membutuhkan keseimbangan antara memahami diri dan mempertahankan tanggung jawab; komunikasi efektif membutuhkan empati dan kejelasan (U025).
 
 ## Tindak lanjut dan batas bukti
 
-- **Tindak lanjut yang disampaikan:** meneruskan kebiasaan yang sudah berjalan minggu ini (U027). Waktu spesifik belum ditetapkan.
-- **Rencana operasional dari uji ulang:** power nap dengan alarm maksimal 1 jam; cek chat maksimal 2–3 menit; menyalakan laptop sambil cuci muka; mulai paling lambat 20.00.
-- **Cara evaluasi yang disarankan untuk dicatat sendiri:** mencatat setiap malam apakah mulai ≤ 20.00, lalu membandingkan dengan titik awal 3/10.
-- **Batas bukti:** sesi berbasis teks tidak menilai prosodi atau bahasa tubuh; respons Fajar adalah simulasi; uji ulang bersifat hipotetis; perubahan jangka panjang belum dibuktikan. Klaim “sekarang saya mulai menyusun jadwal” (U025) adalah laporan diri dan belum disertai bukti dari luar sesi.
+- **Rencana:** Jumat, 18 Desember 2026, pukul 19.30 WIB, satu tugas dengan pola 5–25–5 dan satu kalimat evaluasi; dilanjutkan evaluasi mingguan dan uji coba satu bulan dengan empat indikator (U024, U025).
+- **Status:** rencana, belum terlaksana (U026).
+- **Batas bukti:** modalitas teks tidak menilai prosodi atau bahasa tubuh; perilaku tokoh Fajar adalah simulasi; perubahan jangka panjang belum dibuktikan; jeda U008–U010 berisi pertanyaan di luar ujian dan tidak dinilai.
 
 ## Bobot dan nilai akhir UTS
 
@@ -289,6 +1276,10 @@ Pada uji ulang (hipotetis), muncul dua hambatan baru: masih mengantuk setelah al
 | Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
 | **Total** | **100%** | |
 
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Nilai akhir: **Belum dihitung**, karena nilai makalah dan sesi lain belum tersedia.
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
 
-Semua usulan skor AI memerlukan moderasi dosen.
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
