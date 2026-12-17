@@ -1,16 +1,18 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Stakeholder map, interests, options, trade-offs, dan agreement."
-categories: [Negotiation, Stakeholder]
+description: "Stakeholder map, position–interest, common ground, options, dan agreement."
+categories: [Publik, Negosiasi]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
-Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
+Menegosiasikan keputusan bersama di antara beberapa pihak dengan kepentingan berbeda: memetakan posisi dan kepentingan, menemukan titik temu, menawarkan opsi, dan menghasilkan kesepakatan yang menjaga relasi.
 
 ## Evidence wajib
 
@@ -18,8 +20,126 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 - Position–interest analysis, common ground, dan options.
 - Negotiation evidence, agreement/dissent, dan relationship review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 17 Desember 2026, grup chat yang saya bentuk khusus untuk finalisasi acara, setelah forum angkatan (Minggu 12).
+
+**Persons dan relationship:**
+
+- **K**: kakak tingkat, narasumber; relasi akrab senior–junior.
+- **V**: teman seangkatan yang paling vokal di forum; mewakili aspirasi angkatan.
+- **Saya**: pengusul dan penyelenggara.
+
+**Objective dan initial state:** Objective: menyepakati **durasi baru** (45–60 menit, hasil forum) dan **jadwal** yang dapat diterima narasumber dan angkatan. Initial state: K baru menyetujui format santai 30–45 menit; angkatan meminta durasi lebih panjang; tanggal belum ditentukan.
+
+## Stakeholder person map dan multi-state TAIDA
+
+| Pihak | Peran | Kepentingan | Kekhawatiran awal | State TAIDA awal | State akhir |
+|---|---|---|---|---|---|
+| K | Narasumber | Acara santai dan fleksibel, tidak membebani waktunya | Durasi bertambah dari yang disetujui sebelumnya | Desire (sudah bersedia jadi narasumber) | **Action**: menyetujui hari dan menyanggupi durasi lebih panjang |
+| V (wakil angkatan) | Penyampai aspirasi peserta | Durasi cukup untuk hasil serius; jadwal yang bisa diikuti banyak orang | Jadwal bentrok dengan kegiatan peserta | Desire (angkatan setuju kegiatan) | **Action**: mengonfirmasi jadwal kepada peserta |
+| Saya | Penyelenggara | Acara terlaksana sesuai kebutuhan angkatan dan kesediaan narasumber | Narasumber keberatan dengan perubahan durasi | Action (mengoordinasikan) | Kesepakatan tercapai |
+
+## Position–interest analysis
+
+| Pihak | Position (yang diminta) | Interest (alasan di baliknya) |
+|---|---|---|
+| Angkatan (melalui V) | 45–60 menit | Ingin hasil yang serius, bukan sekadar pengantar |
+| K | Weekday malam, hari Jumat | Waktu yang benar-benar kosong (“jumat malem aku beneran free”) |
+| Saya | Dua opsi jadwal (weekday malam 19.00 atau Sabtu siang) | Memberi ruang pilihan tanpa memaksakan satu waktu |
+
+## Common ground dan options
+
+**Common ground:** semua pihak sepakat acara perlu diadakan dan bersifat santai tetapi serius.
+
+| Opsi | Diajukan oleh | Trade-off | Hasil |
+|---|---|---|---|
+| Weekday malam 19.00 | Saya | Mudah diikuti setelah kuliah; tergantung jadwal narasumber | **Dipilih**, dipersempit menjadi Jumat malam oleh K |
+| Sabtu siang | Saya | Lebih longgar, tetapi akhir pekan sering dipakai kegiatan lain | Tidak dipilih |
+| Durasi 45–60 menit | Angkatan (hasil forum) | Lebih dalam, beban narasumber bertambah | **Disetujui** K |
+| Melebihi 60 menit bila banyak pertanyaan | Saya, sebagai skenario cadangan | Fleksibel, tetapi berisiko molor | **Disanggupi** K, diterima angkatan |
+
+## Evidence
+
+::: {.evidence-block}
+**Grup chat negosiasi (K, V, dan saya).** Nama disamarkan.
+
+![Screenshot asli grup chat negosiasi](bukti/1797472470294_image.png){width=45%}
+
+> **Saya:** Halo [K], [V]. Aku bikin grup ini buat finalisasi sesi sharing portofolio. Update dari forum angkatan tadi: hampir semua belum punya porto, dan semua setuju acaranya. Tapi ada masukan, 30–45 menit dianggap terlalu cepat, jadi angkatan minta 45–60 menit. Ce, kalau jadi 45–60 menit masih oke nggak? Terus kita perlu sepakatin tanggal: opsinya (1) weekday malam 19.00, atau (2) Sabtu siang. Dari masing-masing, mana yang paling bisa?  
+> **K:** hallooo aku acc yang weekday malem hari jumat oke ga?  
+> **V:** halloo [nama]. aku sempet nanya orang orang. mereka semua aman di jadwal yang udah ada di opsi. jadi kalo mau jumat malem boleh ya kak  
+> **Saya:** yes betul  
+> **K:** oke jumat malem aku acc  
+> **Saya:** ce, in case nanti banyak yang nanya dan ternyata melebihi 60 menit gimana?  
+> **K:** aku sih menyanggupi, jumat malem aku beneran free  
+> **K:** tinggal dari kaliannya aja gimana  
+> **V:** aman banget kak dari kita  
+> **K:** okee, then problem solved
+
+**Bagian kontribusi saya:** membentuk grup, menyampaikan hasil forum secara ringkas, menawarkan dua opsi jadwal, dan mengantisipasi risiko durasi melebihi 60 menit sebelum menjadi masalah.
+
+**Keterbatasan bukti:** negosiasi berjalan lancar tanpa penolakan, sehingga kemampuan saya mengelola konflik terbuka belum teruji. V menyampaikan bahwa ia sudah menanyai peserta lain, tetapi hasil tanya jawab itu tidak terdokumentasi terpisah.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Agreement dan dissent
+
+| Butir | Kesepakatan | Dissent |
+|---|---|---|
+| Durasi | 45–60 menit; boleh lebih bila banyak pertanyaan | Tidak ada |
+| Hari | **Jumat malam** | Tidak ada; opsi Sabtu siang tidak dipilih |
+| Format | Santai tetapi serius | Tidak ada |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Tiga pihak dengan peran berbeda: narasumber, wakil peserta, dan penyelenggara. Grup chat dibentuk agar keputusan diambil bersama, bukan melalui pesan terpisah yang mudah salah tangkap. |
+| Objective & state | Semua pihak bergerak ke tahap Action: K menyetujui hari dan durasi, V mengonfirmasi kesiapan peserta. |
+| Repertoire & language | Pesan pembuka memuat konteks (hasil forum), perubahan yang perlu disetujui (durasi), dan opsi tertutup yang mudah dijawab (dua pilihan jadwal). |
+| Response & adaptation | Setelah hari disepakati, saya mengantisipasi skenario durasi melebihi 60 menit dan menanyakannya kepada K sebelum acara. Ini mencegah konflik di hari pelaksanaan. |
+| Agreement / action | Kesepakatan tercapai pada hari, durasi, dan format, diakhiri dengan “then problem solved”. |
+| Relationship outcome | Relasi tetap hangat; K menyerahkan keputusan teknis kepada penyelenggara (“tinggal dari kaliannya aja”), menunjukkan kepercayaan. |
+
+## Konsep dan batas penerapannya
+
+**Position vs. interest.** Position adalah apa yang diminta; interest adalah alasan di baliknya. Negosiasi yang baik mencari kesepakatan di tingkat interest. Dalam kasus ini, angkatan meminta durasi lebih panjang (position) karena ingin hasil yang serius (interest); K memilih Jumat malam (position) karena saat itu benar-benar kosong (interest). Karena interest kedua pihak tidak bertentangan, kesepakatan mudah tercapai.
+
+**Multi-state TAIDA.** Dalam negosiasi banyak pihak, setiap pihak berada pada tahap TAIDA yang berbeda. K sudah di tahap Desire, sementara angkatan baru menyetujui di forum. Pesan pembuka perlu menjembatani keduanya: memberi konteks kepada K dan memberi pilihan kepada angkatan.
+
+**Mengantisipasi risiko sebelum menjadi konflik.** Pertanyaan “kalau melebihi 60 menit gimana?” mengubah potensi konflik di hari pelaksanaan menjadi kesepakatan sejak awal.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika interest para pihak sejalan, seperti dalam kasus ini.
+- **Terbatas ketika interest bertentangan.** Jika K hanya bisa 30 menit sementara angkatan bersikeras 60 menit, diperlukan opsi kreatif, misalnya sesi dibagi dua atau materi lanjutan dalam bentuk tertulis. Kemampuan ini belum teruji di episode ini.
+- **Wakil komunitas tidak selalu mewakili semua.** V menyatakan sudah menanyai peserta lain, tetapi suara yang tidak tertanya tetap bisa berbeda. Pendaftaran peserta akan menjadi bukti yang lebih kuat.
+
+**Perbandingan dengan konteks lain.** Dalam **negosiasi profesional**, misalnya menyusun jadwal proyek dengan klien dan tim, kesepakatan biasanya dituliskan sebagai notulen dengan pemilik tugas dan tenggat. Grup chat ini berfungsi serupa, dan pembagian tugas tertulisnya dilengkapi di Minggu 10.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun pesan pembuka, stakeholder map, dan analisis konsep.
+- **Bagian dari saya:** pembentukan grup, pengiriman pesan, pertanyaan antisipasi risiko durasi, dan konfirmasi dalam percakapan.
+- **Pemeriksaan:** kutipan disalin sesuai screenshot.
+- **Privacy:** nama dan foto peserta disamarkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** K menyetujui Jumat malam dan menyanggupi durasi lebih dari 60 menit bila diperlukan; V mengonfirmasi bahwa peserta aman dengan jadwal; K menutup dengan “then problem solved”.
+
+**Adaptation/replay:** Percakapan dilanjutkan dengan ringkasan kesepakatan tertulis yang memuat pembagian tugas dan tenggat (lihat Minggu 10). Jika mengulang, ringkasan itu akan saya sertakan sejak pesan pembuka sebagai usulan yang dapat dikoreksi.
+
+**Next practice:** Menjalankan tugas sesuai tenggat dan mengumumkan acara secara publik (Minggu 13).
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tiga pihak dengan peran dan kepentingan berbeda dipetakan |
+| Objective & State | 4 | Semua pihak bergerak ke tahap Action |
+| Repertoire, Language & AI | 4 | Pesan pembuka memuat konteks, perubahan, dan opsi tertutup |
+| Response & Adaptation | 4 | Risiko durasi diantisipasi sebelum menjadi konflik |
+| Agreement, Action & Relationship | 3 | Hari, durasi, dan format disepakati; konflik terbuka belum teruji |
+
+**Total:** 19 / 20
