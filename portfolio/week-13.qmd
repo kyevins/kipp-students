@@ -72,9 +72,9 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 | Draf awal | Versi yang dikirim | Alasan |
 |---|---|---|
-| Menyebut data forum secara rinci (sekitar 1 dari 10 yang punya portofolio) | Tidak dicantumkan | Kalimat “kebanyakan dari kita belum punya portofolio” sudah mewakili |
+| Hanya “kebanyakan”; angka rinci forum (sekitar 1 dari 10) tersedia dari Minggu 12 | Angka rinci tetap tidak ditambahkan | Kalimat “kebanyakan dari kita belum punya portofolio” sudah mewakili |
 | “Yang mau ikut bisa konfirmasi ke [V]” | “Kalo ada pertanyaan lagi boleh info ke [V]” | “Info” adalah bahasa yang lebih sering dipakai di angkatan |
-| Nama narasumber sebagai placeholder | Nama panggilan kakak tingkat ditulis langsung | Audiens mengenal narasumber sebagai kakak tingkat |
+| Nama narasumber sebagai placeholder | Nama panggilan kakak tingkat ditulis langsung | Placeholder diisi saat mengirim |
 
 ## Context-collapse dan reputation check
 
@@ -122,7 +122,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 ## Penggunaan AI
 
 - **Alat dan peran:** Claude (Anthropic) membuat draf pengumuman dan membantu analisis.
-- **Bagian dari saya:** penyesuaian bahasa dan isi (menghapus angka forum, mengganti “konfirmasi” menjadi “info”), pengiriman ke grup, pembuatan link Google Meet, dan pembaruan pengumuman.
+- **Bagian dari saya:** penyesuaian bahasa dan isi (tidak menambahkan angka forum, mengganti “konfirmasi” menjadi “info”), pengiriman ke grup, pembuatan link Google Meet, dan pembaruan pengumuman.
 - **Pemeriksaan:** setiap klaim dalam pengumuman dicocokkan dengan sumber dari minggu sebelumnya.
 - **Privacy:** nama dan link disamarkan di portofolio publik.
 
