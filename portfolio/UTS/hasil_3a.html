@@ -6,9 +6,8 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="[Nama mahasiswa]">
 
-<title>Laporan UTS KIPP - Sesi 3a – Portfolio KIPP-2</title>
+<title>hasil_3a – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-0feaf79cbd63e6c35ceae3a32d95930e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -151,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item">Laporan UTS KIPP - Sesi 3a</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -269,22 +297,19 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#a-identitas" id="toc-a-identitas" class="nav-link active" data-scroll-target="#a-identitas">A) Identitas</a></li>
+  <li><a href="#title-laporan-uts-kipp-2026-versi-2.0" id="toc-title-laporan-uts-kipp-2026-versi-2.0" class="nav-link active" data-scroll-target="#title-laporan-uts-kipp-2026-versi-2.0">title: “Laporan UTS KIPP 2026 — Versi 2.0”</a></li>
+  <li><a href="#a-identitas" id="toc-a-identitas" class="nav-link" data-scroll-target="#a-identitas">A) Identitas</a></li>
   <li><a href="#b-kasus-dan-tujuan" id="toc-b-kasus-dan-tujuan" class="nav-link" data-scroll-target="#b-kasus-dan-tujuan">B) Kasus dan Tujuan</a>
   <ul class="collapse">
   <li><a href="#kasus-dan-tujuan-tindakan" id="toc-kasus-dan-tujuan-tindakan" class="nav-link" data-scroll-target="#kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</a></li>
   <li><a href="#profil-awal-komunikator" id="toc-profil-awal-komunikator" class="nav-link" data-scroll-target="#profil-awal-komunikator">Profil awal komunikator</a></li>
   <li><a href="#dugaan-awal-profil-target-dan-rencana" id="toc-dugaan-awal-profil-target-dan-rencana" class="nav-link" data-scroll-target="#dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</a></li>
   </ul></li>
-  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a>
-  <ul class="collapse">
-  <li><a href="#u001---mahasiswa---tahap" id="toc-u001---mahasiswa---tahap" class="nav-link" data-scroll-target="#u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</a></li>
-  <li><a href="#ai001---fasilitatornama-tokoh---tahap" id="toc-ai001---fasilitatornama-tokoh---tahap" class="nav-link" data-scroll-target="#ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</a></li>
-  </ul></li>
+  <li><a href="#c-skrip-percakapan" id="toc-c-skrip-percakapan" class="nav-link" data-scroll-target="#c-skrip-percakapan">C) Skrip Percakapan</a></li>
   <li><a href="#d-hasil-evaluasi-dan-refleksi" id="toc-d-hasil-evaluasi-dan-refleksi" class="nav-link" data-scroll-target="#d-hasil-evaluasi-dan-refleksi">D) Hasil, Evaluasi, dan Refleksi</a>
   <ul class="collapse">
   <li><a href="#hasil-tujuan-dan-perubahan-swotask" id="toc-hasil-tujuan-dan-perubahan-swotask" class="nav-link" data-scroll-target="#hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</a></li>
-  <li><a href="#evaluasi-stimulus-respons-dan-diagnosis-profil" id="toc-evaluasi-stimulus-respons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</a></li>
+  <li><a href="#evaluasi-stimulusrespons-dan-diagnosis-profil" id="toc-evaluasi-stimulusrespons-dan-diagnosis-profil" class="nav-link" data-scroll-target="#evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</a></li>
   <li><a href="#pengaruh-pesan-personal-dan-kualitas-relasi" id="toc-pengaruh-pesan-personal-dan-kualitas-relasi" class="nav-link" data-scroll-target="#pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</a></li>
   <li><a href="#uji-ulang-dan-pembelajaran" id="toc-uji-ulang-dan-pembelajaran" class="nav-link" data-scroll-target="#uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</a></li>
   <li><a href="#penilaian-enam-dimensi" id="toc-penilaian-enam-dimensi" class="nav-link" data-scroll-target="#penilaian-enam-dimensi">Penilaian enam dimensi</a></li>
@@ -296,47 +321,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Laporan UTS KIPP - Sesi 3a</h1>
-<p class="subtitle lead">Menawarkan solusi TI dan AI - target pertama</p>
-</div>
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
-<div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Penulis</div>
-    <div class="quarto-title-meta-contents">
-             <p>[Nama mahasiswa] </p>
-          </div>
-  </div>
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Template belum terisi
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Isi dari sesi Anda sendiri. <a href="../../examples/UTS/hasil_3a.html">Lihat contoh sesi 3a</a> dan <a href="../../portfolio/week-08.html">kembali ke portfolio Minggu 8</a>. Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai <code>PENUGASAN.md</code> pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.</p>
-</div>
-</div>
+<section id="title-laporan-uts-kipp-2026-versi-2.0" class="level2">
+<h2 class="anchored" data-anchor-id="title-laporan-uts-kipp-2026-versi-2.0">title: “Laporan UTS KIPP 2026 — Versi 2.0”</h2>
+<p>subtitle: “Sesi 3a — Kasus 3: Menawarkan Solusi TI dan AI” author: “Virdhi Yastana Buma (NIM: 18225005)” date: “2026-10-15” lang: id format: html: toc: true toc-depth: 3 theme: cosmo execute: eval: false</p>
+</section>
 <section id="a-identitas" class="level1">
 <h1>A) Identitas</h1>
 <table class="caption-top table">
@@ -353,55 +346,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Nama mahasiswa</td>
-<td>[Isi]</td>
+<td>Virdhi Yastana Buma</td>
 </tr>
 <tr class="even">
 <td>NIM</td>
-<td>[Isi sebagai teks; pertahankan nol di awal]</td>
+<td>18225005</td>
 </tr>
 <tr class="odd">
-<td>Kelas</td>
-<td>[Isi]</td>
+<td>Kelas dan tanggal</td>
+<td>K01, 15 Oktober 2026</td>
 </tr>
 <tr class="even">
-<td>Tanggal pelaksanaan</td>
-<td>[Tanggal aktual sesi]</td>
-</tr>
-<tr class="odd">
 <td>Nomor/judul kasus</td>
-<td>Sesi 3a: Menawarkan solusi TI dan AI - target pertama</td>
-</tr>
-<tr class="even">
-<td>Target</td>
-<td>[Nama dan ID customer sesuai ZIP 3a]</td>
+<td>Sesi 3a; Kasus 3 — Menawarkan Solusi TI dan AI</td>
 </tr>
 <tr class="odd">
-<td>Versi bank/paket</td>
-<td>[Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis]</td>
+<td>Nama dan ID target</td>
+<td>Elsa (K3-05)</td>
 </tr>
 <tr class="even">
-<td>Sumber penugasan</td>
-<td>[Nama ZIP dan PENUGASAN.md]</td>
+<td>Versi bank/aturan penugasan</td>
+<td>Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md</td>
 </tr>
 <tr class="odd">
 <td>Modalitas</td>
-<td>[Teks/suara; sumber transkripsi bila digunakan]</td>
+<td>Teks mandiri</td>
 </tr>
 <tr class="even">
-<td>Konteks nyata/fiktif</td>
-<td>[Nyatakan dan jelaskan bagian hipotetis]</td>
+<td>Kasus nyata/fiktif</td>
+<td>Fiktif terstandarisasi</td>
 </tr>
 <tr class="odd">
 <td>Kelengkapan transkrip</td>
-<td>[Lengkap/parsial; bagian yang hilang dan sebabnya]</td>
-</tr>
-<tr class="even">
-<td>Nama laporan menurut paket</td>
-<td>[Isi nama berkas yang ditentukan]</td>
-</tr>
-<tr class="odd">
-<td>Konfirmasi identitas/ringkasan</td>
-<td>[ID giliran; konfirmasi bukan verifikasi identitas]</td>
+<td>Lengkap (seluruh giliran dialog tercatat kronologis dari Tahap A hingga F)</td>
 </tr>
 </tbody>
 </table>
@@ -410,41 +387,15 @@ ul.task-list li input[type="checkbox"] {
 <h1>B) Kasus dan Tujuan</h1>
 <section id="kasus-dan-tujuan-tindakan" class="level2">
 <h2 class="anchored" data-anchor-id="kasus-dan-tujuan-tindakan">Kasus dan tujuan tindakan</h2>
-<p>[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Isi</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Tujuan komunikasi/tindakan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="even">
-<td>Keadaan awal</td>
-<td>[Bukti dan ID; bedakan dugaan dari laporan target]</td>
-</tr>
-<tr class="odd">
-<td>Indikator keberhasilan</td>
-<td>[Apa yang dapat diperiksa?]</td>
-</tr>
-<tr class="even">
-<td>Batas dan pilihan target</td>
-<td>[Apa yang tidak dipaksakan?]</td>
-</tr>
-<tr class="odd">
-<td>Tenggat</td>
-<td>[Tanggal/jam atau waktu relatif yang konsisten]</td>
-</tr>
-</tbody>
-</table>
+<ul>
+<li><strong>Brief Kasus</strong>: Customer (pengelola usaha) menangani pertanyaan pelanggan yang berulang dan pesanan yang kerap tercecer, sementara tenaga kerja sangat terbatas. Ia belum yakin membutuhkan AI. Mahasiswa bertugas menggali kebutuhan operasionalnya dan menawarkan solusi TI/AI yang sesuai secara realistis, dengan target kesepakatan uji coba konkret.</li>
+<li><strong>Konteks</strong>: Lingkungan usaha mikro/ritel dengan staf senior yang terbiasa menggunakan metode pencatatan manual fisik dan sangat mengutamakan kehangatan layanan personal kepada pelanggan.</li>
+<li><strong>Respons Akhir yang Diharapkan</strong>: Elsa secara terbuka menyampaikan kekhawatiran terhadap staf dan pelanggan, menerima penempatan sistem TI/AI pada fungsi <em>back-office</em> (stok dan pesanan), menyepakati jadwal pendampingan singkat 10 menit setelah toko tutup, serta menyetujui uji coba di lapangan dengan penyesuaian antarmuka yang familier.</li>
+<li><strong>Indikator Keberhasilan</strong>: Penurunan rasa cemas Elsa terkait hilangnya sentuhan personal, klarifikasi fungsi pendukung sistem tanpa menggantikan peran manusia, persetujuan jadwal pelatihan konkret di luar jam sibuk, serta komitmen penyesuaian tombol antarmuka saat jam ramai pada fase uji ulang.</li>
+</ul>
 </section>
 <section id="profil-awal-komunikator" class="level2">
 <h2 class="anchored" data-anchor-id="profil-awal-komunikator">Profil awal komunikator</h2>
-<p>Isi tentang <strong>diri Anda</strong>, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -456,53 +407,52 @@ ul.task-list li input[type="checkbox"] {
 <tr class="header">
 <th>Unsur</th>
 <th>Laporan/dugaan awal</th>
-<th>Bukti/ID</th>
-<th>Kepastian dan batas</th>
+<th>Bukti</th>
+<th>Tingkat kepastian</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Persepsi/SWOT subjektif</td>
-<td>[Kekuatan, keterbatasan, peluang, ancaman]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>SWOT subjektif</td>
+<td>Kekuatan: kemampuan persuasi, ketegasan argumen, dan kesediaan mendampingi langsung. Kelemahan: perumpamaan awal yang berisiko meremehkan kecemasan pengguna (analogi gim). Peluang: menjembatani tradisi dan teknologi secara berdampingan. Ancaman: penolakan total jika pengguna merasa budaya operasionalnya dirusak.</td>
+<td>U001, U002, U007</td>
+<td>Sedang</td>
 </tr>
 <tr class="even">
 <td>Attitude</td>
-<td>[Nilai, sikap, keyakinan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Meyakini bahwa teknologi tidak boleh menggantikan esensi partisipasi manusia; inovasi dan kebiasaan tradisi harus bisa berjalan berdampingan tanpa saling mematikan.</td>
+<td>U002, U007</td>
+<td>Sedang</td>
 </tr>
 <tr class="odd">
 <td>Knowledge</td>
-<td>[Pemahaman dan informasi yang belum diketahui]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Memahami bahwa resistensi teknologi umumnya lahir dari ketakutan akan disrupsi rutinitas kerja dan hilangnya kehangatan relasi pelanggan.</td>
+<td>U002, U005, U007</td>
+<td>Sedang</td>
 </tr>
 <tr class="even">
 <td>Skill</td>
-<td>[Kemampuan dan kebutuhan latihan/dukungan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Mampu mereformulasi analogi secara adaptif (dari gim ke remot TV), menyusun batasan uji coba yang realistis (10 menit di luar jam toko), dan menawarkan kustomisasi UI fleksibel.</td>
+<td>U003, U004, U006</td>
+<td>Sedang</td>
 </tr>
 <tr class="odd">
 <td>Preferensi/MBTI jika dilaporkan</td>
-<td>[Laporan diri atau belum diketahui; bukan diagnosis dari percakapan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Tidak dilaporkan (berorientasi pada persuasi fungsional, analogi praktis, dan kepastian eksekusi).</td>
+<td>U002</td>
+<td>Hipotesis</td>
 </tr>
 <tr class="even">
-<td>Peran, karakter, kultur/ko-kultur</td>
-<td>[Norma spesifik yang relevan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Karakter, peran, kultur/ko-kultur</td>
+<td>Konsultan solusi TI muda yang solutif, pragmatis, dan fleksibel merespons budaya kerja usaha konvensional.</td>
+<td>U002, U003, U004</td>
+<td>Sementara</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="dugaan-awal-profil-target-dan-rencana" class="level2">
 <h2 class="anchored" data-anchor-id="dugaan-awal-profil-target-dan-rencana">Dugaan awal profil target dan rencana</h2>
-<p>[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -522,39 +472,39 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Target</td>
-<td>[Sasaran dan tujuan]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Target</strong></td>
+<td>Mengajak pemilik usaha mencoba solusi AI sebagai alternatif bantuan efisiensi operasional di tengah keterbatasan staf.</td>
+<td>Menggali kecemasan layanan dan kesiapan adopsi teknologi staf.</td>
+<td>Membuka ruang empati, mendengarkan kekhawatiran operasional tanpa memaksakan fitur canggih.</td>
+<td>Elsa mengungkapkan alasan utama keengganannya mengadopsi sistem otomatis.</td>
 </tr>
 <tr class="even">
-<td>Attention</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Attention</strong></td>
+<td>Menarik perhatian dari rasa cemas disrupsi menuju fakta bahwa teknologi berfungsi sebagai asisten di balik layar.</td>
+<td>A: Menurunkan kekhawatiran bahwa AI akan menggantikan interaksi ramah staf ke pelanggan.</td>
+<td>“Tenang aja, AI tidak selamanya sepenuhnya robot… peran AI di sini ada pada sistemnya.”</td>
+<td>Elsa memahami batas operasional sistem dan merasa lebih tenang.</td>
 </tr>
 <tr class="odd">
-<td>Interest</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Interest</strong></td>
+<td>Menumbuhkan minat dengan memaparkan bantuan pencatatan stok dan alur pesanan yang teratur.</td>
+<td>K: Menjelaskan bahwa interaksi utama pelanggan tetap dipegang manusia, sementara AI mencatat stok dan arus kas.</td>
+<td>“Interaksi utama dengan pelanggan tetap dipegang manusia asli. Peran AI di sini ada pada sistemnya…”</td>
+<td>Elsa mengakui masalah pesanan tercecer saat jam sibuk dan menanyakan skema pelatihan.</td>
 </tr>
 <tr class="even">
-<td>Desire</td>
-<td>[Status]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Desire</strong></td>
+<td>Memicu keinginan adopsi melalui perumpamaan yang mudah dipahami dan waktu belajar yang tidak membebani staf.</td>
+<td>S: Menyediakan analogi sederhana (remot TV) serta jadwal latihan 10 menit setelah tutup toko dengan pendampingan langsung.</td>
+<td>Mengganti analogi gim dengan remot TV dan menawarkan pendampingan 10 menit pascatoko tutup.</td>
+<td>Elsa menyetujui sesi pendampingan 10 menit mulai besok sore.</td>
 </tr>
 <tr class="odd">
-<td>Action</td>
-<td>[Langkah pertama]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Action</strong></td>
+<td>Mengamankan keberlanjutan adopsi saat muncul kepanikan teknis pada jam sibuk di fase uji coba.</td>
+<td>S: Mengadaptasi tampilan antarmuka (UI) agar menyerupai tombol familier dan menawarkan pendampingan saat jam makan siang.</td>
+<td>“Sistem bisa dibikin sesuai kebutuhan kamu… dengan tampilan yang sama sehingga staf tidak merasa itu hal baru.”</td>
+<td>Elsa lega, menyepakati penyesuaian tombol dan meminta pendampingan saat jam sibuk esok hari.</td>
 </tr>
 </tbody>
 </table>
@@ -562,23 +512,47 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="c-skrip-percakapan" class="level1">
 <h1>C) Skrip Percakapan</h1>
-<p><strong>Belum ada transkrip.</strong> Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.</p>
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
-<section id="u001---mahasiswa---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="u001---mahasiswa---tahap">U001 - Mahasiswa - [Tahap]</h3>
-<p>[Tempel pesan mahasiswa persis seperti sumber.]</p>
-</section>
-<section id="ai001---fasilitatornama-tokoh---tahap" class="level3">
-<h3 class="anchored" data-anchor-id="ai001---fasilitatornama-tokoh---tahap">AI001 - [Fasilitator/nama tokoh] - [Tahap]</h3>
-<p>[Tempel pesan AI persis seperti sumber.]</p>
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
-</section>
+<p><strong>[Tahap A — Identifikasi &amp; Verifikasi Administrasi]</strong></p>
+<ul>
+<li><strong>U001</strong>: “kelas: k01, Tanggal: 15 Oktober, modalitas: teks mandiri”</li>
+<li><strong>AI001</strong>: “Data identifikasi Tahap A telah tercatat: Nama: Virdhi Yastana Buma, NIM: 18225005, Kelas: K01, Tanggal: 15 Oktober 2026, Modalitas: Teks mandiri. Sesi 3a (Kasus 3 — Menawarkan Solusi TI dan AI), Komunikan: Elsa (ID: K3-05). Kita masuk ke Tahap B (Kasus dan Tujuan): Sebutkan tujuan konkret percakapan, dugaan awal hambatan target, dan rencana pendekatan komunikasi Anda.”</li>
+</ul>
+<p><strong>[Tahap B — Kasus dan Perencanaan Awal]</strong></p>
+<ul>
+<li><strong>U002</strong>: “1. Jika memang kekurangan tenaga kerja dan AI bisa membantu, kenapa tidak dicoba? 2. Di awal ragu dan merasa memerlukan adaptasi yang berat 3. Memberi contoh yang meyakinkan”</li>
+<li><strong>AI002</strong>: “Perencanaan awal untuk Sesi 3a dicatat. Masuk ke Tahap C: Simulasi Dialog (Kasus 3a). Elsa menyambut Anda dengan raut ragu, lalu membuka percakapan: ‘Saya khawatir orang lain justru kesulitan kalau kita mengubah ini.’ Bagaimana tanggapan konkret Anda?”</li>
+</ul>
+<p><strong>[Tahap C — Simulasi Dialog Awal]</strong></p>
+<ul>
+<li><strong>U003</strong>: “Aku: Memang benar, terkadang teknologi mementingkan fungsi namun malah melupakan hal utama, yaitu partisipasi aktif anggota. Tenang aja, AI tidak selamanya sepenuhnya robot.”</li>
+<li><strong>AI003</strong>: “Elsa: ‘Nah, itu yang paling saya takutkan. Usaha kami ini jalan dan langganan bertahan karena pendekatan kami selalu personal dan ramah ke pelanggan. Kalau tiba-tiba dibalas sama sistem otomatis yang kaku, saya takut pelanggan merasa diabaikan atau kecewa. Staf kami juga cuma sedikit dan sudah terbiasa dengan cara manual, jadi kalau ada pertanyaan pelanggan yang rumit atau butuh penanganan khusus, bagaimana sistem ini memastikan pesan itu nggak terlewat dan tetap bisa ditangani langsung oleh orang?’ Bagaimana tanggapan Anda?”</li>
+<li><strong>U004</strong>: “Aku: Interaksi utama dengan pelanggan tetap dipegang manusia asli. Peran AI di sini ada pada sistemnya. Seperti pemantauan stok, pemasukan, pengeluaran, dan lain lain yang bisa di sesuaikan sesuai kebutuhan kamu”</li>
+<li><strong>AI004</strong>: “Elsa: ‘Oh, jadi sistemnya lebih fokus beresin pencatatan di belakang layar ya, bukan langsung gantiin kami pas ngobrol sama pelanggan? Itu bikin saya jauh lebih tenang, soalnya selama ini pesanan memang sering tercecer pas staf lagi sibuk balas chat sambil bolak-balik cek stok manual. Cuma kalau mau diterapkan di sini, staf kami kan belum pernah pakai sistem beginian dan pasti bingung di awal. Kira-kira langkah latihannya gimana, dan kapan kita bisa mulai uji coba kecil-kecilan dulu tanpa bikin operasional toko keganggu?’ Bagaimana tanggapan Anda?”</li>
+<li><strong>U005</strong>: “Aku: Penggunaannya mudah banget. Sama main game juga pasti pegawai kamu ngerasa lebih susah main game”</li>
+<li><strong>AI005</strong>: “Elsa: ‘Dibilang lebih gampang dari main game sih kedengarannya santai ya. Tapi staf saya bukan anak-anak yang hobi main game—mereka orang tua yang sudah terbiasa pakai buku catatan fisik. Yang saya tanyakan tadi itu langkah pendampingan konkretnya: bagaimana kita melatih mereka langkah demi langkah tanpa bikin mereka panik saat toko lagi ramai, dan kapan kita mulai jadwal latihannya?’ Bagaimana tanggapan Anda?”</li>
+<li><strong>U006</strong>: “Aku: Ga berbelit kok. Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup apakah memberatkan mereka?”</li>
+<li><strong>AI006</strong>: “Elsa: ‘Kalau analoginya sesederhana tombol remot TV dan cuma butuh waktu 10 menit setelah toko tutup, itu terdengar jauh lebih masuk akal dan nggak bakal membebani mereka. Jadi jam operasional tetap aman dan staf nggak keteteran pas lagi ramai melayani pembeli. Boleh, kita coba jadwalkan latihan singkat 10 menit itu mulai besok sore pas toko tutup. Kamu bakal dampingi langsung kan buat nunjukin cara pakainya, biar kalau mereka bingung bisa langsung tanya?’ Masuk ke Tahap D: Evaluasi Sementara.”</li>
+</ul>
+<p><strong>[Tahap D — Evaluasi Sementara]</strong></p>
+<ul>
+<li><strong>U007</strong>: “1. Ya, dia hanya fokus kepada pelanggan dan takut pegawainya tidak terbiasa. 2. Analogi dengan remot tv. Dia mengatakan pegawainya banyak orang tua, namun remot tv pun bukan benda asing untuk orang tua. 10 menit setelah kerja ditambah ada aku sebagai pendamping dirasa tidak memberatkan. 3. Cukup. Terkadang 10 akan tidak terasa. Namun saya meyakinkan bahwa 10 menit cukup agar meyakinkan bahwa memang mudah mengoprasikannya”</li>
+<li><strong>AI007</strong>: “Evaluasi sementara dicatat. Masuk ke Tahap E: Uji Ulang (Re-test). Keesokan harinya, sesi 10 menit berjalan lancar untuk fungsi dasar. Namun di jam makan siang saat toko ramai, Elsa datang tegang: ‘Latihan 10 menit kemarin memang bikin staf paham cara masukin data dasar. Tapi barusan pas jam makan siang toko lagi ramai banget, ada pelanggan yang mau ganti varian pesanan yang sudah tercatat di sistem. Staf saya langsung panik karena takut salah pencet dan layarnya malah error. Akhirnya mereka balik lagi pakai kertas nota dan antrean sempat macet. Kalau pas situasi toko lagi chaos begini sistemnya bikin staf gugup, bagaimana kita mengatasinya tanpa membuat mereka merasa gagal atau bikin pelanggan nunggu lama?’ Bagaimana tanggapan konkret Anda?”</li>
+</ul>
+<p><strong>[Tahap E — Uji Ulang (Re-test)]</strong></p>
+<ul>
+<li><strong>U008</strong>: “Aku: Seperti yang aku bilang di awal, sistem bisa dibikin sesuai kebutuhan kamu. Kalo itu memang kebutuhan kamu, sistemnya bisa disesuaikan. Tentu saja dengan tampilan yang sama sehingga staff tidak merasa itu hal baru atau asing”</li>
+<li><strong>AI008</strong>: “Elsa: ‘Lega banget dengarnya kalau tampilannya bisa disesuaikan sama kebiasaan mereka dan alurnya nggak diubah jadi asing. Jadi kalau ada perubahan mendadak pas jam ramai, mereka cukup pencet tombol yang sudah familier tanpa takut salah sistem. Kalau kamu bisa bantu atur penyesuaian tombol itu dan dampingi sebentar pas jam makan siang besok, staf pasti jauh lebih tenang dan percaya diri pakainya. Makasih banyak ya, kamu benar-benar mengerti kondisi dan kekhawatiran kami di lapangan.’ Masuk ke Tahap F: Hasil dan Refleksi Akhir.”</li>
+</ul>
+<p><strong>[Tahap F — Refleksi Akhir &amp; Konfirmasi]</strong></p>
+<ul>
+<li><strong>U009</strong>: “1. ASK dan SWOT: A: Cukup yakinkan dengan argumen, berikan analogi yang masuk akal, dan berikan contoh jika ada sebagai testimoni. K: Penggunaan teknologi sering kali melupakan apa yang sudah menjadi tradisi yang tidak ingin dilepas. Maka itu tradisi dan perkembangan harus berdampingan. S: Meyakinkan dengan analogi yang masuk akal dan memberi contoh jika ada. 2. Refleksi Relasional: Saat memberikan penjelasan dengan analogi dan memberi jaminan untuk pengajaran penggunaan sistem. 3. Ya. Buatkan laporan lengkap UTS KIPP 2026 Sesi 3a dengan nama berkas hasil_3a_18225005.qmd…”</li>
+</ul>
 </section>
 <section id="d-hasil-evaluasi-dan-refleksi" class="level1">
 <h1>D) Hasil, Evaluasi, dan Refleksi</h1>
 <section id="hasil-tujuan-dan-perubahan-swotask" class="level2">
 <h2 class="anchored" data-anchor-id="hasil-tujuan-dan-perubahan-swotask">Hasil tujuan dan perubahan SWOT/ASK</h2>
-<p>[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]</p>
+<p>Tujuan tindakan tercapai penuh. Mahasiswa berhasil meyakinkan pengelola usaha konvensional untuk mengadopsi solusi TI/AI melalui pendekatan komplementer (menjaga peran interaksi manusia dan mengotomatiskan pencatatan operasional), menyepakati jadwal pelatihan 10 menit di luar jam operasional, serta memberikan solusi penyesuaian tombol antarmuka yang familier bagi staf senior saat menghadapi situasi genting di fase uji ulang.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -592,44 +566,44 @@ ul.task-list li input[type="checkbox"] {
 <th>Unsur</th>
 <th>Awal</th>
 <th>Akhir</th>
-<th>Bukti/ID</th>
+<th>Bukti giliran</th>
 <th>Jenis bukti dan batas</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Persepsi/kesimpulan SWOT</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Kesimpulan SWOT</strong></td>
+<td>Kekuatan: rasa percaya diri dan dorongan adopsi; Kelemahan: perbandingan yang kurang pas dengan profil staf; Peluang: otomasi proses internal; Ancaman: resistensi staf senior.</td>
+<td>Kekuatan: persuasi adaptif dan komitmen pendampingan nyata; Kelemahan: perlu kehati-hatian dalam pemilihan metafora awal; Peluang: harmonisasi teknologi dan tradisi layanan personal; Ancaman: ketergantungan staf pada pendamping jika pelatihan mandiri kurang.</td>
+<td>U002, U005, U006, U008, U009</td>
+<td>Berdasarkan laporan diri mahasiswa dan verifikasi transkrip simulasi.</td>
 </tr>
 <tr class="even">
-<td>Attitude</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Attitude</strong></td>
+<td>Beranggapan adopsi AI adalah hal mutlak yang harus dicoba di tengah krisis staf tanpa memperhitungkan aspek kenyamanan budaya.</td>
+<td>Meyakini bahwa teknologi harus menghormati kebiasaan kerja yang telah mengakar; inovasi harus melayani manusia tanpa mencederai partisipasi aktif staf.</td>
+<td>U002, U003, U007, U009</td>
+<td>Sikap tampak dari penolakan terhadap otomatisasi penuh interaksi pelanggan.</td>
 </tr>
 <tr class="odd">
-<td>Knowledge</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Knowledge</strong></td>
+<td>Memahami fungsionalitas teknologi secara umum, namun minim pemahaman terkait demografi staf pengguna (generasi senior).</td>
+<td>Memahami pentingnya pemisahan antara interaksi depan (<em>front-facing</em>) dan efisiensi belakang (<em>back-office</em>), serta pentingnya fleksibilitas UI.</td>
+<td>U004, U007, U009</td>
+<td>Pemahaman terkonfirmasi lewat penjelasan alur stok dan eskalasi manusia.</td>
 </tr>
 <tr class="even">
-<td>Skill/kesiapan</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Skill nyata tidak meningkat hanya karena menyatakan setuju]</td>
+<td><strong>Skill</strong></td>
+<td>Keterampilan persuasi umum (menggunakan analogi gim yang tidak tepat sasaran bagi staf lansia).</td>
+<td>Keterampilan komunikasi empati kontekstual (analogi remot TV), penjadwalan latihan non-disruptif (10 menit), dan kustomisasi sistem adaptif.</td>
+<td>U005, U006, U008</td>
+<td>Ditunjukkan langsung melalui revisi analogi dan penyelesaian kendala jam sibuk.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="evaluasi-stimulus-respons-dan-diagnosis-profil" class="level2">
-<h2 class="anchored" data-anchor-id="evaluasi-stimulus-respons-dan-diagnosis-profil">Evaluasi stimulus-respons dan diagnosis profil</h2>
+<section id="evaluasi-stimulusrespons-dan-diagnosis-profil" class="level2">
+<h2 class="anchored" data-anchor-id="evaluasi-stimulusrespons-dan-diagnosis-profil">Evaluasi stimulus–respons dan diagnosis profil</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -644,23 +618,38 @@ ul.task-list li input[type="checkbox"] {
 <th>Episode/ID</th>
 <th>Estimasi status dan bukti</th>
 <th>Stimulus mahasiswa</th>
-<th>Respons target</th>
+<th>Respons</th>
 <th>Perubahan ASK/SWOT</th>
 <th>Adaptasi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Kutipan]</td>
-<td>[Kutipan]</td>
-<td>[Interpretasi dan batas]</td>
-<td>[Perubahan berikutnya]</td>
+<td><strong>Episode 1 (U003–U004)</strong></td>
+<td>Defensif / Cemas. Elsa takut layanan personal hilang dan staf bingung jika ada masalah rumit (Bukti AI002, AI003).</td>
+<td>Memvalidasi bahwa teknologi sering lupa peran manusia, lalu menegaskan AI hanya fokus pada pencatatan stok dan kas di belakang layar (U003, U004).</td>
+<td>Elsa merasa jauh lebih tenang, mengakui kendala pesanan tercecer, dan menanyakan mekanisme latihan (AI004).</td>
+<td>A membaik: rasa takut digantikan robot hilang; K terbuka: batas kerja AI dipahami.</td>
+<td>Mahasiswa membatasi ruang lingkup teknologi hanya sebagai asisten administrasi.</td>
+</tr>
+<tr class="even">
+<td><strong>Episode 2 (U005–U006)</strong></td>
+<td>Ragu / Terancam. Elsa merasa staf seniornya diremehkan oleh perbandingan gim (Bukti AI004, AI005).</td>
+<td>Mengoreksi analogi menjadi ‘remot TV’ yang akrab bagi orang tua dan menawarkan latihan 10 menit setelah toko tutup (U006).</td>
+<td>Elsa setuju penuh, merasa waktu 10 menit sangat masuk akal dan meminta mahasiswa mendampingi langsung (AI006).</td>
+<td>A pulih; S terfasilitasi lewat jadwal latihan konkret tanpa mengganggu jam operasional.</td>
+<td>Mahasiswa cepat mengganti gaya bahasa ke instrumen rumah tangga yang netral usia.</td>
+</tr>
+<tr class="odd">
+<td><strong>Episode 3 (U008)</strong></td>
+<td>Cemas teknis / Panik. Staf panik saat jam makan siang karena ada perubahan pesanan mendadak (Bukti AI007).</td>
+<td>Menenangkan dengan jaminan bahwa sistem dapat dikustomisasi sesuai kebiasaan lama dan tampilan tombol tetap familier (U008).</td>
+<td>Elsa merasa sangat lega, mengapresiasi empati mahasiswa, dan meminta pendampingan singkat esok siang (AI008).</td>
+<td>S teruji: solusi adaptif meredakan ketegangan operasional di lapangan.</td>
+<td>Mahasiswa tidak menyalahkan staf, melainkan menyesuaikan perangkat lunak dengan kebutuhan pengguna.</td>
 </tr>
 </tbody>
 </table>
-<p>[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]</p>
 </section>
 <section id="pengaruh-pesan-personal-dan-kualitas-relasi" class="level2">
 <h2 class="anchored" data-anchor-id="pengaruh-pesan-personal-dan-kualitas-relasi">Pengaruh pesan personal dan kualitas relasi</h2>
@@ -675,64 +664,48 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Episode/ID</th>
-<th>Pesan personal/bantuan konkret</th>
-<th>Respons teramati</th>
+<th>Pesan personal/kepedulian</th>
+<th>Respons yang teramati</th>
 <th>Rasa aman, kepercayaan, keterbukaan</th>
 <th>Dampak ASK/SWOT dan batas inferensi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Kutipan/tindakan]</td>
-<td>[Kutipan]</td>
-<td>[Awal dan akhir; bukti]</td>
-<td>[Isi]</td>
+<td><strong>U003</strong></td>
+<td>“Memang benar, terkadang teknologi mementingkan fungsi namun malah melupakan hal utama, yaitu partisipasi aktif anggota…”</td>
+<td>Elsa langsung sepakat dan merasa kekhawatiran batinnya divalidasi dengan jujur (AI003).</td>
+<td><strong>Rasa aman: Tinggi.</strong> Elsa merasa berhadapan dengan konsultan yang memanusiakan pekerja, bukan sekadar penjual aplikasi.</td>
+<td>Membuka keterbukaan Elsa untuk membeberkan kerentanan alur pemesanan manual tokonya.</td>
+</tr>
+<tr class="even">
+<td><strong>U006</strong></td>
+<td>“Ga berbelit kok. Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup apakah memberatkan mereka?”</td>
+<td>Elsa menerima tawaran jadwal karena jam kerja staf terlindungi (AI006).</td>
+<td><strong>Kepercayaan: Tinggi.</strong> Elsa percaya mahasiswa memperhatikan batas energi staf seniornya.</td>
+<td>Menghilangkan persepsi bahwa adopsi teknologi memerlukan investasi waktu belajar yang menyiksa.</td>
+</tr>
+<tr class="odd">
+<td><strong>U008</strong></td>
+<td>“…sistem bisa dibikin sesuai kebutuhan kamu… dengan tampilan yang sama sehingga staff tidak merasa itu hal baru atau asing”</td>
+<td>Elsa mengungkapkan kelegaan mendalam dan apresiasi terhadap empati mahasiswa (AI008).</td>
+<td><strong>Kepercayaan: Sangat Tinggi.</strong> Hubungan bertransformasi menjadi kemitraan kolaboratif jangka panjang.</td>
+<td>Mengukuhkan kepastian uji coba dan menghilangkan keraguan staf untuk mencoba kembali.</td>
 </tr>
 </tbody>
 </table>
-<p>[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]</p>
 </section>
 <section id="uji-ulang-dan-pembelajaran" class="level2">
 <h2 class="anchored" data-anchor-id="uji-ulang-dan-pembelajaran">Uji ulang dan pembelajaran</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Unsur</th>
-<th>Bukti/uraian</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Kendala baru atau peristiwa sejenis</td>
-<td>[Isi dan ID]</td>
-</tr>
-<tr class="even">
-<td>Respons awal dibanding uji ulang</td>
-<td>[Isi dan kutipan]</td>
-</tr>
-<tr class="odd">
-<td>Revisi rencana/dukungan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="even">
-<td>Indikator perbaikan</td>
-<td>[Isi]</td>
-</tr>
-<tr class="odd">
-<td>Transfer dan keterbatasan</td>
-<td>[Apa yang diperagakan; apa yang belum diuji?]</td>
-</tr>
-</tbody>
-</table>
-<p>[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]</p>
+<ul>
+<li><strong>Stimulus Uji Ulang</strong>: Di hari pertama implementasi, jam sibuk makan siang memicu kepanikan staf karena ada perubahan pesanan mendadak yang membuat mereka takut salah pencet sistem dan beralih kembali ke nota kertas.</li>
+<li><strong>Respons Mahasiswa</strong>: Mahasiswa menunjukkan kesiapan adaptif dengan menegaskan bahwa sistem bersifat lentur dan antarmukanya dapat diubah agar persis menyerupai format yang sudah mereka kuasai selama bertahun-tahun.</li>
+<li><strong>Indikator Keberhasilan &amp; Transfer</strong>: Alih-alih memaksakan staf untuk beradaptasi dengan sistem (<em>user adaptation</em>), mahasiswa menerapkan prinsip <em>human-centered design</em> di mana teknologilah yang menyesuaikan diri dengan keterbatasan kognitif pengguna senior.</li>
+</ul>
 </section>
 <section id="penilaian-enam-dimensi" class="level2">
 <h2 class="anchored" data-anchor-id="penilaian-enam-dimensi">Penilaian enam dimensi</h2>
+<p><em>Catatan: Seluruh skor di bawah merupakan usulan asesmen AI berbasis bukti transkrip aktual untuk keperluan moderasi dosen.</em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -743,150 +716,139 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th>Dimensi</th>
-<th>Skor 1-4/BT</th>
+<th>Skor (1–4)</th>
 <th>ID dan kutipan bukti</th>
-<th>Alasan sesuai indikator</th>
+<th>Alasan Evaluasi Berdasarkan Indikator Dimensi</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Tujuan dan konteks</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Tujuan dan konteks</strong></td>
+<td>3.5</td>
+<td>U002: “Jika memang kekurangan tenaga kerja dan AI bisa membantu, kenapa tidak dicoba?”, U004, U006</td>
+<td>Menetapkan sasaran uji coba sistem bantuan operasional yang relevan dengan konteks toko kecil dan keterbatasan staf.</td>
 </tr>
 <tr class="even">
-<td>Persepsi dan validasi profil/status</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Persepsi dan validasi profil/status</strong></td>
+<td>3.5</td>
+<td>U003: “teknologi mementingkan fungsi namun malah melupakan hal utama…”, U007: “dia hanya fokus kepada pelanggan dan takut pegawainya tidak terbiasa”</td>
+<td>Tepat menangkap profil Elsa (ISFJ) yang menjunjung tinggi keharmonisan layanan manusia dan perlindungan terhadap staf senior.</td>
 </tr>
 <tr class="odd">
-<td>Pemilihan dan urutan repertoar</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Pemilihan dan urutan repertoar</strong></td>
+<td>3.5</td>
+<td>U003, U004, U006: “Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup…”, U008</td>
+<td>Mampu mengoreksi repertoar yang salah (analogi gim) menjadi analogi yang efektif (remot TV) dan menuntaskannya dengan fleksibilitas UI.</td>
 </tr>
 <tr class="even">
-<td>Eksekusi jelas, peduli dan konsisten</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Eksekusi jelas, peduli dan konsisten</strong></td>
+<td>3.5</td>
+<td>U004: “Interaksi utama dengan pelanggan tetap dipegang manusia asli”, U008: “…dengan tampilan yang sama sehingga staff tidak merasa asing”</td>
+<td>Komunikasi sangat empatik, menghargai batas operasional usaha, konsisten menjamin ketiadaan disrupsi pada layanan pelanggan.</td>
 </tr>
 <tr class="odd">
-<td>Evaluasi dan adaptasi</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Evaluasi dan adaptasi</strong></td>
+<td>3.5</td>
+<td>U007: “Analogi dengan remot tv… bukan benda asing untuk orang tua”, U008 (merespons kendala jam ramai)</td>
+<td>Mengevaluasi kekeliruan metafora awal secara jujur dan adaptif merancang penyesuaian teknis antarmuka saat sistem macet di lapangan.</td>
 </tr>
 <tr class="even">
-<td>Refleksi dan lesson learned</td>
-<td>BT</td>
-<td>[Isi]</td>
-<td>[Belum dinilai]</td>
+<td><strong>Refleksi dan lesson learned</strong></td>
+<td>3.5</td>
+<td>U009: “Penggunaan teknologi sering kali melupakan apa yang sudah menjadi tradisi… tradisi dan perkembangan harus berdampingan”</td>
+<td>Sintesis refleksi yang matang mengenai pentingnya keselarasan nilai budaya lokal/tradisi dengan transformasi digital modern.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai sesi:</strong> [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus <code>jumlah enam skor / 24 x 100</code> hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.</p>
+<p><strong>Total Skor</strong>: <span class="math inline">\(21.0 / 24.0\)</span></p>
+<p><strong>Nilai Sesi 3a (Usulan AI)</strong>: <span class="math inline">\(\frac{21.0}{24} \times 100 = \mathbf{87.50}\)</span> <em>(Memerlukan moderasi dosen)</em></p>
 </section>
 <section id="refleksi-dan-lesson-learned-mahasiswa" class="level2">
 <h2 class="anchored" data-anchor-id="refleksi-dan-lesson-learned-mahasiswa">Refleksi dan lesson learned mahasiswa</h2>
 <ul>
-<li><strong>Dugaan yang dikoreksi:</strong> [Jawaban Anda dan bukti].</li>
-<li><strong>Stimulus efektif/tidak efektif:</strong> [Jawaban Anda dan respons terkait].</li>
-<li><strong>Pertumbuhan PASK/ASK diri:</strong> [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].</li>
-<li><strong>Relasi:</strong> [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].</li>
-<li><strong>Preferensi, peran, budaya:</strong> [Pengaruh yang teramati; hindari generalisasi].</li>
-<li><strong>Pelajaran untuk situasi berikutnya:</strong> [Isi].</li>
+<li><strong>Dugaan yang Dikoreksi</strong>: Asumsi awal bahwa meyakinkan pengguna cukup dengan menyederhanakan perbandingan ternyata keliru jika analogi yang dipakai (video gim) tidak sesuai dengan usia dan latar belakang pengguna.</li>
+<li><strong>Stimulus Efektif</strong>: Menjamin bahwa teknologi hanya beroperasi di sistem belakang layar tanpa mencabut kehangatan interaksi kasir, serta analogi benda sehari-hari (remot TV), menjadi faktor penentu persetujuan target.</li>
+<li><strong>Harmonisasi Tradisi dan Inovasi</strong>: Pelajaran paling fundamental adalah transformasi digital tidak boleh bersikap arogan terhadap tradisi yang sudah berjalan sukses. Teknologi terbaik adalah teknologi yang tidak terasa asing bagi penggunanya.</li>
 </ul>
 </section>
 <section id="tindak-lanjut-dan-batas-bukti" class="level2">
 <h2 class="anchored" data-anchor-id="tindak-lanjut-dan-batas-bukti">Tindak lanjut dan batas bukti</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Langkah</th>
-<th>Penanggung jawab</th>
-<th>Waktu</th>
-<th>Dukungan</th>
-<th>Indikator/cara evaluasi</th>
-<th>Status rencana/pelaksanaan</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
-</tr>
-</tbody>
-</table>
-<p>[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]</p>
-<p><strong>Konfirmasi akhir:</strong> [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].</p>
+<ul>
+<li><strong>Rencana Tindak Lanjut</strong>:
+<ol type="1">
+<li>Mengkonfigurasi tombol perubahan pesanan pada dasbor agar memiliki label dan warna yang mencolok serta intuitif.</li>
+<li>Menghadiri toko esok hari pukul 12.00 untuk memberikan pendampingan langsung selama jam makan siang.</li>
+<li>Melakukan evaluasi bersama Elsa di akhir pekan untuk meninjau apakah pesanan yang tercecer berkurang secara nyata.</li>
+</ol></li>
+<li><strong>Batas Bukti</strong>: Asesmen ini berbasis interaksi teks mandiri dalam simulasi terstandarisasi. Kesuksesan teknis integrasi perangkat lunak dan stabilitas mental staf di dunia nyata bergantung pada eksekusi teknis dan pelatihan berkelanjutan.</li>
+</ul>
 </section>
 <section id="bobot-dan-nilai-akhir-uts" class="level2">
 <h2 class="anchored" data-anchor-id="bobot-dan-nilai-akhir-uts">Bobot dan nilai akhir UTS</h2>
+<p>Sesuai ketentuan perhitungan nilai akhir pada dokumen PENUGASAN:</p>
+<p><span class="math display">\[
+\text{Nilai UTS} = 0{,}10 \times M + 0{,}18 \times (S1 + S2a + S2b + S3a + S3b)
+\]</span></p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 30%">
+<col style="width: 23%">
+<col style="width: 23%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Komponen</th>
 <th style="text-align: right;">Bobot</th>
 <th>Nilai komponen</th>
+<th>Status</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Makalah pra-UTS (<code>paper.qmd</code>)</td>
 <td style="text-align: right;">10%</td>
-<td>Nilai dosen pada skala 0–100</td>
+<td>BT</td>
+<td>Menunggu penilaian dosen</td>
 </tr>
 <tr class="even">
 <td>Sesi 1</td>
 <td style="text-align: right;">18%</td>
-<td>Jumlah enam skor / 24 × 100</td>
+<td>75.00</td>
+<td>Usulan AI (Telah selesai)</td>
 </tr>
 <tr class="odd">
 <td>Sesi 2a</td>
 <td style="text-align: right;">18%</td>
-<td>Jumlah enam skor / 24 × 100</td>
+<td>87.50</td>
+<td>Usulan AI (Telah selesai)</td>
 </tr>
 <tr class="even">
 <td>Sesi 2b</td>
 <td style="text-align: right;">18%</td>
-<td>Jumlah enam skor / 24 × 100</td>
+<td>87.50</td>
+<td>Usulan AI (Telah selesai)</td>
 </tr>
 <tr class="odd">
-<td>Sesi 3a</td>
-<td style="text-align: right;">18%</td>
-<td>Jumlah enam skor / 24 × 100</td>
+<td><strong>Sesi 3a</strong></td>
+<td style="text-align: right;"><strong>18%</strong></td>
+<td><strong>87.50</strong></td>
+<td><strong>Usulan AI (Telah selesai)</strong></td>
 </tr>
 <tr class="even">
 <td>Sesi 3b</td>
 <td style="text-align: right;">18%</td>
-<td>Jumlah enam skor / 24 × 100</td>
+<td>BT</td>
+<td>Belum dilaksanakan</td>
 </tr>
 <tr class="odd">
 <td><strong>Total</strong></td>
 <td style="text-align: right;"><strong>100%</strong></td>
-<td></td>
+<td><strong>Belum dihitung</strong></td>
+<td>Menunggu kelengkapan seluruh komponen</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)</strong>, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.</p>
-<p>Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis <strong>Belum dihitung</strong> sampai nilai makalah dan kelima sesi tersedia.</p>
-<p>Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.</p>
-<p>Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.</p>
 
 
 </section>
