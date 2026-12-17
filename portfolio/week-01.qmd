@@ -1,12 +1,14 @@
 ---
 title: "Character Map"
 week: 1
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
@@ -18,8 +20,81 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 - Objective, responsibility, repertoire, dan risiko tiap character.
 - Satu contoh perubahan language ketika character berubah.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Person, personality, dan character
 
-{{< include ../includes/evidence-template.md >}}
+- **Person:** saya, Virdhi, satu orang yang sama di semua situasi.
+- **Personality:** kecenderungan yang relatif tetap di berbagai situasi. Salah satu pola yang muncul berulang di portofolio ini: saya mengajukan pertanyaan antisipasi (“in case nanti… gimana?”) sebelum masalah muncul.
+- **Character:** peran yang saya jalankan dalam relasi tertentu, dengan tujuan dan tanggung jawab yang berbeda. Character berganti mengikuti situasi, sedangkan person dan personality tetap.
+
+Peta di bawah disusun dari episode nyata yang terdokumentasi di Minggu 2–13, sehingga setiap character memiliki bukti.
+
+## Character map
+
+| # | Domain | Character | Relasi dan bukti | Objective | Responsibility | Repertoire | Risiko |
+|---|---|---|---|---|---|---|---|
+| 1 | Pribadi | **Pengelola keuangan diri** | Diri sendiri; jurnal intra-self (Minggu 2) | Pengeluaran sesuai rencana | Mencatat dan memeriksa pengeluaran | Self-talk jujur (“Beneran sisa segini?”), catatan harian | Menghindari mengecek saldo karena takut, lalu kaget |
+| 2 | Pertemanan | **Teman yang mendengarkan** | Teman dekat T (Minggu 3) | T merasa dipahami | Mendengar tanpa buru-buru memberi solusi | Pertanyaan terbuka, parafrase, konfirmasi | Terlalu cepat memberi saran sebelum kebutuhan T jelas |
+| 3 | Kampus, relasi senior | **Adik tingkat yang meminta masukan** | K (“Ce”) dan B (“Bang”), Minggu 4–9 | Mendapat masukan dan dukungan senior | Menghargai waktu senior, datang dengan pertanyaan jelas | Sapaan hormat-akrab, pertanyaan spesifik, ucapan terima kasih | Terlihat hanya “memakai” senior, atau pertanyaan terlalu umum |
+| 4 | Komunitas angkatan | **Penyelenggara sesi sharing** | Angkatan (66 orang), V, dan K; Minggu 10–13 | Sesi sharing terlaksana dan diikuti | Koordinasi, link, pengumuman, tenggat | Kata “kita”, ringkasan kesepakatan, daftar tugas, pengumuman berformat | Janji tidak ditepati; informasi salah tersebar ke banyak orang |
+| 5 | Akademik | **Anggota tim kelompok UAS** | Tim 02 KIPP (UAS) | Tugas kelompok selesai sesuai ketentuan | Mengerjakan bagian sendiri dan review | Bahasa tugas yang lebih formal, merujuk ketentuan | Bagian sendiri terlambat dan menghambat tim |
+
+## Contoh perubahan language ketika character berubah
+
+Isi yang sama, yaitu **sesi sharing portofolio**, saya sampaikan dalam tiga character berbeda pada hari yang sama (17 Desember 2026):
+
+| Character | Kepada | Kutipan asli | Ciri language |
+|---|---|---|---|
+| Adik tingkat | K (narasumber) | “Ce, kalau jadi 45–60 menit masih oke nggak?” | Sapaan “Ce”, kalimat tanya, meminta izin; posisi menyesuaikan diri |
+| Koordinator | K dan V di grup | “Oke berarti fix ya: Jumat, 18 Desember, jam 19.00… Aman semua?” | Ringkas, berbentuk daftar, menutup dengan permintaan konfirmasi |
+| Penyelenggara publik | 66 anggota angkatan | “Jadi kita adain sesi santai bareng [K]…” | Kata “kita”, judul dan emoji, bahasa santai angkatan (“info”, “porto”) |
+
+**Analisis:** person yang berbicara sama, tetapi objective dan relasinya berubah. Kepada senior, saya **meminta**; kepada kelompok kecil, saya **merangkum dan menetapkan**; kepada publik angkatan, saya **mengajak**. Language mengikuti perubahan itu: dari bertanya, ke memastikan, ke mengumumkan.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Lima character dari lima domain, masing-masing dengan bukti dari minggu lain. |
+| Objective & state | Tiap character punya objective berbeda; objective menentukan apa yang dianggap berhasil. |
+| Repertoire & language | Contoh tiga kutipan menunjukkan pilihan sapaan, bentuk kalimat, dan register yang berubah. |
+| Response & adaptation | Perubahan language terjadi dalam satu hari mengikuti siapa yang diajak bicara. |
+| Agreement / action | Character penyelenggara menghasilkan kesepakatan dan pengumuman nyata (Minggu 10, 13). |
+| Relationship outcome | Relasi senior tetap hangat; relasi angkatan menerima ajakan tanpa penolakan. |
+
+## Konsep dan batas penerapannya
+
+**Character bukan topeng.** Mengganti character bukan berarti tidak jujur; yang berubah adalah tanggung jawab dan cara bicara, bukan nilai atau fakta yang disampaikan. Ketiga kutipan di atas memuat informasi yang sama dan konsisten.
+
+**Kapan perbedaan character menjadi masalah.**
+
+- **Character bertabrakan.** Ketika K hadir dalam grup bersama V, saya sekaligus adik tingkat (kepada K) dan koordinator (kepada keduanya). Saya tetap memakai “Ce” saat bertanya kepadanya, tetapi bentuk ringkasan berlaku untuk semua.
+- **Context collapse.** Pesan untuk satu character bisa terbaca oleh audiens character lain. Karena itu, laporan portofolio publik ini menyamarkan nama dan data pribadi.
+- **Batas evidence.** Peta ini disusun dari episode yang sudah terdokumentasi, sehingga character yang tidak muncul di tugas (misalnya di keluarga) belum tergambar.
+
+**Perbandingan dengan konteks lain.** Di **lingkungan kerja**, character lebih eksplisit melalui jabatan dan wewenang; perubahan language antara kepada atasan, rekan, dan klien biasanya lebih tegas dan lebih formal daripada di komunitas kampus.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun tabel dari episode yang sudah saya dokumentasikan.
+- **Bagian dari saya:** seluruh episode, kutipan, dan relasi berasal dari pengalaman saya di Minggu 2–13.
+- **Pemeriksaan:** kutipan dicocokkan dengan transkrip dan screenshot di minggu terkait.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** umpan balik tidak langsung dari tiap episode, misalnya “acc cakep banget dhi” untuk character koordinator (Minggu 10).
+
+**Adaptation/replay:** Jika mengulang, saya akan menambahkan satu character dari domain keluarga agar peta mencakup relasi di luar kampus.
+
+**Next practice:** Memeriksa character mana yang sedang saya jalankan sebelum mengirim pesan penting, terutama saat satu percakapan memuat lebih dari satu relasi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Person, personality, dan lima character dibedakan dengan bukti |
+| Objective & State | 4 | Objective, responsibility, dan risiko tiap character dirinci |
+| Repertoire, Language & AI | 4 | Tiga kutipan nyata menunjukkan perubahan language |
+| Response & Adaptation | 4 | Perubahan terjadi dalam satu hari mengikuti relasi |
+| Agreement, Action & Relationship | 3 | Bukti outcome ada untuk sebagian character; domain keluarga belum tercakup |
+
+**Total:** 19 / 20
