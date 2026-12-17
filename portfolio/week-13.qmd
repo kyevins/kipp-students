@@ -1,12 +1,14 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
@@ -18,8 +20,128 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Public artifact serta sumber evidence.
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 17 Desember 2026 pagi, grup Instagram angkatan (66 anggota). Ini adalah pelaksanaan tugas saya dari kesepakatan Minggu 10 (link meeting dan pengumuman, tenggat 18 Desember 12.00).
+
+**Public character:** saya sebagai **penyelenggara dari angkatan sendiri**, berbicara kepada teman seangkatan dengan kata “kita”, bukan sebagai panitia resmi atau senior.
+
+**Target:** seluruh anggota grup angkatan, termasuk yang tidak hadir di forum offline Minggu 12.
+
+**Objective:** semua anggota tahu ada sesi sharing portofolio, tahu kapan dan di mana, serta tahu harus bertanya ke siapa. Core meaning: *“Kebanyakan dari kita belum punya portofolio; ada sesi santai bersama kakak tingkat Jumat malam ini.”*
+
+## Public TAIDA map
+
+| Tahap | Elemen di pengumuman | Fungsi |
+|---|---|---|
+| Target | Grup angkatan, 66 anggota | Audiens yang sama dengan masalah yang diangkat |
+| Attention | Judul “Sesi Sharing: Bikin Portofolio dari Nol” | Menyebut topik dan titik awal (“dari nol”) agar terasa untuk yang belum punya |
+| Interest | “Dari forum kemarin, kebanyakan dari kita belum punya portofolio” | Masalah diambil dari hasil forum, bukan dari asumsi saya |
+| Desire | Narasumber kakak tingkat yang sudah menyusun portofolio dan mendapat feedback langsung; dua bahasan konkret | Memberi alasan untuk datang |
+| Action | Tanggal, jam, durasi, link Google Meet, ajakan membawa pertanyaan atau draf, kontak untuk bertanya | Langkah berikutnya jelas dan mudah |
+
+## Public artifact
+
+::: {.evidence-block}
+**Pengumuman di grup Instagram angkatan (versi akhir).** Nama dan link meeting disamarkan di halaman portofolio ini.
+
+> 📢 **Sesi Sharing: Bikin Portofolio dari Nol**  
+> Dari forum kemarin, kebanyakan dari kita belum punya portofolio. Jadi kita adain sesi santai bareng [K], kakak tingkat yang udah pernah nyusun portofolio dan dapet feedback langsung.  
+> 🗓 Jumat, 18 Desember 2026  
+> ⏰ 19.00 WIB, sekitar 45–60 menit (bisa lanjut kalau banyak yang nanya)  
+> 📍 Link: [link Google Meet]  
+>  
+> Bahasannya: bagian apa yang paling dilihat orang (pengalaman & proyek), dan cara bikin tampilan yang bikin orang betah baca.  
+> Bawa pertanyaan atau draf porto kalian kalau ada. Kalo ada pertanyaan lagi boleh info ke [V]
+
+**Sumber evidence untuk isi pengumuman:**
+
+| Klaim di pengumuman | Sumber |
+|---|---|
+| Kebanyakan angkatan belum punya portofolio | Forum offline Minggu 12 (>40 orang, sekitar 1 dari 10 yang punya) |
+| Narasumber sudah menyusun portofolio dan mendapat feedback | Wawancara dengan K, Minggu 5 |
+| Bahasan pengalaman & proyek serta tampilan | Temuan wawancara Minggu 5 (pengalaman dibaca lebih dulu; UI membuat pembaca bertahan) |
+| Jumat 18 Desember, 19.00, 45–60 menit | Kesepakatan grup, Minggu 10–11 |
+
+**Bagian kontribusi saya:** menyusun dan mengirim pengumuman, menyesuaikan bahasanya dengan kebiasaan angkatan, membuat link Google Meet, lalu memperbarui pengumuman dengan link tersebut.
+
+**Keterbatasan bukti:** respons yang terlihat hanya 2 reaksi (❤️) pada versi pertama; belum ada balasan atau pertanyaan tertulis. Reaksi menunjukkan pesan dilihat dan diterima, tetapi belum membuktikan berapa orang yang akan hadir. Jumlah peserta baru dapat diketahui dari rekap V dan kehadiran di hari pelaksanaan. Screenshot asli memuat nama dan link meeting, sehingga hanya transkrip yang dicantumkan.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Penyesuaian dari draf
+
+| Draf awal | Versi yang dikirim | Alasan |
+|---|---|---|
+| Menyebut data forum secara rinci (sekitar 1 dari 10 yang punya portofolio) | Tidak dicantumkan | Kalimat “kebanyakan dari kita belum punya portofolio” sudah mewakili |
+| “Yang mau ikut bisa konfirmasi ke [V]” | “Kalo ada pertanyaan lagi boleh info ke [V]” | “Info” adalah bahasa yang lebih sering dipakai di angkatan |
+| Nama narasumber sebagai placeholder | Nama panggilan kakak tingkat ditulis langsung | Audiens mengenal narasumber sebagai kakak tingkat |
+
+## Context-collapse dan reputation check
+
+**Di grup angkatan.** Pengumuman dikirim ke grup yang anggotanya satu angkatan, sehingga pembacanya sama dengan kelompok yang mengalami masalah. Saya tidak memperkirakan ada pembaca di luar target, sehingga risiko context collapse di grup ini rendah. Meski begitu, pengumuman tetap dibaca oleh anggota yang tidak ikut forum. Kalimat pembuka “Dari forum kemarin…” memberi konteks singkat agar mereka tidak tertinggal.
+
+**Reputasi pihak lain.** Pengumuman menyebut narasumber sebagai kakak tingkat yang “udah pernah nyusun portofolio dan dapet feedback langsung”. Klaim ini sesuai dengan yang ia sampaikan di wawancara Minggu 5 dan tidak dilebih-lebihkan (misalnya tidak menyebut “ahli” atau “pasti diterima kerja”). Data forum juga disampaikan sebagai “kebanyakan”, bukan angka yang bisa terasa menyindir pihak yang belum punya portofolio.
+
+**Konteks kedua: portofolio publik ini.** Halaman ini dapat dibaca siapa pun di internet. Link Google Meet yang dibagikan di sini bisa dipakai orang luar untuk masuk ke sesi, dan nama narasumber serta kontak tidak perlu tersebar di luar angkatan. Karena itu, nama dan link disamarkan di laporan ini, dan screenshot tidak diunggah.
+
+## Response dan correction
+
+| Waktu (17 Des) | Kejadian | Tindak lanjut |
+|---|---|---|
+| Sebelum 09.17 | Pengumuman versi pertama dikirim dengan platform “[Zoom/GMeet]: TBA” | Platform memang belum diputuskan (lihat Minggu 10) |
+| Setelahnya | 2 reaksi ❤️, tanpa penolakan atau pertanyaan | Dicatat sebagai penerimaan awal |
+| Sebelum 09.22 | **Correction:** link Google Meet dibuat dan pengumuman diperbarui dengan link tersebut | Tugas saya di kesepakatan Minggu 10 selesai sebelum tenggat (18 Des 12.00) |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya tampil sebagai teman seangkatan yang mengajak (“kita adain”), sesuai posisi saya di grup. |
+| Objective & state | Anggota grup bergerak dari tidak tahu menjadi tahu waktu, tempat, dan kontak; reaksi menunjukkan pesan diterima. |
+| Repertoire & language | Judul pendek, emoji sebagai penanda informasi, bahasa santai yang biasa dipakai angkatan (“info”, “porto”), satu ajakan konkret. |
+| Response & adaptation | Informasi yang belum pasti (platform) ditandai TBA, lalu dilengkapi setelah link dibuat. |
+| Agreement / action | Pengumuman dan link selesai sebelum tenggat; kehadiran baru terbukti di hari pelaksanaan. |
+| Relationship outcome | Tidak ada penolakan atau keluhan; nama narasumber dan wakil angkatan disebut dengan peran yang sesuai kesepakatan. |
+
+## Konsep dan batas penerapannya
+
+**Core meaning kepada publik.** Pesan publik dibaca sekilas oleh banyak orang dengan perhatian terbatas. Karena itu, satu makna inti (masalah bersama + sesi yang menjawabnya) harus terbaca dari judul dan kalimat pertama, sedangkan detail praktis disusun sebagai daftar yang mudah dipindai.
+
+**Sederhana, benar, dan bertanggung jawab.** *Sederhana:* angka forum diringkas menjadi “kebanyakan”. *Benar:* setiap klaim dapat ditelusuri ke sumbernya (tabel sumber di atas). *Bertanggung jawab:* informasi yang belum pasti ditulis TBA, bukan ditebak, lalu dikoreksi; data pribadi tidak dibawa ke konteks yang lebih luas.
+
+**Context collapse.** Satu pesan dapat sampai ke beberapa kelompok pembaca sekaligus, dan bahasa yang cocok untuk satu kelompok bisa salah dibaca kelompok lain. Di grup angkatan risikonya rendah karena audiensnya homogen. Risiko justru muncul saat pesan yang sama dipindah ke konteks lain, seperti portofolio publik ini.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** untuk pengumuman di komunitas yang anggotanya saling mengenal dan memiliki masalah yang sama.
+- **Terbatas pada audiens yang lebih beragam.** Jika diumumkan ke seluruh himpunan atau di media sosial terbuka, “dari forum kemarin” dan sebutan “kakak tingkat” tidak lagi jelas, dan bahasa santai bisa terasa kurang resmi.
+- **Reaksi bukan bukti tindakan.** Dua reaksi menunjukkan pesan dilihat, tetapi pengumuman publik sering dibaca tanpa direspons. Ukuran keberhasilan yang lebih kuat adalah jumlah peserta dan umpan balik sesudah acara.
+
+**Perbandingan dengan konteks lain.** Untuk **pengumuman resmi organisasi**, struktur yang sama (judul, waktu, tempat, kontak) tetap dipakai, tetapi bahasa lebih formal dan biasanya disertai formulir pendaftaran agar jumlah peserta dapat diukur sejak awal.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membuat draf pengumuman dan membantu analisis.
+- **Bagian dari saya:** penyesuaian bahasa dan isi (menghapus angka forum, mengganti “konfirmasi” menjadi “info”), pengiriman ke grup, pembuatan link Google Meet, dan pembaruan pengumuman.
+- **Pemeriksaan:** setiap klaim dalam pengumuman dicocokkan dengan sumber dari minggu sebelumnya.
+- **Privacy:** nama dan link disamarkan di portofolio publik.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** 2 reaksi ❤️ tanpa penolakan atau keluhan.
+
+**Adaptation/replay:** Jika mengulang, saya akan memutuskan platform dan membuat link sebelum mengirim pengumuman pertama, agar tidak perlu pembaruan. Saya juga akan menambahkan ajakan yang dapat dihitung, misalnya “react 👍 kalau mau ikut”, supaya minat peserta terlihat sebelum acara.
+
+**Next practice:** Mengirim pengingat singkat di hari pelaksanaan, lalu meminta umpan balik peserta sesudah acara sebagai review atas seluruh rangkaian TAIDA.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran sebagai penyelenggara seangkatan konsisten dengan bahasa pengumuman |
+| Objective & State | 4 | Core meaning dan informasi praktis tersampaikan dalam satu pesan |
+| Repertoire, Language & AI | 4 | Draf AI disesuaikan dengan bahasa angkatan; klaim dapat ditelusuri ke sumber |
+| Response & Adaptation | 3 | Informasi TBA dikoreksi sebelum tenggat; respons publik baru berupa reaksi |
+| Agreement, Action & Relationship | 4 | Tugas kesepakatan selesai sebelum tenggat; nama dan link dilindungi di konteks publik |
+
+**Total:** 19 / 20
