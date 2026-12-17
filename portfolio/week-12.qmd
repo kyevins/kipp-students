@@ -1,16 +1,18 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Framing, deliberation, sufficient agreement, dan collective action."
-categories: [Community, Deliberation]
+description: "Community person map, frames, options, deliberation, safeguard, dan review plan."
+categories: [Publik, Komunitas]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+Memfasilitasi deliberasi di sebuah komunitas: memetakan pihak dan posisinya, menyajikan isu dengan bingkai yang dapat diterima bersama, membuka ruang beda pendapat, dan menghasilkan keputusan bersama beserta pengaman dan rencana tinjauan.
 
 ## Evidence wajib
 
@@ -18,8 +20,136 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 17 Desember 2026, forum diskusi terbuka secara tatap muka di selasar kampus.
+
+**Persons dan relationship:** Teman-teman seangkatan, **lebih dari 40 orang** (tanpa daftar hadir, sehingga jumlah pasti tidak tercatat). Saya berperan sebagai pembuka dan fasilitator isu. Satu peserta yang paling vokal (disebut **V**) diwawancarai sesudahnya untuk konfirmasi hasil.
+
+**Objective dan initial state:** Objective: menguji apakah angkatan saya membutuhkan sesi sharing portofolio dan menyepakati bentuknya secara bersama, sebagai jawaban atas permintaan B pada Minggu 9 agar ada “analisis kondisi angkatan”. Initial state: usulan acara (30–45 menit, online, narasumber kakak tingkat) baru disetujui oleh B dan narasumber, belum oleh calon peserta.
+
+## Community person map
+
+| Kelompok dalam komunitas | Fact | Story (cara mereka memaknai) | Value | Position di forum |
+|---|---|---|---|---|
+| Mayoritas teman seangkatan | ±1 dari 10 orang sudah punya portofolio | Portofolio penting, tetapi belum tahu mulai dari mana | Kesiapan karier, belajar dari yang berpengalaman | Setuju kegiatan sharing |
+| Peserta yang menilai durasi terlalu pendek | Mengusulkan waktu lebih panjang | 30–45 menit tidak cukup untuk praktik yang serius | Kedalaman materi | Setuju kegiatan, keberatan pada durasi |
+| Peserta vokal (V) | Aktif menyampaikan pendapat dan merangkum | Kegiatan perlu “nyantai tapi tetep serius” | Keseimbangan suasana dan kualitas | Setuju, mendorong perpanjangan durasi |
+| Saya (pengusul) | Membawa temuan dari kakak tingkat dan narasumber yang bersedia | Angkatan perlu mulai merancang portofolio | Inisiatif dan kebermanfaatan | Mengusulkan sesi 30–45 menit |
+| Pihak di luar forum: B (panitia) dan K (narasumber) | Sudah menyetujui ide dan format santai–fleksibel | Acara perlu konsep dan bukti kebutuhan | Kesiapan dan keseriusan | Mendukung; menunggu data angkatan |
+
+## Frames yang dipakai dan muncul
+
+| Frame | Isi | Sumber |
+|---|---|---|
+| **Perbandingan dengan kakak tingkat** | “Sebagian besar kakak tingkat sudah punya portofolio; kita semestinya juga mulai merancang.” | Bingkai pembuka yang saya sampaikan |
+| **Kesempatan belajar dari yang berpengalaman** | Narasumber adalah kakak tingkat yang sudah memiliki web portofolio | Bingkai yang saya bawa dari Minggu 7–9 |
+| **Kualitas vs. waktu** | Kegiatan perlu “nyantai tapi tetep serius”; 30–45 menit dinilai terlalu cepat untuk hasil yang serius | Muncul dari peserta |
+
+## Options yang dipertimbangkan
+
+| Opsi | Asal | Trade-off | Keputusan |
+|---|---|---|---|
+| 1. Tidak mengadakan kegiatan | Opsi dasar | Tidak ada beban waktu, tetapi masalah tetap | Tidak dipilih: tidak ada penolakan |
+| 2. Sesi 30–45 menit | Usulan awal saya | Ringan diikuti, tetapi dinilai terlalu cepat | Ditinggalkan setelah masukan |
+| 3. Sesi lebih panjang | Usulan sebagian peserta | Lebih dalam, tetapi lebih berat bagi jadwal | Dipertimbangkan |
+| 4. Sesi 45–60 menit | Hasil diskusi | Kompromi antara kedalaman dan keringanan | **Disepakati** |
+| 5. Penentuan tanggal | Belum diputuskan di forum | Perlu menyesuaikan jadwal narasumber dan peserta | **Ditunda**: “masih didiskusikan lagi” |
+
+**Catatan kejujuran:** opsi 1 dan 3 dirumuskan dari jalannya diskusi; forum tidak secara formal mencatat daftar opsi. Opsi yang benar-benar diperdebatkan secara eksplisit adalah durasi.
+
+## Evidence
+
+::: {.evidence-block}
+**Konfirmasi hasil forum dari peserta vokal (chat sesudah forum).** Nama disamarkan.
+
+![Screenshot asli konfirmasi hasil forum dari V](bukti/1797471212539_image.png){width=50%}
+
+> **Saya:** [V], tadi lo kan yang paling vokal ya. gue izin ya minta konfirmasi lo soal pembicaraan kita tadi di forum  
+> **V:** amann  
+> **Saya:** oke jadi tadi intinya gimana?  
+> **V:** intinya, ga ada penolakan untuk kegiatan sharing ini. semua juga setuju untuk konsepnya yang nyantai tapi tetep serius. cuma tadi ada sedikit diskusi tentang waktu. beberapa ngerasa kalo 30-45 menit itu terlalu cepet. setelah banyak masukan dan pertimbangan, hasilnya sepakat diskusinya 45-60 menit. untuk waktu masih didiskusikan lagi. intinya semua sepakat sama kegiatan ini  
+> **Saya:** okee thankyouu banyak [V]
+
+**Bagian kontribusi saya:** membuka forum dengan bingkai perbandingan kakak tingkat, menerima keberatan soal durasi, menyesuaikan usulan, dan meminta konfirmasi hasil kepada peserta yang paling vokal.
+
+**Keterbatasan bukti:** forum tidak direkam dan tidak ada daftar hadir, sehingga jumlah peserta (>40) dan proporsi ±1 dari 10 yang sudah memiliki portofolio adalah perkiraan saya. Konfirmasi hasil berasal dari satu peserta.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Deliberation
+
+| Tahap | Yang terjadi |
+|---|---|
+| Pembukaan | Saya membuka dengan fakta bahwa sebagian besar kakak tingkat sudah memiliki portofolio, lalu mengajak angkatan mulai merancang. |
+| Pengujian kebutuhan | Dari peserta yang hadir, sekitar 1 dari 10 sudah memiliki portofolio. Ini memenuhi permintaan B (Minggu 9) akan data kondisi angkatan, meski masih berupa perkiraan. |
+| Perbedaan pendapat | Beberapa peserta menilai 30–45 menit terlalu cepat. |
+| Pertimbangan | Masukan dan pertimbangan dari beberapa peserta dibahas bersama. |
+| Keputusan | Kegiatan disepakati tanpa penolakan; konsep “nyantai tapi tetep serius”; durasi **45–60 menit**. |
+| Hal yang ditunda | Tanggal pelaksanaan. |
+
+## Safeguard
+
+| Risiko | Pengaman |
+|---|---|
+| Suara mayoritas atau peserta vokal mendominasi | Hasil dikonfirmasi ulang kepada peserta lain sebelum diumumkan; tanggal ditentukan dengan polling tertulis agar peserta yang diam juga terdengar. |
+| Durasi baru memberatkan narasumber | Perubahan dari 30–45 menjadi 45–60 menit dikonfirmasi ulang kepada narasumber sebelum diumumkan. |
+| Klaim jumlah peserta dan proporsi tidak terverifikasi | Ke depan dibuat formulir pendaftaran agar jumlah peminat tercatat. |
+
+## Action dan review plan
+
+**Action:** membawa hasil forum ke B dan narasumber untuk menyepakati tanggal, pembagian tugas, dan tenggat (Minggu 10–11).
+
+**Review plan:** setelah sesi berlangsung, peserta diminta mengisi umpan balik singkat: apakah durasi 45–60 menit cukup, dan apakah mereka pulang dengan draf bagian pengalaman dan proyek.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya berperan sebagai **pengusul sekaligus fasilitator**; V sebagai **penyuara dan perangkum**; mayoritas sebagai pendukung dengan satu keberatan spesifik. |
+| Objective & state | Kebutuhan angkatan terkonfirmasi (±1 dari 10 sudah punya portofolio); kegiatan diterima tanpa penolakan. |
+| Repertoire & language | Bingkai perbandingan dengan kakak tingkat dipakai sebagai pemantik; usulan awal dibiarkan terbuka untuk dikritik. |
+| Response & adaptation | Saya menerima keberatan durasi dan menyesuaikan usulan menjadi 45–60 menit, alih-alih mempertahankan rencana awal. |
+| Agreement / action | Kesepakatan kegiatan dan durasi; tanggal ditunda untuk dibahas lanjut. |
+| Relationship outcome | Isu berubah dari usulan pribadi menjadi keputusan bersama angkatan. |
+
+## Konsep dan batas penerapannya
+
+**Deliberasi komunitas.** Deliberasi adalah proses menimbang pilihan bersama sehingga keputusan menjadi milik komunitas, bukan milik pengusul. Ciri deliberasi yang baik adalah adanya ruang beda pendapat, pertimbangan alasan, dan keputusan yang berubah karena masukan. Perubahan durasi dari 30–45 menjadi 45–60 menit menunjukkan bahwa forum benar-benar memengaruhi keputusan.
+
+**Framing.** Cara isu dibingkai menentukan siapa yang merasa terlibat. Bingkai “kakak tingkat sudah punya, kita belum” menciptakan rasa urgensi bersama; bingkai “nyantai tapi tetep serius” yang muncul dari peserta menjaga agar kegiatan tidak terasa membebani.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** ketika komunitas cukup homogen dalam kebutuhan, seperti angkatan yang sama-sama belum memiliki portofolio.
+- **Terbatas pada forum terbuka tanpa catatan.** Peserta yang pendiam cenderung tidak bersuara, dan hasil mudah diwakili oleh suara yang paling vokal. Karena itu pengaman berupa konfirmasi tertulis diperlukan.
+- **Bingkai perbandingan punya risiko.** Bingkai “kakak tingkat sudah punya” dapat terdengar menekan bagi sebagian orang. Dalam forum ini tidak muncul penolakan, tetapi hal itu tidak menjamin tidak ada peserta yang merasa tertinggal.
+- **Kesepakatan tanpa penolakan belum berarti partisipasi.** “Semua setuju” perlu diuji dengan pendaftaran dan kehadiran nyata.
+
+**Perbandingan dengan konteks lain.** Dalam **komunitas warga**, misalnya rapat RT, deliberasi serupa biasanya memerlukan notulen dan daftar hadir agar keputusan sah dan dapat ditinjau. Forum mahasiswa yang informal lebih cepat, tetapi lebih lemah dalam pencatatan.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun struktur laporan, person map, tabel opsi, dan analisis konsep.
+- **Bagian dari saya:** pelaksanaan forum, pembukaan isu, penerimaan masukan, dan wawancara konfirmasi dengan V.
+- **Pemeriksaan:** kutipan diambil dari screenshot; jumlah peserta dan proporsi ditulis sebagai perkiraan.
+- **Privacy:** nama peserta disamarkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** tidak ada penolakan; konsep “nyantai tapi tetep serius” disetujui; durasi 30–45 menit dinilai terlalu cepat dan disepakati menjadi 45–60 menit.
+
+**Adaptation/replay:** Jika mengulang, saya akan menyiapkan daftar hadir dan polling tertulis sejak awal agar suara peserta yang diam ikut tercatat dan jumlah peserta tidak hanya berupa perkiraan.
+
+**Next practice:** Membawa hasil forum ke B dan narasumber untuk menyepakati tanggal, pemilik tugas, dan tenggat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peta komunitas memuat kelompok dengan posisi berbeda |
+| Objective & State | 4 | Kebutuhan angkatan terkonfirmasi; kegiatan diterima |
+| Repertoire, Language & AI | 3 | Bingkai pembuka efektif; opsi belum dicatat formal di forum |
+| Response & Adaptation | 4 | Usulan durasi berubah karena masukan peserta |
+| Agreement, Action & Relationship | 4 | Kegiatan dan durasi disepakati tanpa penolakan; hasil dikonfirmasi peserta; isu menjadi keputusan bersama |
+
+**Total:** 19 / 20
