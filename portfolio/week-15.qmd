@@ -1,16 +1,18 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
-categories: [Assessment, Capstone]
+categories: [Capstone, Integrasi]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Menampilkan komunikasi yang berpusat pada person secara terpadu: memetakan person dan state, merencanakan, beradaptasi secara menentukan, menghasilkan kesepakatan, menjaga relasi, mengkritisi penggunaan AI, dan merefleksikannya.
 
 ## Evidence wajib
 
@@ -18,8 +20,122 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Performance yang dipilih
+
+**Rangkaian sesi sharing portofolio angkatan (Minggu 6–13), dengan puncak di negosiasi grup 17 Desember 2026.** Saya memilih rangkaian ini karena memuat seluruh unsur mata kuliah dalam satu tujuan nyata: dari menarik perhatian senior, menggali kebutuhan, forum komunitas, negosiasi banyak pihak, hingga pengumuman publik.
+
+## Person, character, dan state map
+
+| Person | Character | State awal | State akhir |
+|---|---|---|---|
+| Saya | Adik tingkat → koordinator → penyelenggara publik | Punya gagasan, belum punya dukungan | Acara disepakati dan diumumkan |
+| K | Kakak tingkat, narasumber | Belum tahu ada gagasan (Minggu 5) | Bersedia, menyetujui jadwal dan durasi, menyanggupi lebih dari 60 menit |
+| V | Teman seangkatan, wakil angkatan | Peserta forum | Mengonfirmasi jadwal peserta, menjadi kontak pengumuman |
+| B | Kakak tingkat, pemberi masukan | Belum tahu (Minggu 6) | Mendukung dan meminta data angkatan; tidak ikut pelaksanaan |
+| Angkatan (66 orang) | Calon peserta | Kebanyakan belum punya portofolio | Menerima pengumuman; 2 reaksi tanpa penolakan |
+
+## Performance plan
+
+| Tahap | Rencana | Minggu |
+|---|---|---|
+| Target & Attention | Mengangkat masalah portofolio kepada senior yang relevan | 6 |
+| Interest & Desire | Mengusulkan sesi sharing; meminta K menjadi narasumber | 7, 9 |
+| Validasi komunitas | Forum angkatan untuk memastikan masalahnya nyata | 12 |
+| Negosiasi | Grup kecil K–V–saya; pesan pembuka berisi konteks, perubahan durasi, dan dua opsi jadwal | 11 |
+| Action | Ringkasan kesepakatan dengan pemilik tugas dan tenggat | 10 |
+| Publik | Pengumuman di grup angkatan | 13 |
+
+## Transcript inti (negosiasi grup, 17 Desember 2026)
+
+::: {.evidence-block}
+Nama disamarkan. Screenshot asli tercantum di Minggu 11.
+
+> **Saya:** Halo [K], [V]. Aku bikin grup ini buat finalisasi sesi sharing portofolio. Update dari forum angkatan tadi: hampir semua belum punya porto, dan semua setuju acaranya. Tapi ada masukan, 30–45 menit dianggap terlalu cepat, jadi angkatan minta 45–60 menit. Ce, kalau jadi 45–60 menit masih oke nggak? Terus kita perlu sepakatin tanggal: opsinya (1) weekday malam 19.00, atau (2) Sabtu siang. Dari masing-masing, mana yang paling bisa?  
+> **K:** hallooo aku acc yang weekday malem hari jumat oke ga?  
+> **V:** halloo [nama]. aku sempet nanya orang orang. mereka semua aman di jadwal yang udah ada di opsi. jadi kalo mau jumat malem boleh ya kak  
+> **Saya:** yes betul  
+> **K:** oke jumat malem aku acc  
+> **Saya:** ce, in case nanti banyak yang nanya dan ternyata melebihi 60 menit gimana?  
+> **K:** aku sih menyanggupi, jumat malem aku beneran free  
+> **K:** tinggal dari kaliannya aja gimana  
+> **V:** aman banget kak dari kita  
+> **K:** okee, then problem solved
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Decisive adaptation
+
+| Momen | Yang terjadi | Adaptasi saya | Dampak |
+|---|---|---|---|
+| Forum angkatan (Minggu 12) | Peserta menilai 30–45 menit terlalu cepat | Rencana yang sudah disetujui K saya buka kembali; durasi diubah menjadi 45–60 menit | Acara menyesuaikan kebutuhan peserta, bukan rencana awal saya |
+| Negosiasi (Minggu 11) | Hari dan durasi sudah disepakati | Saya menanyakan skenario lebih dari 60 menit **sebelum** acara | Potensi konflik di hari pelaksanaan diselesaikan lebih awal; K menyanggupi |
+| Senior B (Minggu 9–10) | B mendukung tetapi tidak terlibat pelaksanaan | B tidak saya masukkan ke pembagian tugas | Tugas hanya diberikan kepada pihak yang berwenang dan bersedia |
+| Pengumuman (Minggu 13) | Platform belum diputuskan | Ditulis TBA, lalu diperbarui dengan link Google Meet sebelum tenggat | Tidak ada informasi tebakan yang tersebar |
+
+## Observer feedback
+
+::: {.evidence-block}
+Diminta pada 17 Desember 2026 malam, setelah pengumuman. Nama disamarkan; screenshot asli memuat nama sehingga tidak diunggah.
+
+> **Saya:** jadi menurut [K] sama [V], so far cara aku ngajak dan koordinasiin sesi sharing ini dari awal sampai pengumuman gimana? ada yang kurang jelas atau bisa lebih baik nggak?  
+> **K:** kalo dari pov cece sebagai orang yang kamu ajak sebagai narsum, jujur oke banget. kayak enak aja diskusinya, dan fast respon juga  
+> **K:** ga semua pasti langsung terjawab, tapi itu gunanya diskusi. dan dalam diskusi itu juga kamu enak diajaknya  
+> **V:** dari gue aman bangett. walaupun lo ngajaknya agak dadakan, tapi abis itu tiap pertanyaan, tiap diskusi bisa berjalan lancar sama lo  
+> **Saya:** nice nice, ada kekurangan ga?  
+> **V:** dari gue ga ada, so far lo keren  
+> **K:** dari cece juga aman banget. kamu sopan, nurut, dan pinter anaknya
+
+**Catatan validitas:** K dan V adalah pihak yang terlibat, bukan pengamat netral, dan relasi kami akrab sehingga umpan balik cenderung positif. Satu kritik spesifik tetap muncul: **ajakan terasa dadakan**.
+:::
+
+## Agreement, action, dan relationship outcome
+
+- **Agreement:** Jumat, 18 Desember 2026, 19.00, 45–60 menit (boleh lebih); K narasumber, V penyebaran dan rekap, saya link dan pengumuman (Minggu 10).
+- **Action:** pengumuman terkirim ke 66 anggota angkatan dan diperbarui dengan link Google Meet sebelum tenggat (Minggu 13).
+- **Relationship outcome:** K menilai saya “sopan” dan “enak diajak” diskusi; V menilai diskusi “berjalan lancar”. Relasi senior–junior dan relasi seangkatan tetap hangat setelah beberapa kali perubahan rencana.
+
+## AI critique
+
+| Yang membantu | Yang tidak memadai |
+|---|---|
+| Menyusun kerangka pesan pembuka negosiasi, ringkasan kesepakatan, dan draf pengumuman | Tidak mengenal bahasa angkatan; “konfirmasi” harus saya ganti menjadi “info” |
+| Mengingatkan struktur TAIDA dan pemilik tugas/tenggat | Mengusulkan opsi platform yang belum diputuskan, sehingga pesan memuat pilihan terbuka |
+| Membantu menyusun laporan dari bukti | Tidak dapat menilai waktu yang tepat untuk mengajak; kritik “dadakan” muncul dari keputusan waktu saya, bukan dari teks |
+
+**Kesimpulan:** AI berguna untuk struktur dan kejelasan pesan, tetapi keputusan waktu, pilihan kata komunitas, dan hubungan dengan orang tetap harus dari saya. Seluruh pesan dikirim dan ditanggapi sendiri.
+
+## Reflection
+
+1. **Yang berhasil.** Pesan dengan konteks singkat dan opsi tertutup membuat keputusan cepat; K menyebut saya “fast respon”, dan negosiasi selesai dalam satu percakapan.
+2. **Yang perlu diperbaiki.** Kritik V bahwa ajakan “agak dadakan” sesuai dengan fakta: forum, negosiasi, dan pengumuman terjadi di hari yang sama, dan acara dijadwalkan keesokan harinya. Rangkaian ini dipadatkan karena tenggat perbaikan tugas. Dalam kegiatan nyata berikutnya, saya akan memberi jeda minimal beberapa hari antara ajakan dan pelaksanaan agar peserta dapat menyiapkan waktu.
+3. **Yang saya pelajari tentang person-centered communication.** Rencana terbaik tetap berubah ketika bertemu orang nyata (durasi dari forum, Jumat dari K). Kemampuan yang paling menentukan bukan menyusun pesan sempurna, tetapi mau membuka ulang rencana dan bertanya lebih dulu sebelum masalah terjadi.
+4. **Batas bukti.** Acara belum terlaksana saat laporan ini ditulis; kehadiran dan manfaat sesi baru dapat dinilai setelah 18 Desember.
+
+## Konsep dan batas penerapannya
+
+**Integrasi TAIDA dan relasi.** TAIDA menjelaskan urutan bergeraknya orang dari perhatian ke tindakan; relasi menentukan apakah mereka mau bergerak. Dalam rangkaian ini, setiap tahap TAIDA bertumpu pada relasi yang sudah ada (kakak tingkat, teman seangkatan).
+
+**Kapan pendekatan ini berlaku dan batasnya.**
+
+- **Berlaku** pada komunitas kecil yang saling mengenal, di mana relasi informal mempercepat kesepakatan.
+- **Terbatas pada pihak yang tidak dikenal.** Dengan narasumber dari luar kampus, keakraban tidak dapat diandalkan; diperlukan pengantar yang lebih formal dan waktu yang lebih panjang.
+- **Umpan balik dari pihak yang akrab bias positif.** Pengamat netral atau survei anonim peserta akan memberi gambaran yang lebih seimbang.
+
+**Perbandingan dengan konteks lain.** Dalam **organisasi profesional**, rangkaian serupa biasanya melalui proposal tertulis, persetujuan atasan, dan jadwal yang ditetapkan jauh hari, sehingga kritik “dadakan” jarang muncul tetapi prosesnya jauh lebih lambat.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu draf pesan dan penyusunan laporan.
+- **Bagian dari saya:** seluruh percakapan, keputusan, pengiriman, dan permintaan umpan balik.
+- **Pemeriksaan:** transkrip disalin sesuai screenshot; nama disamarkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Lima pihak dipetakan dengan perubahan character dan state |
+| Objective & State | 4 | Rangkaian dari ide sampai pengumuman publik terdokumentasi |
+| Repertoire, Language & AI | 4 | AI critique spesifik; revisi bahasa komunitas oleh saya |
+| Response & Adaptation | 4 | Empat adaptasi menentukan dengan dampaknya |
+| Agreement, Action & Relationship | 3 | Kesepakatan dan pengumuman tercapai; kritik “dadakan” dan acara belum terlaksana |
+
+**Total:** 19 / 20
