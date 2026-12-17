@@ -1,16 +1,18 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+categories: [AI, Design]
 ---
+
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
 
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Merancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia yang nyata, serta batas privasi, otoritas, dan risiko.
 
 ## Evidence wajib
 
@@ -18,8 +20,118 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** 17 Desember 2026. Kasus: pengumuman sesi sharing portofolio di grup Instagram angkatan (Minggu 13), yang drafnya dibuat dengan bantuan Claude (Anthropic).
+
+**Persons dan characters:**
+
+| Person | Character | Peran dalam pesan |
+|---|---|---|
+| Saya | Penyelenggara dari angkatan sendiri | Penulis dan pengirim akhir |
+| Angkatan (66 anggota) | Calon peserta | Pembaca utama |
+| K | Narasumber, kakak tingkat | Disebut dalam pesan; reputasinya ikut dipertaruhkan |
+| V | Wakil angkatan | Disebut sebagai kontak |
+| Claude | Asisten penulisan | Pembuat draf; tidak berhubungan langsung dengan audiens |
+
+**Objective dan state:** angkatan tahu ada sesi, kapan, di mana, dan bertanya ke siapa. State awal: kesepakatan sudah ada (Minggu 10–11), pengumuman belum ada, tenggat 18 Desember 12.00.
+
+## AI role
+
+| Diserahkan ke AI | Tidak diserahkan ke AI |
+|---|---|
+| Menyusun struktur dan draf pertama pengumuman (judul, urutan info, ajakan) | Isi fakta: tanggal, jam, durasi, narasumber (berasal dari kesepakatan yang saya negosiasikan) |
+| Mengusulkan bentuk TAIDA (masalah → narasumber → bahasan → ajakan) | Pilihan kata akhir yang sesuai kebiasaan angkatan |
+| | Keputusan platform dan pembuatan link meeting |
+| | Mengirim pesan dan menanggapi respons di grup |
+
+## Prompt dan output
+
+**Input yang diberikan ke AI (ringkasan):** hasil forum (kebanyakan angkatan belum punya portofolio), kesepakatan jadwal Jumat 18 Desember 19.00 selama 45–60 menit, peran K sebagai narasumber dan V sebagai wakil angkatan, serta temuan wawancara Minggu 5 sebagai bahan bahasan.
+
+**Output AI (draf):**
+
+> 📢 **Sesi Sharing: Bikin Portofolio dari Nol**  
+> Dari forum kemarin, kebanyakan dari kita belum punya portofolio. Jadi kita adain sesi santai bareng [K], kakak tingkat yang udah pernah nyusun portofolio dan dapet feedback langsung.  
+> 🗓 Jumat, 18 Desember 2026  
+> ⏰ 19.00 WIB, sekitar 45–60 menit (bisa lanjut kalau banyak yang nanya)  
+> 📍 [Zoom/GMeet]: [link]  
+> Bahasannya: bagian apa yang paling dilihat orang (pengalaman & proyek), dan cara bikin tampilan yang bikin orang betah baca.  
+> Bawa pertanyaan atau draf porto kalian kalau ada. Yang mau ikut bisa konfirmasi ke [V] ya!
+
+## Human revision
+
+| Bagian | Output AI | Versi yang saya kirim | Alasan saya |
+|---|---|---|---|
+| Ajakan penutup | “Yang mau ikut bisa konfirmasi ke [V] ya!” | “Kalo ada pertanyaan lagi boleh info ke [V]” | “Info” adalah bahasa yang lebih sering kami gunakan di angkatan |
+| Data forum | Hanya “kebanyakan”; angka rinci (sekitar 1 dari 10) tersedia dari Minggu 12 | Angka rinci tetap tidak ditambahkan | “Kebanyakan dari kita belum punya…” sudah mewakili |
+| Narasumber | Placeholder [K] | Nama panggilan kakak tingkat | Placeholder diisi saat mengirim |
+| Platform | “[Zoom/GMeet]: [link]” | Awalnya “TBA”, lalu diperbarui dengan link Google Meet yang saya buat | Platform belum diputuskan saat pesan pertama dikirim |
+
+**Evidence revisi:** versi terkirim tercatat di Minggu 13 (transkrip dengan nama dan link disamarkan; screenshot asli ada pada saya).
+
+## Privacy, authority, dan risk review
+
+| Aspek | Risiko | Keputusan |
+|---|---|---|
+| Privacy | Nama narasumber, kontak, dan link meeting tersebar ke luar angkatan bila laporan dipublikasikan | Di portofolio publik, nama dan link disamarkan; screenshot asli tidak diunggah |
+| Privacy terhadap AI | Data pribadi peserta forum masuk ke AI | Yang diberikan ke AI hanya ringkasan hasil forum, bukan daftar nama atau isi percakapan peserta |
+| Authority | AI “memutuskan” hal yang menjadi wewenang pihak lain | Jadwal dan durasi diambil dari kesepakatan K dan V; AI hanya menuliskannya |
+| Akurasi | AI menambahkan klaim yang tidak benar tentang narasumber | Klaim tentang K dicek dengan wawancara Minggu 5; tidak ada sebutan “ahli” atau janji hasil |
+| Reputasi | Pesan terdengar seperti template, tidak seperti teman seangkatan | Pilihan kata direvisi sesuai bahasa angkatan sebelum dikirim |
+
+## Alasan tidak menggunakan lebih banyak AI
+
+1. **Relasi dibangun oleh orangnya, bukan oleh teks.** Angkatan, V, dan K menanggapi saya sebagai teman dan adik tingkat. Kalau AI juga membalas pertanyaan di grup, tanggung jawab atas janji acara menjadi kabur.
+2. **AI tidak tahu bahasa sehari-hari angkatan.** Revisi “konfirmasi” menjadi “info” menunjukkan draf AI perlu disesuaikan oleh orang yang berada di komunitas itu.
+3. **Keputusan butuh otoritas.** Platform, link, dan jadwal adalah keputusan saya atau hasil kesepakatan; AI tidak memiliki wewenang atas hal itu.
+4. **Fakta harus dari sumber nyata.** Bahasan sesi harus sesuai dengan yang benar-benar dikatakan narasumber, sehingga isinya diambil dari wawancara, bukan dikarang AI.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | AI berperan sebagai asisten penulis; saya tetap penyelenggara yang bertanggung jawab di depan audiens. |
+| Objective & state | Pengumuman terkirim sebelum tenggat dan diperbarui dengan link. |
+| Repertoire & language | Struktur dari AI dipertahankan; diksi disesuaikan dengan bahasa angkatan. |
+| Response & adaptation | Informasi yang belum pasti ditulis TBA lalu dikoreksi; tidak ditebak oleh AI. |
+| Agreement / action | Tugas dari kesepakatan Minggu 10 selesai. |
+| Relationship outcome | 2 reaksi ❤️ tanpa penolakan; tidak ada keluhan bahwa pesan terasa “bukan dari saya”. |
+
+## Konsep dan batas penerapannya
+
+**AI-mediated communication.** Ketika AI ikut menulis pesan, pembaca tetap menganggap pengirimnya yang berbicara. Karena itu, tanggung jawab atas isi, nada, dan akibat pesan tetap pada pengirim. Desain yang baik menetapkan sejak awal: AI mengerjakan bagian apa, manusia memeriksa dan memutuskan bagian apa.
+
+**Kapan bantuan AI tepat dan batasnya.**
+
+- **Tepat** untuk struktur, kerangka, dan variasi kalimat pada pesan informatif yang faktanya sudah pasti.
+- **Kurang tepat** untuk pesan yang sangat personal (permintaan maaf, kabar buruk) atau percakapan dua arah yang responsnya harus spontan.
+- **Batas evidence:** keberhasilan pesan baru terlihat dari reaksi; belum ada data apakah pembaca menyadari draf dibantu AI atau apakah hal itu memengaruhi kepercayaan mereka.
+
+**Perbandingan dengan konteks lain.** Di **organisasi profesional**, komunikasi berbantuan AI sering memerlukan persetujuan atasan dan aturan tentang data yang boleh dimasukkan ke AI. Di komunitas kecil seperti angkatan, kontrolnya bergantung pada pengirim sendiri, sehingga review privasi dan akurasi harus dilakukan secara sadar.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membuat draf pengumuman dan membantu menyusun laporan ini.
+- **Bagian dari saya:** fakta acara, revisi diksi, keputusan platform, pembuatan link, pengiriman, dan pemeriksaan klaim.
+- **Pemeriksaan:** setiap klaim dicocokkan dengan bukti Minggu 5, 10–13.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** 2 reaksi ❤️ di grup; tidak ada penolakan.
+
+**Adaptation/replay:** Jika mengulang, saya akan memberi AI contoh pesan angkatan sebelumnya agar draf pertama sudah memakai gaya bahasa kami, dan memutuskan platform sebelum meminta draf.
+
+**Next practice:** Membuat aturan pribadi singkat: data apa yang boleh dimasukkan ke AI dan pesan jenis apa yang selalu saya tulis sendiri.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran AI dan peran saya dipisahkan dengan jelas |
+| Objective & State | 4 | Pengumuman terkirim dan diperbarui sebelum tenggat |
+| Repertoire, Language & AI | 4 | Output AI dan revisi manusia dibandingkan baris per baris |
+| Response & Adaptation | 4 | Review privasi, otoritas, akurasi, dan reputasi dilakukan |
+| Agreement, Action & Relationship | 3 | Respons audiens baru berupa reaksi; dampak penggunaan AI terhadap kepercayaan belum terukur |
+
+**Total:** 19 / 20
