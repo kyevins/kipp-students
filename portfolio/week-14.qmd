@@ -70,6 +70,18 @@ Merancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia 
 
 **Evidence revisi:** versi terkirim tercatat di Minggu 13 (transkrip dengan nama dan link disamarkan; screenshot asli ada pada saya).
 
+## Pembacaan signal dan adaptasi setelah pengiriman
+
+| Signal dari audiens | Bacaan saya | Perubahan perilaku komunikasi |
+|---|---|---|
+| Pengumuman hanya mendapat 2 reaksi ❤️, tanpa balasan | Pesan dilihat, tetapi tidak ada cara mengetahui siapa yang akan hadir; pengumuman tidak meminta respons apa pun | Mengirim pengingat yang meminta satu jawaban konkret (“reply ‘ikut’”) dan menyebut alasannya bagi orang lain (narasumber perlu tahu jumlah) |
+
+**AI dalam adaptasi ini:** draf pengingat kembali dibuat dengan bantuan AI. Revisi saya: placeholder [K] diisi nama panggilan narasumber, dan emoji di akhir draf dihapus.
+
+**Hasil:** 11 balasan (“ikut”, “IKUTT”, “GASS”, “LESGOO”) dalam satu utas, dibandingkan 2 reaksi pada pengumuman pertama. Transkrip ada di Minggu 13.
+
+**Batas:** jumlah balasan belum tentu sama dengan jumlah orang atau kehadiran; kehadiran baru terlihat di hari pelaksanaan.
+
 ## Privacy, authority, dan risk review
 
 | Aspek | Risiko | Keputusan |
@@ -96,7 +108,7 @@ Merancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia 
 | Repertoire & language | Struktur dari AI dipertahankan; diksi disesuaikan dengan bahasa angkatan. |
 | Response & adaptation | Informasi yang belum pasti ditulis TBA lalu dikoreksi; tidak ditebak oleh AI. |
 | Agreement / action | Tugas dari kesepakatan Minggu 10 selesai. |
-| Relationship outcome | 2 reaksi ❤️ tanpa penolakan; tidak ada keluhan bahwa pesan terasa “bukan dari saya”. |
+| Relationship outcome | 2 reaksi ❤️ pada pengumuman, lalu 11 balasan “ikut” setelah pengingat; tidak ada keluhan bahwa pesan terasa “bukan dari saya”. |
 
 ## Konsep dan batas penerapannya
 
@@ -118,7 +130,7 @@ Merancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia 
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** 2 reaksi ❤️ di grup; tidak ada penolakan.
+**Feedback yang diterima:** 2 reaksi ❤️ pada pengumuman; 11 balasan “ikut” setelah pengingat; tidak ada penolakan.
 
 **Adaptation/replay:** Jika mengulang, saya akan memberi AI contoh pesan angkatan sebelumnya agar draf pertama sudah memakai gaya bahasa kami, dan memutuskan platform sebelum meminta draf.
 
@@ -132,6 +144,6 @@ Merancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia 
 | Objective & State | 4 | Pengumuman terkirim dan diperbarui sebelum tenggat |
 | Repertoire, Language & AI | 4 | Output AI dan revisi manusia dibandingkan baris per baris |
 | Response & Adaptation | 4 | Review privasi, otoritas, akurasi, dan reputasi dilakukan |
-| Agreement, Action & Relationship | 3 | Respons audiens baru berupa reaksi; dampak penggunaan AI terhadap kepercayaan belum terukur |
+| Agreement, Action & Relationship | 3 | Signal audiens dibaca dan dijawab (11 balasan); dampak penggunaan AI terhadap kepercayaan belum terukur |
 
 **Total:** 19 / 20
