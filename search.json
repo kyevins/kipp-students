@@ -1124,7 +1124,7 @@
     "href": "portfolio/week-14.html",
     "title": "AI-Mediated Communication Design",
     "section": "",
-    "text": "Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.",
+    "text": "Nama / NIM: Virdhi Yastana Buma / 18225005",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1134,8 +1134,8 @@
     "objectID": "portfolio/week-14.html#kompetensi-target",
     "href": "portfolio/week-14.html#kompetensi-target",
     "title": "AI-Mediated Communication Design",
-    "section": "",
-    "text": "Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.",
+    "section": "Kompetensi target",
+    "text": "Kompetensi target\nMerancang komunikasi yang dibantu AI dengan peran AI yang jelas, revisi manusia yang nyata, serta batas privasi, otoritas, dan risiko.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1146,7 +1146,7 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1157,18 +1157,62 @@
     "href": "portfolio/week-14.html#konteks-performance",
     "title": "AI-Mediated Communication Design",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nTanggal dan setting: 17 Desember 2026. Kasus: pengumuman sesi sharing portofolio di grup Instagram angkatan (Minggu 13), yang drafnya dibuat dengan bantuan Claude (Anthropic).\nPersons dan characters:\n\n\n\n\n\n\n\n\nPerson\nCharacter\nPeran dalam pesan\n\n\n\n\nSaya\nPenyelenggara dari angkatan sendiri\nPenulis dan pengirim akhir\n\n\nAngkatan (66 anggota)\nCalon peserta\nPembaca utama\n\n\nK\nNarasumber, kakak tingkat\nDisebut dalam pesan; reputasinya ikut dipertaruhkan\n\n\nV\nWakil angkatan\nDisebut sebagai kontak\n\n\nClaude\nAsisten penulisan\nPembuat draf; tidak berhubungan langsung dengan audiens\n\n\n\nObjective dan state: angkatan tahu ada sesi, kapan, di mana, dan bertanya ke siapa. State awal: kesepakatan sudah ada (Minggu 10–11), pengumuman belum ada, tenggat 18 Desember 12.00.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#ai-role",
+    "href": "portfolio/week-14.html#ai-role",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "AI role",
+    "text": "AI role\n\n\n\n\n\n\n\nDiserahkan ke AI\nTidak diserahkan ke AI\n\n\n\n\nMenyusun struktur dan draf pertama pengumuman (judul, urutan info, ajakan)\nIsi fakta: tanggal, jam, durasi, narasumber (berasal dari kesepakatan yang saya negosiasikan)\n\n\nMengusulkan bentuk TAIDA (masalah → narasumber → bahasan → ajakan)\nPilihan kata akhir yang sesuai kebiasaan angkatan\n\n\n\nKeputusan platform dan pembuatan link meeting\n\n\n\nMengirim pesan dan menanggapi respons di grup",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
+    "title": "AI-Mediated Communication Design",
+    "section": "Prompt dan output",
+    "text": "Prompt dan output\nInput yang diberikan ke AI (ringkasan): hasil forum (kebanyakan angkatan belum punya portofolio), kesepakatan jadwal Jumat 18 Desember 19.00 selama 45–60 menit, peran K sebagai narasumber dan V sebagai wakil angkatan, serta temuan wawancara Minggu 5 sebagai bahan bahasan.\nOutput AI (draf):\n\n📢 Sesi Sharing: Bikin Portofolio dari Nol\nDari forum kemarin, kebanyakan dari kita belum punya portofolio. Jadi kita adain sesi santai bareng [K], kakak tingkat yang udah pernah nyusun portofolio dan dapet feedback langsung.\n🗓 Jumat, 18 Desember 2026\n⏰ 19.00 WIB, sekitar 45–60 menit (bisa lanjut kalau banyak yang nanya)\n📍 [Zoom/GMeet]: [link]\nBahasannya: bagian apa yang paling dilihat orang (pengalaman & proyek), dan cara bikin tampilan yang bikin orang betah baca.\nBawa pertanyaan atau draf porto kalian kalau ada. Yang mau ikut bisa konfirmasi ke [V] ya!",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#human-revision",
+    "href": "portfolio/week-14.html#human-revision",
+    "title": "AI-Mediated Communication Design",
+    "section": "Human revision",
+    "text": "Human revision\n\n\n\n\n\n\n\n\n\nBagian\nOutput AI\nVersi yang saya kirim\nAlasan saya\n\n\n\n\nAjakan penutup\n“Yang mau ikut bisa konfirmasi ke [V] ya!”\n“Kalo ada pertanyaan lagi boleh info ke [V]”\n“Info” adalah bahasa yang lebih sering kami gunakan di angkatan\n\n\nData forum\nHanya “kebanyakan”; angka rinci (sekitar 1 dari 10) tersedia dari Minggu 12\nAngka rinci tetap tidak ditambahkan\n“Kebanyakan dari kita belum punya…” sudah mewakili\n\n\nNarasumber\nPlaceholder [K]\nNama panggilan kakak tingkat\nPlaceholder diisi saat mengirim\n\n\nPlatform\n“[Zoom/GMeet]: [link]”\nAwalnya “TBA”, lalu diperbarui dengan link Google Meet yang saya buat\nPlatform belum diputuskan saat pesan pertama dikirim\n\n\n\nEvidence revisi: versi terkirim tercatat di Minggu 13 (transkrip dengan nama dan link disamarkan; screenshot asli ada pada saya).",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privacy, authority, dan risk review",
+    "text": "Privacy, authority, dan risk review\n\n\n\n\n\n\n\n\nAspek\nRisiko\nKeputusan\n\n\n\n\nPrivacy\nNama narasumber, kontak, dan link meeting tersebar ke luar angkatan bila laporan dipublikasikan\nDi portofolio publik, nama dan link disamarkan; screenshot asli tidak diunggah\n\n\nPrivacy terhadap AI\nData pribadi peserta forum masuk ke AI\nYang diberikan ke AI hanya ringkasan hasil forum, bukan daftar nama atau isi percakapan peserta\n\n\nAuthority\nAI “memutuskan” hal yang menjadi wewenang pihak lain\nJadwal dan durasi diambil dari kesepakatan K dan V; AI hanya menuliskannya\n\n\nAkurasi\nAI menambahkan klaim yang tidak benar tentang narasumber\nKlaim tentang K dicek dengan wawancara Minggu 5; tidak ada sebutan “ahli” atau janji hasil\n\n\nReputasi\nPesan terdengar seperti template, tidak seperti teman seangkatan\nPilihan kata direvisi sesuai bahasa angkatan sebelum dikirim",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Alasan tidak menggunakan lebih banyak AI",
+    "text": "Alasan tidak menggunakan lebih banyak AI\n\nRelasi dibangun oleh orangnya, bukan oleh teks. Angkatan, V, dan K menanggapi saya sebagai teman dan adik tingkat. Kalau AI juga membalas pertanyaan di grup, tanggung jawab atas janji acara menjadi kabur.\nAI tidak tahu bahasa sehari-hari angkatan. Revisi “konfirmasi” menjadi “info” menunjukkan draf AI perlu disesuaikan oleh orang yang berada di komunitas itu.\nKeputusan butuh otoritas. Platform, link, dan jadwal adalah keputusan saya atau hasil kesepakatan; AI tidak memiliki wewenang atas hal itu.\nFakta harus dari sumber nyata. Bahasan sesi harus sesuai dengan yang benar-benar dikatakan narasumber, sehingga isinya diambil dari wawancara, bukan dikarang AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1179,7 +1223,18 @@
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nAI berperan sebagai asisten penulis; saya tetap penyelenggara yang bertanggung jawab di depan audiens.\n\n\nObjective & state\nPengumuman terkirim sebelum tenggat dan diperbarui dengan link.\n\n\nRepertoire & language\nStruktur dari AI dipertahankan; diksi disesuaikan dengan bahasa angkatan.\n\n\nResponse & adaptation\nInformasi yang belum pasti ditulis TBA lalu dikoreksi; tidak ditebak oleh AI.\n\n\nAgreement / action\nTugas dari kesepakatan Minggu 10 selesai.\n\n\nRelationship outcome\n2 reaksi ❤️ tanpa penolakan; tidak ada keluhan bahwa pesan terasa “bukan dari saya”.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#konsep-dan-batas-penerapannya",
+    "href": "portfolio/week-14.html#konsep-dan-batas-penerapannya",
+    "title": "AI-Mediated Communication Design",
+    "section": "Konsep dan batas penerapannya",
+    "text": "Konsep dan batas penerapannya\nAI-mediated communication. Ketika AI ikut menulis pesan, pembaca tetap menganggap pengirimnya yang berbicara. Karena itu, tanggung jawab atas isi, nada, dan akibat pesan tetap pada pengirim. Desain yang baik menetapkan sejak awal: AI mengerjakan bagian apa, manusia memeriksa dan memutuskan bagian apa.\nKapan bantuan AI tepat dan batasnya.\n\nTepat untuk struktur, kerangka, dan variasi kalimat pada pesan informatif yang faktanya sudah pasti.\nKurang tepat untuk pesan yang sangat personal (permintaan maaf, kabar buruk) atau percakapan dua arah yang responsnya harus spontan.\nBatas evidence: keberhasilan pesan baru terlihat dari reaksi; belum ada data apakah pembaca menyadari draf dibantu AI atau apakah hal itu memengaruhi kepercayaan mereka.\n\nPerbandingan dengan konteks lain. Di organisasi profesional, komunikasi berbantuan AI sering memerlukan persetujuan atasan dan aturan tentang data yang boleh dimasukkan ke AI. Di komunitas kecil seperti angkatan, kontrolnya bergantung pada pengirim sendiri, sehingga review privasi dan akurasi harus dilakukan secara sadar.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1190,7 +1245,7 @@
     "href": "portfolio/week-14.html#penggunaan-ai",
     "title": "AI-Mediated Communication Design",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Claude (Anthropic) membuat draf pengumuman dan membantu menyusun laporan ini.\nBagian dari saya: fakta acara, revisi diksi, keputusan platform, pembuatan link, pengiriman, dan pemeriksaan klaim.\nPemeriksaan: setiap klaim dicocokkan dengan bukti Minggu 5, 10–13.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1256,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: 2 reaksi ❤️ di grup; tidak ada penolakan.\nAdaptation/replay: Jika mengulang, saya akan memberi AI contoh pesan angkatan sebelumnya agar draf pertama sudah memakai gaya bahasa kami, dan memutuskan platform sebelum meminta draf.\nNext practice: Membuat aturan pribadi singkat: data apa yang boleh dimasukkan ke AI dan pesan jenis apa yang selalu saya tulis sendiri.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1267,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPeran AI dan peran saya dipisahkan dengan jelas\n\n\nObjective & State\n4\nPengumuman terkirim dan diperbarui sebelum tenggat\n\n\nRepertoire, Language & AI\n4\nOutput AI dan revisi manusia dibandingkan baris per baris\n\n\nResponse & Adaptation\n4\nReview privasi, otoritas, akurasi, dan reputasi dilakukan\n\n\nAgreement, Action & Relationship\n3\nRespons audiens baru berupa reaksi; dampak penggunaan AI terhadap kepercayaan belum terukur\n\n\n\nTotal: 19 / 20",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -7167,7 +7222,7 @@
     "href": "portfolio/week-01.html",
     "title": "Character Map",
     "section": "",
-    "text": "Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.",
+    "text": "Nama / NIM: Virdhi Yastana Buma / 18225005",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7177,8 +7232,8 @@
     "objectID": "portfolio/week-01.html#kompetensi-target",
     "href": "portfolio/week-01.html#kompetensi-target",
     "title": "Character Map",
-    "section": "",
-    "text": "Membedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.",
+    "section": "Kompetensi target",
+    "text": "Kompetensi target\nMembedakan person, personality, dan character serta memilih objective, repertoire, dan language yang sesuai.",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7189,29 +7244,40 @@
     "href": "portfolio/week-01.html#evidence-wajib",
     "title": "Character Map",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nLima character dari sedikitnya tiga domain kehidupan.\nObjective, responsibility, repertoire, dan risiko tiap character.\nSatu contoh perubahan language ketika character berubah.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 1 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nLima character dari sedikitnya tiga domain kehidupan.\nObjective, responsibility, repertoire, dan risiko tiap character.\nSatu contoh perubahan language ketika character berubah.",
     "crumbs": [
       "Beranda",
       "Character Map"
     ]
   },
   {
-    "objectID": "portfolio/week-01.html#konteks-performance",
-    "href": "portfolio/week-01.html#konteks-performance",
+    "objectID": "portfolio/week-01.html#person-personality-dan-character",
+    "href": "portfolio/week-01.html#person-personality-dan-character",
     "title": "Character Map",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Person, personality, dan character",
+    "text": "Person, personality, dan character\n\nPerson: saya, Virdhi, satu orang yang sama di semua situasi.\nPersonality: kecenderungan yang relatif tetap di berbagai situasi. Salah satu pola yang muncul berulang di portofolio ini: saya mengajukan pertanyaan antisipasi (“in case nanti… gimana?”) sebelum masalah muncul.\nCharacter: peran yang saya jalankan dalam relasi tertentu, dengan tujuan dan tanggung jawab yang berbeda. Character berganti mengikuti situasi, sedangkan person dan personality tetap.\n\nPeta di bawah disusun dari episode nyata yang terdokumentasi di Minggu 2–13, sehingga setiap character memiliki bukti.",
     "crumbs": [
       "Beranda",
       "Character Map"
     ]
   },
   {
-    "objectID": "portfolio/week-01.html#evidence",
-    "href": "portfolio/week-01.html#evidence",
+    "objectID": "portfolio/week-01.html#character-map",
+    "href": "portfolio/week-01.html#character-map",
     "title": "Character Map",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Character map",
+    "text": "Character map\n\n\n\n\n\n\n\n\n\n\n\n\n\n#\nDomain\nCharacter\nRelasi dan bukti\nObjective\nResponsibility\nRepertoire\nRisiko\n\n\n\n\n1\nPribadi\nPengelola keuangan diri\nDiri sendiri; jurnal intra-self (Minggu 2)\nPengeluaran sesuai rencana\nMencatat dan memeriksa pengeluaran\nSelf-talk jujur (“Beneran sisa segini?”), catatan harian\nMenghindari mengecek saldo karena takut, lalu kaget\n\n\n2\nPertemanan\nTeman yang mendengarkan\nTeman dekat T (Minggu 3)\nT merasa dipahami\nMendengar tanpa buru-buru memberi solusi\nPertanyaan terbuka, parafrase, konfirmasi\nTerlalu cepat memberi saran sebelum kebutuhan T jelas\n\n\n3\nKampus, relasi senior\nAdik tingkat yang meminta masukan\nK (“Ce”) dan B (“Bang”), Minggu 4–9\nMendapat masukan dan dukungan senior\nMenghargai waktu senior, datang dengan pertanyaan jelas\nSapaan hormat-akrab, pertanyaan spesifik, ucapan terima kasih\nTerlihat hanya “memakai” senior, atau pertanyaan terlalu umum\n\n\n4\nKomunitas angkatan\nPenyelenggara sesi sharing\nAngkatan (66 orang), V, dan K; Minggu 10–13\nSesi sharing terlaksana dan diikuti\nKoordinasi, link, pengumuman, tenggat\nKata “kita”, ringkasan kesepakatan, daftar tugas, pengumuman berformat\nJanji tidak ditepati; informasi salah tersebar ke banyak orang\n\n\n5\nAkademik\nAnggota tim kelompok UAS\nTim 02 KIPP (UAS)\nTugas kelompok selesai sesuai ketentuan\nMengerjakan bagian sendiri dan review\nBahasa tugas yang lebih formal, merujuk ketentuan\nBagian sendiri terlambat dan menghambat tim",
+    "crumbs": [
+      "Beranda",
+      "Character Map"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-01.html#contoh-perubahan-language-ketika-character-berubah",
+    "href": "portfolio/week-01.html#contoh-perubahan-language-ketika-character-berubah",
+    "title": "Character Map",
+    "section": "Contoh perubahan language ketika character berubah",
+    "text": "Contoh perubahan language ketika character berubah\nIsi yang sama, yaitu sesi sharing portofolio, saya sampaikan dalam tiga character berbeda pada hari yang sama (17 Desember 2026):\n\n\n\n\n\n\n\n\n\nCharacter\nKepada\nKutipan asli\nCiri language\n\n\n\n\nAdik tingkat\nK (narasumber)\n“Ce, kalau jadi 45–60 menit masih oke nggak?”\nSapaan “Ce”, kalimat tanya, meminta izin; posisi menyesuaikan diri\n\n\nKoordinator\nK dan V di grup\n“Oke berarti fix ya: Jumat, 18 Desember, jam 19.00… Aman semua?”\nRingkas, berbentuk daftar, menutup dengan permintaan konfirmasi\n\n\nPenyelenggara publik\n66 anggota angkatan\n“Jadi kita adain sesi santai bareng [K]…”\nKata “kita”, judul dan emoji, bahasa santai angkatan (“info”, “porto”)\n\n\n\nAnalisis: person yang berbicara sama, tetapi objective dan relasinya berubah. Kepada senior, saya meminta; kepada kelompok kecil, saya merangkum dan menetapkan; kepada publik angkatan, saya mengajak. Language mengikuti perubahan itu: dari bertanya, ke memastikan, ke mengumumkan.",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7222,7 +7288,18 @@
     "href": "portfolio/week-01.html#analisis-komunikasi",
     "title": "Character Map",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nLima character dari lima domain, masing-masing dengan bukti dari minggu lain.\n\n\nObjective & state\nTiap character punya objective berbeda; objective menentukan apa yang dianggap berhasil.\n\n\nRepertoire & language\nContoh tiga kutipan menunjukkan pilihan sapaan, bentuk kalimat, dan register yang berubah.\n\n\nResponse & adaptation\nPerubahan language terjadi dalam satu hari mengikuti siapa yang diajak bicara.\n\n\nAgreement / action\nCharacter penyelenggara menghasilkan kesepakatan dan pengumuman nyata (Minggu 10, 13).\n\n\nRelationship outcome\nRelasi senior tetap hangat; relasi angkatan menerima ajakan tanpa penolakan.",
+    "crumbs": [
+      "Beranda",
+      "Character Map"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-01.html#konsep-dan-batas-penerapannya",
+    "href": "portfolio/week-01.html#konsep-dan-batas-penerapannya",
+    "title": "Character Map",
+    "section": "Konsep dan batas penerapannya",
+    "text": "Konsep dan batas penerapannya\nCharacter bukan topeng. Mengganti character bukan berarti tidak jujur; yang berubah adalah tanggung jawab dan cara bicara, bukan nilai atau fakta yang disampaikan. Ketiga kutipan di atas memuat informasi yang sama dan konsisten.\nKapan perbedaan character menjadi masalah.\n\nCharacter bertabrakan. Ketika K hadir dalam grup bersama V, saya sekaligus adik tingkat (kepada K) dan koordinator (kepada keduanya). Saya tetap memakai “Ce” saat bertanya kepadanya, tetapi bentuk ringkasan berlaku untuk semua.\nContext collapse. Pesan untuk satu character bisa terbaca oleh audiens character lain. Karena itu, laporan portofolio publik ini menyamarkan nama dan data pribadi.\nBatas evidence. Peta ini disusun dari episode yang sudah terdokumentasi, sehingga character yang tidak muncul di tugas (misalnya di keluarga) belum tergambar.\n\nPerbandingan dengan konteks lain. Di lingkungan kerja, character lebih eksplisit melalui jabatan dan wewenang; perubahan language antara kepada atasan, rekan, dan klien biasanya lebih tegas dan lebih formal daripada di komunitas kampus.",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7233,7 +7310,7 @@
     "href": "portfolio/week-01.html#penggunaan-ai",
     "title": "Character Map",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Claude (Anthropic) membantu menyusun tabel dari episode yang sudah saya dokumentasikan.\nBagian dari saya: seluruh episode, kutipan, dan relasi berasal dari pengalaman saya di Minggu 2–13.\nPemeriksaan: kutipan dicocokkan dengan transkrip dan screenshot di minggu terkait.",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7244,7 +7321,7 @@
     "href": "portfolio/week-01.html#feedback-dan-tindak-lanjut",
     "title": "Character Map",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: umpan balik tidak langsung dari tiap episode, misalnya “acc cakep banget dhi” untuk character koordinator (Minggu 10).\nAdaptation/replay: Jika mengulang, saya akan menambahkan satu character dari domain keluarga agar peta mencakup relasi di luar kampus.\nNext practice: Memeriksa character mana yang sedang saya jalankan sebelum mengirim pesan penting, terutama saat satu percakapan memuat lebih dari satu relasi.",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -7255,7 +7332,7 @@
     "href": "portfolio/week-01.html#self-assessment",
     "title": "Character Map",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n4\nPerson, personality, dan lima character dibedakan dengan bukti\n\n\nObjective & State\n4\nObjective, responsibility, dan risiko tiap character dirinci\n\n\nRepertoire, Language & AI\n4\nTiga kutipan nyata menunjukkan perubahan language\n\n\nResponse & Adaptation\n4\nPerubahan terjadi dalam satu hari mengikuti relasi\n\n\nAgreement, Action & Relationship\n3\nBukti outcome ada untuk sebagian character; domain keluarga belum tercakup\n\n\n\nTotal: 19 / 20",
     "crumbs": [
       "Beranda",
       "Character Map"
@@ -8124,7 +8201,7 @@
     "href": "portfolio/week-13.html#penyesuaian-dari-draf",
     "title": "Public Contribution Challenge",
     "section": "Penyesuaian dari draf",
-    "text": "Penyesuaian dari draf\n\n\n\n\n\n\n\n\nDraf awal\nVersi yang dikirim\nAlasan\n\n\n\n\nMenyebut data forum secara rinci (sekitar 1 dari 10 yang punya portofolio)\nTidak dicantumkan\nKalimat “kebanyakan dari kita belum punya portofolio” sudah mewakili\n\n\n“Yang mau ikut bisa konfirmasi ke [V]”\n“Kalo ada pertanyaan lagi boleh info ke [V]”\n“Info” adalah bahasa yang lebih sering dipakai di angkatan\n\n\nNama narasumber sebagai placeholder\nNama panggilan kakak tingkat ditulis langsung\nAudiens mengenal narasumber sebagai kakak tingkat",
+    "text": "Penyesuaian dari draf\n\n\n\n\n\n\n\n\nDraf awal\nVersi yang dikirim\nAlasan\n\n\n\n\nHanya “kebanyakan”; angka rinci forum (sekitar 1 dari 10) tersedia dari Minggu 12\nAngka rinci tetap tidak ditambahkan\nKalimat “kebanyakan dari kita belum punya portofolio” sudah mewakili\n\n\n“Yang mau ikut bisa konfirmasi ke [V]”\n“Kalo ada pertanyaan lagi boleh info ke [V]”\n“Info” adalah bahasa yang lebih sering dipakai di angkatan\n\n\nNama narasumber sebagai placeholder\nNama panggilan kakak tingkat ditulis langsung\nPlaceholder diisi saat mengirim",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -8179,7 +8256,7 @@
     "href": "portfolio/week-13.html#penggunaan-ai",
     "title": "Public Contribution Challenge",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\n\nAlat dan peran: Claude (Anthropic) membuat draf pengumuman dan membantu analisis.\nBagian dari saya: penyesuaian bahasa dan isi (menghapus angka forum, mengganti “konfirmasi” menjadi “info”), pengiriman ke grup, pembuatan link Google Meet, dan pembaruan pengumuman.\nPemeriksaan: setiap klaim dalam pengumuman dicocokkan dengan sumber dari minggu sebelumnya.\nPrivacy: nama dan link disamarkan di portofolio publik.",
+    "text": "Penggunaan AI\n\nAlat dan peran: Claude (Anthropic) membuat draf pengumuman dan membantu analisis.\nBagian dari saya: penyesuaian bahasa dan isi (tidak menambahkan angka forum, mengganti “konfirmasi” menjadi “info”), pengiriman ke grup, pembuatan link Google Meet, dan pembaruan pengumuman.\nPemeriksaan: setiap klaim dalam pengumuman dicocokkan dengan sumber dari minggu sebelumnya.\nPrivacy: nama dan link disamarkan di portofolio publik.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
