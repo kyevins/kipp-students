@@ -55,7 +55,7 @@ Mengubah ketertarikan menjadi tindakan nyata: mengenali hambatan dan pihak yang 
 |---|---|---|---|
 | Jadwal | Weekday malam 19.00 / Sabtu siang | Weekday mudah diikuti setelah kuliah; Sabtu lebih longgar tetapi sering bentrok kegiatan | **Jumat, 18 Desember, 19.00** |
 | Durasi | 30–45 / 45–60 / >60 menit | Lebih panjang lebih dalam, tetapi lebih berat | **45–60 menit, boleh lebih bila banyak pertanyaan** |
-| Platform | Zoom / Google Meet | Belum dibahas | **Belum diputuskan**; menjadi bagian tugas saya saat menyiapkan link |
+| Platform | Zoom / Google Meet | Belum dibahas saat kesepakatan | **Google Meet**, diputuskan oleh saya sebagai pemilik tugas link (17 Desember pagi) |
 
 ## Agreement
 
@@ -81,16 +81,25 @@ Mengubah ketertarikan menjadi tindakan nyata: mengenali hambatan dan pihak yang 
 
 **Bagian kontribusi saya:** merangkum seluruh kesepakatan sebelumnya menjadi satu pesan, menetapkan pemilik tugas dan tenggat, serta meminta konfirmasi eksplisit dari semua pihak.
 
-**Keterbatasan bukti:** platform (Zoom atau Google Meet) masih tertulis sebagai pilihan dalam pesan dan belum diputuskan. Bukti pelaksanaan tugas (link dan pengumuman) baru akan tersedia setelah tenggat; pelaksanaan acara belum terjadi saat laporan ini ditulis. Screenshot asli memuat nama peserta, sehingga hanya transkrip yang dicantumkan di sini.
+**Keterbatasan bukti:** saat pesan penutup dikirim, platform masih tertulis sebagai pilihan. Ambiguitas ini sudah ditutup keesokan paginya (lihat Action dan review). Pelaksanaan acara belum terjadi saat laporan ini ditulis. Screenshot asli memuat nama peserta, sehingga hanya transkrip yang dicantumkan di sini.
 :::
 
 ## Action dan review
 
-**Action yang sudah terjadi:** kesepakatan tertulis dengan pemilik tugas dan tenggat, dikonfirmasi oleh peserta grup.
+**Action yang sudah terjadi:**
+
+| Waktu | Tindakan | Pemilik | Bukti |
+|---|---|---|---|
+| 17 Des | Kesepakatan tertulis dengan pemilik tugas dan tenggat, dikonfirmasi grup | Semua | Transkrip di atas |
+| 17 Des pagi | **Platform diputuskan: Google Meet**; link dibuat | Saya | Pengumuman versi akhir memuat link (Minggu 13) |
+| 17 Des pagi | Pengumuman dikirim ke grup angkatan (66 anggota) dan diperbarui dengan link, **sebelum tenggat 18 Des 12.00** | Saya | Transkrip pengumuman (Minggu 13) |
+| 17 Des malam | Pengingat dengan ajakan “reply ‘ikut’” untuk memperkirakan jumlah peserta bagi narasumber | Saya | **11 balasan “ikut”** (Minggu 13) |
+
+Dengan ini, tidak ada lagi butir kesepakatan yang masih berupa pilihan terbuka.
 
 **Review plan:**
 
-1. **18 Desember, 12.00:** memeriksa apakah link dan pengumuman sudah terkirim sesuai tenggat (tugas saya).
+1. **18 Desember, 12.00:** memeriksa apakah link dan pengumuman sudah terkirim sesuai tenggat (tugas saya). **Status: selesai lebih awal, 17 Desember pagi.**
 2. **Sebelum acara:** memeriksa rekap jumlah peserta dari V.
 3. **Setelah acara:** meminta umpan balik singkat dari peserta: apakah durasi cukup dan apakah mereka sudah memiliki draf bagian pengalaman dan proyek. Hasil ini menjadi review atas seluruh rangkaian TAIDA.
 
@@ -141,6 +150,6 @@ Mengubah ketertarikan menjadi tindakan nyata: mengenali hambatan dan pihak yang 
 | Objective & State | 4 | Rangkaian TAIDA ditutup dengan kesepakatan pelaksanaan |
 | Repertoire, Language & AI | 4 | Pesan penutup berbentuk daftar tugas, pemilik, dan tenggat |
 | Response & Adaptation | 4 | Antisipasi durasi dari minggu sebelumnya dimasukkan ke kesepakatan |
-| Agreement, Action & Relationship | 3 | Dikonfirmasi eksplisit; platform belum diputuskan dan pelaksanaan belum terjadi |
+| Agreement, Action & Relationship | 3 | Platform diputuskan dan link terkirim sebelum tenggat; kehadiran baru terbukti di hari pelaksanaan |
 
 **Total:** 19 / 20
