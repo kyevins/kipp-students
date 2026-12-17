@@ -1,16 +1,18 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "19/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Barrier dan authority map, options, serta agreement dengan owner dan deadline."
 categories: [TAIDA, Action]
 ---
 
+**Nama / NIM:** Virdhi Yastana Buma / 18225005
+
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Mengubah ketertarikan menjadi tindakan nyata: mengenali hambatan dan pihak yang berwenang, membahas opsi beserta trade-off, lalu menutup dengan kesepakatan yang memiliki pemilik tugas dan tenggat.
 
 ## Evidence wajib
 
@@ -18,8 +20,127 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 - Options dan trade-off yang dibahas.
 - Agreement dengan owner/deadline serta bukti action atau review.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Konteks performance
+
+**Tanggal dan setting:** 17 Desember 2026, penutupan percakapan grup chat (lanjutan Minggu 11).
+
+**Persons dan relationship:** **K** (kakak tingkat, narasumber) dan **V** (teman seangkatan, wakil angkatan). Nama disamarkan.
+
+**Objective dan initial state:** Objective: menutup rangkaian TAIDA (Minggu 6–12) dengan kesepakatan pelaksanaan yang jelas: kapan, berapa lama, siapa mengerjakan apa, dan kapan tenggatnya. Initial state: hari, durasi, dan format sudah disetujui (Minggu 11), tetapi belum ada pembagian tugas tertulis.
+
+## Perjalanan TAIDA yang ditutup di minggu ini
+
+| Tahap | Minggu | Hasil |
+|---|---|---|
+| Target & Attention | 6 | Isu portofolio diakui relevan oleh seorang senior |
+| Interest | 7 | Usulan sesi sharing dinilai “good idea” |
+| Desire | 9 | Narasumber bersedia; senior meminta data kondisi angkatan |
+| Deliberasi komunitas | 12 | Forum angkatan (>40 orang) menyetujui; durasi diubah menjadi 45–60 menit |
+| Negosiasi | 11 | Narasumber dan wakil angkatan menyepakati Jumat malam |
+| **Action** | **10** | **Kesepakatan tanggal, durasi, pemilik tugas, dan tenggat** |
+
+## Barrier dan authority map
+
+| Hambatan | Pihak yang berwenang | Cara diatasi |
+|---|---|---|
+| Kesediaan dan waktu narasumber | K | Durasi dan hari dikonfirmasi langsung kepada K; K menyatakan Jumat malam “beneran free” |
+| Jadwal dan minat peserta | Angkatan, melalui V | V menanyai peserta dan mengonfirmasi bahwa jadwal aman |
+| Penyebaran informasi | V dan saya | Dibagi: V menyebarkan ke angkatan, saya membuat pengumuman |
+| Teknis acara (link meeting) | Saya | Ditetapkan sebagai tugas saya dengan tenggat |
+| Durasi melebihi rencana | K | Diantisipasi sebelumnya; K menyanggupi |
+
+## Options dan trade-off
+
+| Aspek | Opsi | Trade-off | Keputusan |
+|---|---|---|---|
+| Jadwal | Weekday malam 19.00 / Sabtu siang | Weekday mudah diikuti setelah kuliah; Sabtu lebih longgar tetapi sering bentrok kegiatan | **Jumat, 18 Desember, 19.00** |
+| Durasi | 30–45 / 45–60 / >60 menit | Lebih panjang lebih dalam, tetapi lebih berat | **45–60 menit, boleh lebih bila banyak pertanyaan** |
+| Platform | Zoom / Google Meet | Belum dibahas | **Belum diputuskan**; menjadi bagian tugas saya saat menyiapkan link |
+
+## Agreement
+
+| Butir | Isi | Owner | Deadline |
+|---|---|---|---|
+| Pelaksanaan | Jumat, 18 Desember 2026, 19.00; 45–60 menit | Semua | 18 Desember 2026 |
+| Narasumber | Membawakan materi sharing | K | Hari pelaksanaan |
+| Penyebaran info dan rekap peserta | Menyebarkan ke angkatan dan merekap yang ikut | V | Sebelum acara |
+| Link meeting dan pengumuman | Menyiapkan link dan menyusun pengumuman | Saya | **18 Desember 2026, 12.00** |
+
+## Evidence
+
+::: {.evidence-block}
+**Pesan penutup dan konfirmasi di grup chat.** Nama disamarkan.
+
+> **Saya:** Oke berarti fix ya: Jumat, 18 Desember, jam 19.00, durasi 45–60 menit (boleh lebih kalau banyak yang nanya), via [Zoom/GMeet]. Pembagian tugas:  
+> – [K]: narsum  
+> – [V]: bantu sebarin info ke angkatan + rekap yang ikut  
+> – [saya]: siapin link meeting + pengumuman, paling lambat besok jam 12.00  
+> Aman semua?  
+> **Peserta grup:** acc cakep banget dhi  
+> **Peserta grup:** okee
+
+**Bagian kontribusi saya:** merangkum seluruh kesepakatan sebelumnya menjadi satu pesan, menetapkan pemilik tugas dan tenggat, serta meminta konfirmasi eksplisit dari semua pihak.
+
+**Keterbatasan bukti:** platform (Zoom atau Google Meet) masih tertulis sebagai pilihan dalam pesan dan belum diputuskan. Bukti pelaksanaan tugas (link dan pengumuman) baru akan tersedia setelah tenggat; pelaksanaan acara belum terjadi saat laporan ini ditulis. Screenshot asli memuat nama peserta, sehingga hanya transkrip yang dicantumkan di sini.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Action dan review
+
+**Action yang sudah terjadi:** kesepakatan tertulis dengan pemilik tugas dan tenggat, dikonfirmasi oleh peserta grup.
+
+**Review plan:**
+
+1. **18 Desember, 12.00:** memeriksa apakah link dan pengumuman sudah terkirim sesuai tenggat (tugas saya).
+2. **Sebelum acara:** memeriksa rekap jumlah peserta dari V.
+3. **Setelah acara:** meminta umpan balik singkat dari peserta: apakah durasi cukup dan apakah mereka sudah memiliki draf bagian pengalaman dan proyek. Hasil ini menjadi review atas seluruh rangkaian TAIDA.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya berperan sebagai **koordinator** yang merangkum; K dan V sebagai **pemilik tugas** masing-masing. |
+| Objective & state | Semua pihak berada di tahap Action dengan peran yang jelas. |
+| Repertoire & language | Pesan penutup berbentuk daftar butir: waktu, durasi, platform, lalu tugas per orang dengan tenggat. Bentuk ini mudah diperiksa dan dikonfirmasi. |
+| Response & adaptation | Durasi “boleh lebih kalau banyak yang nanya” dimasukkan ke kesepakatan sebagai hasil antisipasi risiko di Minggu 11. |
+| Agreement / action | Dikonfirmasi eksplisit (“acc cakep banget”, “okee”). |
+| Relationship outcome | Respons hangat dan apresiatif terhadap koordinasi saya. |
+
+## Konsep dan batas penerapannya
+
+**Action memerlukan kesepakatan yang dapat diperiksa.** Persetujuan umum (“setuju”, “worth it”) belum menjadi tindakan sampai ada jawaban atas tiga pertanyaan: **siapa** mengerjakan **apa**, dan **kapan** tenggatnya. Tanpa pemilik dan tenggat, tanggung jawab mudah menguap karena setiap pihak mengira orang lain yang akan bergerak.
+
+**Barrier dan authority.** Setiap hambatan memiliki pihak yang berwenang mengatasinya. Hambatan waktu narasumber hanya dapat diselesaikan oleh narasumber; hambatan jadwal peserta oleh wakil peserta. Memetakan ini mencegah meminta keputusan kepada orang yang tidak berwenang. Pelajaran dari Minggu 6–9: senior yang memberi masukan (B) bukan pihak pelaksana, sehingga tidak dimasukkan ke dalam pembagian tugas.
+
+**Kapan prinsip ini berlaku dan batasnya.**
+
+- **Berlaku** pada kegiatan kecil dengan sedikit pihak dan tenggat dekat.
+- **Terbatas oleh hal yang belum diputuskan.** Platform masih terbuka; detail kecil seperti ini dapat menjadi hambatan di hari pelaksanaan jika tidak segera ditetapkan.
+- **Konfirmasi di chat belum berarti pelaksanaan.** Bukti tindakan yang sesungguhnya adalah link yang terkirim, peserta yang hadir, dan umpan balik sesudah acara.
+
+**Perbandingan dengan konteks lain.** Dalam **proyek kelompok kuliah**, pola yang sama berlaku: kesepakatan tanpa pemilik dan tenggat sering berakhir dengan pekerjaan menumpuk di akhir. Dalam **organisasi profesional**, kesepakatan semacam ini biasanya dicatat dalam notulen rapat yang dibagikan dan ditinjau ulang.
+
+## Penggunaan AI
+
+- **Alat dan peran:** Claude (Anthropic) membantu menyusun kerangka pesan penutup dan analisis.
+- **Bagian dari saya:** pengisian nama pemilik tugas, pengiriman pesan, dan koordinasi dengan K dan V.
+- **Pemeriksaan:** transkrip disalin sesuai screenshot; nama disamarkan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** “acc cakep banget dhi” dan “okee”: kesepakatan dan pembagian tugas diterima.
+
+**Adaptation/replay:** Jika mengulang, saya akan memutuskan platform sebelum mengirim pesan penutup agar kesepakatan tidak memuat pilihan yang masih terbuka.
+
+**Next practice:** Menjalankan tugas saya sesuai tenggat (link dan pengumuman), lalu meninjau hasil acara bersama peserta.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Pemilik tugas dipetakan sesuai wewenang; pemberi masukan dipisahkan dari pelaksana |
+| Objective & State | 4 | Rangkaian TAIDA ditutup dengan kesepakatan pelaksanaan |
+| Repertoire, Language & AI | 4 | Pesan penutup berbentuk daftar tugas, pemilik, dan tenggat |
+| Response & Adaptation | 4 | Antisipasi durasi dari minggu sebelumnya dimasukkan ke kesepakatan |
+| Agreement, Action & Relationship | 3 | Dikonfirmasi eksplisit; platform belum diputuskan dan pelaksanaan belum terjadi |
+
+**Total:** 19 / 20
