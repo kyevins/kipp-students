@@ -252,14 +252,14 @@ Pada uji ulang (hipotetis), muncul dua hambatan baru: masih mengantuk setelah al
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 3 | U004 “setelah saya tau kapan harus mulai, maka pasti akan saya mulai sesuai rencana”; U024 “paling lambat saya mulai adalah jam 20.00” | Tujuan, kebutuhan, dan indikator layak; indikator baru dipertajam di uji ulang |
-| Persepsi dan validasi profil/status | 3 | U011 “7 lainnya didukung dengan kelelahan, jadi menyadarkan saja tidak cukup” | Memeriksa dugaan dengan data sendiri dan mengoreksinya; pada pembanding, kebutuhan checklist Fajar belum tervalidasi |
+| Tujuan dan konteks | 4 | U004 “setelah saya tau kapan harus mulai, maka pasti akan saya mulai sesuai rencana”; U024 “paling lambat saya mulai adalah jam 20.00” | Tujuan, kebutuhan, dan indikator layak; mahasiswa mengelola dua kebutuhan yang bertentangan (istirahat karena lelah vs tenggat) dan menyesuaikannya dengan alasan: power nap dibatasi maksimal 1 jam dengan alarm karena “bukan tidur seperti di malam hari, melainkan hanya tidur untuk mengisi energi sesaat” (U021) |
+| Persepsi dan validasi profil/status | 4 | U011 “7 lainnya didukung dengan kelelahan, jadi menyadarkan saja tidak cukup” | Menemukan dan mengoreksi dugaan keliru: kesadaran akan konsekuensi ternyata bukan penyebab utama, melainkan kelelahan fisik pada 7 dari 10 kasus; koreksi ini lalu mengubah pesan diri. Pada pembanding, dugaan awal tentang Fajar dikoreksi setelah respons defensifnya; kebutuhan checklist Fajar baru dijawab sebagian |
 | Pemilihan dan urutan repertoar | 3 | U012, U014, U023 | Repertoar sesuai kebutuhan (mengakui lelah, power nap, alarm, cuci muka); pada pembanding, pesan pertama kurang sesuai sebelum diperbaiki |
 | Eksekusi jelas, peduli dan konsisten | 3 | U012 “Lelah ya?…”; U016 vs U020 | Pesan diri jelas dan peduli; pesan awal kepada Fajar menekan, kemudian lebih menghormati |
 | Evaluasi dan adaptasi | 4 | U011→U012, U014, U022–U024 | Mengubah pendekatan dari respons, lalu menguji ulang dan memperbaiki pada hambatan baru dengan batas waktu dan indikator |
 | Refleksi dan lesson learned | 3 | U021, U025–U027 | Episode, koreksi, dan pelajaran jelas; tindak lanjut belum spesifik waktu; transfer ke Fajar ditunjukkan sebagian |
 
-**Usulan nilai AI:** 19 / 24 × 100 = **79,17**. Usulan ini memerlukan moderasi dosen. Hasil tujuan dilaporkan terpisah dari nilai proses.
+**Usulan nilai AI:** 21 / 24 × 100 = **87,50**. Usulan ini memerlukan moderasi dosen. Hasil tujuan dilaporkan terpisah dari nilai proses.
 
 ## Refleksi dan lesson learned mahasiswa
 
