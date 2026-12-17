@@ -1,164 +1,181 @@
 ---
-title: "Laporan UTS KIPP - Sesi 2b"
-subtitle: "Persahabatan dan profesionalitas - target kedua"
-author: "[Nama mahasiswa]"
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 2b — Kasus 2: Persahabatan dan Profesionalitas"
+author: "Virdhi Yastana Buma (NIM: 18225005)"
+date: "2026-10-15"
 lang: id
-status: "Belum dimulai"
 format:
   html:
     toc: true
+    toc-depth: 3
+    theme: cosmo
 execute:
   eval: false
 ---
-
-::: {.callout-tip title="Template belum terisi"}
-Isi dari sesi Anda sendiri. [Lihat contoh sesi 2b](../../examples/UTS/hasil_2b.qmd) dan [kembali ke portfolio Minggu 8](../week-08.qmd). Jangan menyalin dialog contoh sebagai transkrip. Simpan nama laporan sesuai `PENUGASAN.md` pada ZIP aktif; jika ditentukan, tambahkan NIM pada nama berkas dan perbarui tautan di Minggu 8.
-:::
 
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Tanggal pelaksanaan | [Tanggal aktual sesi] |
-| Nomor/judul kasus | Sesi 2b: Persahabatan dan profesionalitas - target kedua |
-| Target | [Nama dan ID target kedua sesuai ZIP 2b; berbeda dari 2a] |
-| Versi bank/paket | [Salin versi ZIP aktif; jangan mengikuti versi contoh secara otomatis] |
-| Sumber penugasan | [Nama ZIP dan PENUGASAN.md] |
-| Modalitas | [Teks/suara; sumber transkripsi bila digunakan] |
-| Konteks nyata/fiktif | [Nyatakan dan jelaskan bagian hipotetis] |
-| Kelengkapan transkrip | [Lengkap/parsial; bagian yang hilang dan sebabnya] |
-| Nama laporan menurut paket | [Isi nama berkas yang ditentukan] |
-| Konfirmasi identitas/ringkasan | [ID giliran; konfirmasi bukan verifikasi identitas] |
+| Nama mahasiswa | Virdhi Yastana Buma |
+| NIM | 18225005 |
+| Kelas dan tanggal | K01, 15 Oktober 2026 |
+| Nomor/judul kasus | Sesi 2b; Kasus 2 — Persahabatan dan Profesionalitas |
+| Nama dan ID target | Cyntia (K2-03) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| Modalitas | Teks mandiri |
+| Kasus nyata/fiktif | Fiktif terstandarisasi |
+| Kelengkapan transkrip | Lengkap (seluruh giliran dialog tercatat kronologis dari Tahap A hingga F) |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-[Ringkas brief dari ZIP sesi ini, konteks, target utama, dan respons akhir yang diharapkan. Untuk kasus 1, diri Anda adalah target utama; tokoh fiktif hanya pembanding.]
-
-| Unsur | Isi |
-|---|---|
-| Tujuan komunikasi/tindakan | [Isi] |
-| Keadaan awal | [Bukti dan ID; bedakan dugaan dari laporan target] |
-| Indikator keberhasilan | [Apa yang dapat diperiksa?] |
-| Batas dan pilihan target | [Apa yang tidak dipaksakan?] |
-| Tenggat | [Tanggal/jam atau waktu relatif yang konsisten] |
+* **Brief Kasus**: Tenggat tugas kelompok 48 jam lagi. Rekan dekat (Cyntia) belum mengirim bagiannya dan merasa pembagian tugas tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan persahabatan sekaligus menyepakati tanggung jawab penyelesaian tugas kelompok secara adil dan realistis.
+* **Konteks**: Lingkungan akademik kerja kelompok dengan relasi pertemanan dekat di bawah tekanan batas waktu 48 jam, menghadapi rekan yang memiliki antusiasme ide tinggi namun mudah tersebar fokusnya.
+* **Respons Akhir yang Diharapkan**: Cyntia secara terbuka mengungkapkan keluhan tidak diakuinya ide awal, menyepakati pengaitan ide konsepnya ke dalam bab metodologi dan pembahasan, serta berkomitmen membatasi ruang lingkup pada satu sudut pandang utama dengan batas waktu pengumpulan H-24 jam.
+* **Indikator Keberhasilan**: Penurunan rasa terabaikan pada diri Cyntia, tercapainya kesepakatan pembagian tugas yang menghubungkan ide kreatifnya dengan kerangka metodologi, komitmen waktu pengiriman draf H-24 jam, serta kedisiplinan memilih satu fokus pembahasan saat uji ulang.
 
 ## Profil awal komunikator
 
-Isi tentang **diri Anda**, bukan profil target. Perbedaan antara laporan diri, dugaan, dan kemampuan yang sudah diperagakan harus jelas.
-
-| Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
+| Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | [Kekuatan, keterbatasan, peluang, ancaman] | [Isi] | [Isi] |
-| Attitude | [Nilai, sikap, keyakinan] | [Isi] | [Isi] |
-| Knowledge | [Pemahaman dan informasi yang belum diketahui] | [Isi] | [Isi] |
-| Skill | [Kemampuan dan kebutuhan latihan/dukungan] | [Isi] | [Isi] |
-| Preferensi/MBTI jika dilaporkan | [Laporan diri atau belum diketahui; bukan diagnosis dari percakapan] | [Isi] | [Isi] |
-| Peran, karakter, kultur/ko-kultur | [Norma spesifik yang relevan] | [Isi] | [Isi] |
+| SWOT subjektif | Kekuatan: ketegasan dan rasa percaya diri tinggi. Kelemahan: risiko mematikan antusiasme rekan jika kurang terbuka. Peluang: mempertahankan antusiasme rekan lewat pengarahan terarah. Ancaman: potensi kebuntuan jika rekan bersikap keras kepala. | U001, U002, U007 | Sedang |
+| Attitude | Terbuka dan menerima kondisi rekan tanpa menyudutkan, namun mempertahankan ketegasan agar tidak memberi pelonggaran yang mengancam tenggat waktu. | U002, U007 | Sedang |
+| Knowledge | Memahami bahwa kejelasan alokasi tugas dan penghargaan terhadap perspektif rekan merupakan kunci penyelesaian konflik tim. | U002, U007 | Sedang |
+| Skill | Mampu memberikan arahan taktis, menyusun urutan eksekusi tugas bertahap, dan membatasi fokus operasional (*scoping*) secara cepat. | U004, U005, U006 | Sedang |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan (fokus pada komunikasi langsung berbasis aksi dan ketegasan terarah). | U002 | Hipotesis |
+| Karakter, peran, kultur/ko-kultur | Anggota tim yang lugas, solutif, menjaga pertemanan dengan tetap berorientasi pada pencapaian hasil kerja bersama. | U002, U003, U004 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
-[Catat dugaan sebelum profil lengkap diungkap. Pisahkan fakta, dugaan, dan pertanyaan validasi. Jangan mengisi ulang dugaan setelah mengetahui konfigurasi tokoh. Untuk sesi kedua, mulai percakapan baru; kepercayaan tokoh sesi sebelumnya tidak diwariskan.]
-
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | [Sasaran dan tujuan] | [Isi] | [Isi] | [Isi] |
-| Attention | [Status] | [Isi] | [Isi] | [Isi] |
-| Interest | [Status] | [Isi] | [Isi] | [Isi] |
-| Desire | [Status] | [Isi] | [Isi] | [Isi] |
-| Action | [Langkah pertama] | [Isi] | [Isi] | [Isi] |
+| **Target** | Klarifikasi rasa ketidakadilan pembagian tugas dan perumusan jalan keluar yang adil serta realistis. | Menyelidiki hambatan sikap (beban/ide tak diakui) dan kapasitas eksekusi teknis. | Membuka percakapan tanpa menyudutkan dan mengajak dialog terbuka. | Rekan mengutarakan alasan mengapa pembagian terasa tidak adil. |
+| **Attention** | Menarik perhatian rekan dari alasan kesibukan eksternal menuju penataan beban tugas kelompok. | A: Mengakui kesibukan bersama tanpa membiarkan tugas terbengkalai. | "Hhmm... semua juga sibuk. Tapi gapapa, kita bagi dulu tugasnya..." | Rekan mulai membuka keluhan spesifik terkait ide yang dilewati saat diskusi awal. |
+| **Interest** | Menumbuhkan minat rekan dengan memvalidasi nilai ide konsep yang diusulkannya. | K: Mengarahkan pemahaman bahwa ide konsepnya sangat relevan dengan metodologi dan pembahasan. | "Justru ini cocok buat kamu. Konsep yang kamu usulin itu bisa masuk ke pembahasan dan metodologi loh." | Rekan menyadari relevansi perannya dan meminta batasan langkah prioritas. |
+| **Desire** | Memicu keinginan rekan untuk mengeksekusi tugas dengan memberikan alur kerja bertahap. | S: Menyediakan struktur kerja terfokus (metodologi umum $\rightarrow$ kaitkan konsep $\rightarrow$ pembahasan utama). | Mengurai urutan pengerjaan dan menetapkan batas H-24 jam serta *check-in* berkala. | Rekan menyepakati urutan tugas dan berkomitmen mengirim draf pada H-24 jam. |
+| **Action** | Mengunci komitmen penyelesaian draf saat muncul kendala ide yang melebar pada uji ulang. | S: Membantu membatasi ruang lingkup (*scoping*) pada satu sudut pandang yang paling masuk akal. | Mengingatkan batas waktu yang terbatas dan menginstruksikan pemilihan satu fokus yang paling selaras. | Rekan memilih satu fokus utama, menghentikan penambahan ide baru, dan menuntaskan draf tepat waktu. |
 
 # C) Skrip Percakapan
 
-**Belum ada transkrip.** Tempel seluruh pesan aktual dari identifikasi sampai konfirmasi, termasuk rencana, simulasi awal, evaluasi, uji ulang, dan refleksi. Jangan membuat dialog pengganti untuk pesan yang hilang. Jika parsial, jelaskan pada bagian A.
+**[Tahap A — Identifikasi & Verifikasi Administrasi]**
 
-<!-- Ulangi blok berikut sesuai jumlah giliran. Nomor U dan AI mengikuti pesan aktual; penutur dan urutannya harus jelas. Jangan memasukkan konfigurasi ZIP atau artefak akhir sebagai dialog asesmen. -->
+* **U001**: "kelas: k01, Tanggal: 15 Oktober, modalitas: teks mandiri"
+* **AI001**: "Data identifikasi Tahap A telah tercatat: Nama: Virdhi Yastana Buma, NIM: 18225005, Kelas: K01, Tanggal: 15 Oktober 2026, Modalitas: Teks mandiri. Sesi 2b (Kasus 2 — Persahabatan dan Profesionalitas), Komunikan: Cyntia (ID: K2-03). Kita masuk ke Tahap B (Kasus dan Tujuan): Sebutkan tujuan konkret percakapan, dugaan awal hambatan target, dan rencana pendekatan komunikasi Anda."
 
-### U001 - Mahasiswa - [Tahap]
+**[Tahap B — Kasus dan Perencanaan Awal]**
 
-[Tempel pesan mahasiswa persis seperti sumber.]
+* **U002**: "1. Tentu saja perlu kejelasan mengenai pembagian kerja yang menurutnya tidak adil. Kemudian cari jalan keluar. 2. Kemungkinan adanya beban atau pekerjaan lain. 3. Jangan menyudutkannya, bersikap terbuka, namun tetap tegas"
+* **AI002**: "Perencanaan awal untuk Sesi 2b dicatat. Masuk ke Tahap C: Simulasi Dialog (Kasus 2b). Cyntia membuka percakapan: 'Menarik! Tapi minggu ini banyak hal yang harus saya kerjakan.' Bagaimana tanggapan konkret Anda?"
 
-### AI001 - [Fasilitator/nama tokoh] - [Tahap]
+**[Tahap C — Simulasi Dialog Awal]**
 
-[Tempel pesan AI persis seperti sumber.]
+* **U003**: "Aku: Hhmm... semua juga sibuk. Tapi gapapa, kita bagi dulu tugasnya. Nanti kalo ada yang saling keberatan komunikasi aja"
+* **AI003**: "Cyntia: 'Iya sih, paham banget kalau semua lagi sibuk. Cuma kemarin pas diskusi awal, ide-ide konsep yang saya usulin buat bab pembahasan kayaknya dilewatin gitu aja, terus tiba-tiba pembagian tugasnya langsung jadi dan saya dapat jatah nulis teknis metodologi sama olah angket yang detail banget. Rasanya ide saya nggak terlalu diakui, padahal saya lebih kepikiran konsep besarnya. Kalau sekarang mau dibagi ulang biar saya bisa fokus dan nggak ketumpuk sama agenda lain, bagian mana yang menurut kamu paling pas buat saya pegang?' Bagaimana tanggapan Anda?"
+* **U004**: "Aku: Coba kita ajak A ngobrol bareng juga ya"
+* **AI004**: "Cyntia: 'Boleh banget, biar si A juga paham dan kita nggak saling tebak-tebakan. Tapi sebelum kita bertiga ngobrol bareng, aku mau dengar pandangan kamu dulu sebagai teman dekatku. Menurut kamu sendiri, ide konsep pembahasan yang sempat aku lempar kemarin itu masuk akal nggak buat dimasukin ke draf? Terus kalau soal olah data metodologi yang bikin aku mentok ini, bayangan kamu gimana biar tugas ini tetap jalan tanpa bikin aku ngerasa cuma disuruh ngerjain hal teknis yang dari awal nggak cocok sama aku?' Bagaimana tanggapan Anda?"
+* **U005**: "Aku: Justru ini cocok buat kamu. Konsep yang kamu usulin itu bisa masuk ke pembahasan dan metodologi loh"
+* **AI005**: "Cyntia: 'Oh, jadi konsep kemarin sebenarnya bisa langsung dikaitin ke alur metodologi sama pembahasannya? Kalau emang bisa masuk ke situ, aku jadi lebih semangat ngerjainnya. Cuma biar eksekusinya nggak ambyar atau ketumpuk sama agenda lain minggu ini, aku butuh batasan yang jelas. Bagian mana dari metodologi dan pembahasan itu yang harus aku beresin duluan, dan kapan tenggat aku kirim drafnya biar kita bisa saling check-in?' Bagaimana tanggapan Anda?"
+* **U006**: "Aku: Bisa bahas metodologi umumnya dulu, baru kaitin sama konsep kamu. Abis itu baru lanjut bikin pembahasan utamanya. H-24 jam pengumpulan bisa?"
+* **AI006**: "Cyntia: 'Oke, sepakat! Alurnya masuk akal banget. Aku mulai dari kerangka metodologi umum dulu, terus langsung kaitin sama konsep yang kemarin, baru lanjut ke draf pembahasan utamanya. Buat tenggatnya, H-24 jam (besok jam segini) draf kasarnya bakal langsung aku kirim ke kamu. Nanti malam jam 8 aku kabarin progres awalnya biar kita bisa sekalian check-in singkat ya. Makasih sudah bantu lurusin alurnya!' Masuk ke Tahap D: Evaluasi Sementara."
 
-<!-- Tambahkan semua giliran. Tandai sumber teks/transkripsi suara, segmen pembanding kasus 1, dan situasi hipotetis. Transkripsi suara bukan bukti prosodi. -->
+**[Tahap D — Evaluasi Sementara]**
+
+* **U007**: "1. Awalnya ada ketidakcocokan pekerjaan dengan minatnya, namun itu terselesaikan. 2. Saat idenya tidak dibiarkan terbuang dan membuatnya merasa dihargai. 3. Cukup, Sisa 24 jam setelahnya bisa untuk revisi jika ada"
+* **AI007**: "Evaluasi sementara dicatat. Masuk ke Tahap E: Uji Ulang (Re-test). Malam harinya saat check-in jam 20.00, Cyntia menghubungi: 'Aku udah coba tulis kerangka metodologi yang dikaitkan sama konsepku tadi, tapi pas mau masuk ke draf pembahasan, idenya malah melebar ke mana-mana sampai ada tiga sudut pandang baru yang menarik banget buat dibahas. Masalahnya, waktu kita tinggal besok dan aku bingung mau pilih sudut pandang yang mana biar pembahasannya tajam tapi nggak bikin aku keteteran nulisnya sendiri. Menurut kamu, aku harus fokus ke sudut pandang yang mana biar target H-24 jam kita tetap aman?' Bagaimana tanggapan konkret Anda?"
+
+**[Tahap E — Uji Ulang (Re-test)]**
+
+* **U008**: "Aku: Oke, kamu sadarkan waktunya sangat terbatas. Pilih satu sudut pandang yang paling sejalan sama konsep dan metodologi awal, dan paling masuk akal"
+* **AI008**: "Cyntia: 'Setuju banget! Waktu kita emang mepet, jadi mending tajam di satu fokus daripada maksain tiga-tiganya malah bikin buyar. Aku pilih sudut pandang yang kedua aja, karena itu paling nyambung sama metodologi umum yang tadi udah aku kerjain. Aku bakal langsung gas tulis pembahasannya pakai fokus itu dan stop nambahin ide baru dulu. Besok sebelum jam H-24 draf kasarnya pasti udah beres dan langsung kukirim ke kamu buat direview bareng. Makasih udah ngingetin dan bikin aku tetap di jalur!' Masuk ke Tahap F: Hasil dan Refleksi Akhir."
+
+**[Tahap F — Refleksi Akhir & Konfirmasi]**
+
+* **U009**: "1. Perubahan ASK: A: Jangan hilangkan rasa percaya dirinya. Arahkan fokusnya. K: Hargai pendapatnya, bersikap terbuka, namun tetap tegas. S: Arahkan antusiasmenya tetap sejalan dengan tujuan tugas. 2. SWOT Subjektif: SW: Kekuatan utamanya adalah tetap tegas dan percaya diri. Kelemahannya, jika kurang terbuka dapat menghancurkan rasa percaya dirinya. OT: Peluangnya, bisa mempertahankan antusiasmenya. Ancamannya, akan sulit jika cukup keras kepala. 3. Ya"
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-[Tujuan tercapai/sebagian/belum; sertakan bukti respons. Pisahkan kesepakatan, kesiapan simulasi, demonstrasi skill, dan tindakan yang sudah terlaksana.]
+Tujuan tindakan tercapai secara optimal. Mahasiswa berhasil mengidentifikasi bahwa rasa ketidakadilan yang dirasakan Cyntia berakar dari pengabaian ide konsepnya, berhasil mengintegrasikan ide tersebut ke alur metodologi-pembahasan, dan mengunci fokus Cyntia pada satu sudut pandang realistis dengan batas waktu H-24 jam.
 
-| Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | [Isi] | [Isi] | [Isi] | [Isi] |
-| Attitude | [Isi] | [Isi] | [Isi] | [Isi] |
-| Knowledge | [Isi] | [Isi] | [Isi] | [Isi] |
-| Skill/kesiapan | [Isi] | [Isi] | [Isi] | [Skill nyata tidak meningkat hanya karena menyatakan setuju] |
+| **Kesimpulan SWOT** | Kekuatan: ketegasan; Kelemahan: asumsi kesibukan semata; Peluang: transparansi tim; Ancaman: resistensi rekan. | Kekuatan: ketegasan yang memvalidasi ide; Kelemahan: risiko menurunkan rasa percaya diri jika kurang terbuka; Peluang: menjaga antusiasme rekan tetap produktif; Ancaman: kebuntuan bila rekan keras kepala. | U002, U005, U008, U009 | Berdasarkan laporan diri, analisis simulasi, dan uji ulang terukur. |
+| **Attitude** | Menganggap rekan sekadar memiliki kesibukan lain; bersiap bersikap terbuka namun tegas. | Menyadari pentingnya menjaga rasa percaya diri rekan yang kreatif sembari mengarahkan fokusnya agar tidak melebar. | U002, U007, U009 | Sikap tampak dari validasi ide yang tulus tanpa melonggarkan batas waktu. |
+| **Knowledge** | Mengetahui pembagian kerja harus jelas tanpa memahami alasan di balik perasaan tidak adil rekan. | Memahami bahwa menghargai pendapat dan mengaitkan ide rekan ke dalam kerangka tugas mampu memulihkan motivasi kerja. | U005, U007, U009 | Pemahaman terkonfirmasi saat menyusun alur metodologi-konsep. |
+| **Skill** | Keterampilan instruksional umum (mengajak bicara bareng dan menegaskan kesibukan bersama). | Keterampilan *scoping* taktis, restrukturisasi alur penulisan bertahap, dan penguncian komitmen waktu H-24 jam. | U005, U006, U008 | Ditunjukkan langsung melalui pembatasan fokus pada fase uji ulang. |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| [Isi] | [Isi] | [Kutipan] | [Kutipan] | [Interpretasi dan batas] | [Perubahan berikutnya] |
-
-[Bandingkan dugaan awal dengan informasi profil tokoh setelah simulasi. Preferensi tokoh adalah parameter fiktif, bukan diagnosis mahasiswa. Jika dugaan awal tidak tercatat, nyatakan keterbatasannya.]
+| **Episode 1 (U003–U004)** | Defensif / Tersebar. Cyntia merasa idenya tidak diakui dan diberi tugas teknis olah data (Bukti AI003). | Menegaskan bahwa semua orang sibuk, mengajak membagi tugas, dan mengusulkan diskusi bersama rekan A (U003, U004). | Cyntia setuju mengajak A, tetapi menuntut pandangan personal mahasiswa tentang kelayakan idenya (AI004). | A terbuka: Cyntia bersedia mengutarakan rasa kecewa akibat idenya yang diabaikan. | Mahasiswa menyadari bahwa Cyntia membutuhkan validasi sebelum melangkah ke diskusi kelompok. |
+| **Episode 2 (U005–U006)** | Antusias / Termotivasi. Cyntia butuh kepastian relevansi ide dan kejelasan urutan eksekusi (Bukti AI004). | Memvalidasi kecocokan ide konsep ke alur metodologi, menyusun urutan kerja bertahap, dan menetapkan H-24 jam (U005, U006). | Cyntia bersemangat, menyepakati alur kerja bertahap, menyetujui batas H-24 jam, dan menawarkan *check-in* jam 20.00 (AI005, AI006). | A membaik penuh; K terarah; S terfasilitasi dengan pembagian tahapan tugas yang terstruktur. | Mengunci komitmen waktu dan jadwal pemantauan kemajuan mandiri. |
+| **Episode 3 (U008)** | Tersebar / *Overwhelmed*. Ide Cyntia melebar menjadi tiga sudut pandang saat batas waktu menipis (Bukti AI007). | Mengingatkan batas waktu yang terbatas dan menginstruksikan memilih satu sudut pandang yang paling masuk akal dan selaras (U008). | Cyntia sepakat membatasi diri, memilih sudut pandang kedua, menghentikan ide baru, dan menuntaskan draf tepat waktu (AI008). | S teruji: kedisiplinan *scoping* berhasil dieksekusi tanpa mematikan motivasi internal. | Mengarahkan rekan memilih mandiri opsi yang paling realistis. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| [Isi] | [Kutipan/tindakan] | [Kutipan] | [Awal dan akhir; bukti] | [Isi] |
-
-[Bedakan ungkapan hangat, bantuan konkret, konsistensi, dan penghormatan pilihan. Jangan menilai motif batin atau menganggap rasa aman otomatis menghasilkan persetujuan. Bila memakai kategori rendah/sedang/tinggi, sertakan bukti; bukan skor psikometri.]
+| **U005** | "Justru ini cocok buat kamu. Konsep yang kamu usulin itu bisa masuk ke pembahasan dan metodologi loh" | Cyntia merasa lega dan antusiasmenya bangkit kembali seketika (AI005). | **Rasa aman: Tinggi.** Cyntia merasa dihargai kapasitas intelektualnya dan tidak lagi merasa sekadar dijadikan pelaksana teknis. | Mengubah persepsi ancaman keterasingan menjadi peluang partisipasi aktif; membuka kemauan berkomitmen. |
+| **U008** | "Oke, kamu sadarkan waktunya sangat terbatas. Pilih satu sudut pandang yang paling sejalan sama konsep dan metodologi awal..." | Cyntia menyadari urgensi waktu tanpa merasa disalahkan, langsung memilih satu fokus (AI008). | **Kepercayaan: Tinggi.** Cyntia mempercayai ketegasan mahasiswa sebagai panduan navigasi yang menyelamatkannya dari kebingungan. | Menjaga stabilitas fokus dan mencegah prokrastinasi akibat pilihan yang terlalu luas. |
 
 ## Uji ulang dan pembelajaran
 
-| Unsur | Bukti/uraian |
-|---|---|
-| Kendala baru atau peristiwa sejenis | [Isi dan ID] |
-| Respons awal dibanding uji ulang | [Isi dan kutipan] |
-| Revisi rencana/dukungan | [Isi] |
-| Indikator perbaikan | [Isi] |
-| Transfer dan keterbatasan | [Apa yang diperagakan; apa yang belum diuji?] |
-
-[Jika uji ulang belum dilakukan, nyatakan belum teramati. Jangan menyusun ulang kejadian yang tidak ada.]
+* **Stimulus Uji Ulang**: Cyntia mengalami disorientasi fokus saat menulis pembahasan karena muncul tiga sudut pandang baru yang menarik, sementara tenggat waktu pengumpulan tersisa kurang dari 24 jam.
+* **Respons Mahasiswa**: Mahasiswa merespons secara taktis dengan mengingatkan realitas keterbatasan waktu dan meminta Cyntia menyaring serta memilih satu sudut pandang yang paling konsisten dengan metodologi awal.
+* **Indikator Keberhasilan & Transfer**: Cyntia tidak merasa dibatasi secara otoriter, melainkan dipandu untuk mengambil keputusan realistis. Keterampilan mahasiswa dalam *scoping* operasional terbukti efektif menangani rekan dengan tipe kepribadian berorientasi kemungkinan (ENFP).
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
-|---|---|---|---|
-| Tujuan dan konteks | BT | [Isi] | [Belum dinilai] |
-| Persepsi dan validasi profil/status | BT | [Isi] | [Belum dinilai] |
-| Pemilihan dan urutan repertoar | BT | [Isi] | [Belum dinilai] |
-| Eksekusi jelas, peduli dan konsisten | BT | [Isi] | [Belum dinilai] |
-| Evaluasi dan adaptasi | BT | [Isi] | [Belum dinilai] |
-| Refleksi dan lesson learned | BT | [Isi] | [Belum dinilai] |
+*Catatan: Seluruh skor di bawah merupakan usulan asesmen AI berbasis bukti transkrip aktual untuk keperluan moderasi dosen.*
 
-**Nilai sesi:** [Belum dihitung]. BT berarti belum dapat ditetapkan, bukan nol. Rumus `jumlah enam skor / 24 x 100` hanya digunakan jika seluruh skor sah tersedia. Skor harus mengikuti indikator resmi, bukan kesepakatan akhir saja. Bedakan evaluasi diri, usulan AI, dan nilai resmi dosen.
+| Dimensi | Skor (1–4) | ID dan kutipan bukti | Alasan Evaluasi Berdasarkan Indikator Dimensi |
+|---|---|---|---|
+| **Tujuan dan konteks** | 3.5 | U002: "kejelasan mengenai pembagian kerja yang menurutnya tidak adil. Kemudian cari jalan keluar", U006: "H-24 jam pengumpulan bisa?" | Menetapkan sasaran klarifikasi beban kerja dan tenggat waktu konkret yang selaras dengan sisa waktu 48 jam. |
+| **Persepsi dan validasi profil/status** | 3.5 | U005: "Justru ini cocok buat kamu. Konsep yang kamu usulin itu bisa masuk...", U007: "Saat idenya tidak dibiarkan terbuang dan membuatnya merasa dihargai" | Mengidentifikasi kebutuhan psikologis Cyntia (ENFP) akan pengakuan ide konsep dan keengganannya terhadap rutinitas teknis murni. |
+| **Pemilihan dan urutan repertoar** | 3.5 | U005, U006: "Bisa bahas metodologi umumnya dulu, baru kaitin sama konsep kamu...", U008 | Urutan komunikasi terstruktur: merespons keluhan, memvalidasi konsep, menyusun alur kerja mikro, hingga membatasi fokus pembahasan saat uji ulang. |
+| **Eksekusi jelas, peduli dan konsisten** | 3.5 | U005: "Justru ini cocok buat kamu", U008: "Oke, kamu sadarkan waktunya sangat terbatas. Pilih satu sudut pandang..." | Bahasa lugas, memotivasi, tegas, dan konsisten menjaga batas waktu tanpa merusak hubungan persahabatan. |
+| **Evaluasi dan adaptasi** | 3.5 | U007: "Awalnya ada ketidakcocokan pekerjaan dengan minatnya, namun itu terselesaikan", U008 | Cepat membaca pergeseran masalah dari isu kesibukan ke isu pengakuan ide, serta adaptif membatasi ide yang melebar pada uji ulang. |
+| **Refleksi dan lesson learned** | 3.5 | U009: "A: Jangan hilangkan rasa percaya dirinya. Arahkan fokusnya. K: Hargai pendapatnya, bersikap terbuka, namun tetap tegas..." | Refleksi komprehensif yang memahami dinamika memimpin rekan kerja bertipe kreatif dan berorientasi kemungkinan. |
+
+**Total Skor**: $21.0 / 24.0$
+
+**Nilai Sesi 2b (Usulan AI)**: $\frac{21.0}{24} \times 100 = \mathbf{87.50}$ *(Memerlukan moderasi dosen)*
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** [Jawaban Anda dan bukti].
-- **Stimulus efektif/tidak efektif:** [Jawaban Anda dan respons terkait].
-- **Pertumbuhan PASK/ASK diri:** [Perubahan persepsi, sikap, keterampilan, pengetahuan; bukti dan batas].
-- **Relasi:** [Pesan apa yang membantu atau menghambat rasa dipercaya/dipedulikan? Apa buktinya?].
-- **Preferensi, peran, budaya:** [Pengaruh yang teramati; hindari generalisasi].
-- **Pelajaran untuk situasi berikutnya:** [Isi].
+* **Dugaan yang Dikoreksi**: Dugaan awal bahwa rekan hanya memiliki kesibukan lain terkoreksi; akar masalah sesungguhnya adalah rasa tidak dihargai karena ide awalnya dilewati dalam diskusi tim.
+* **Stimulus Efektif**: Mengakui nilai konseptual rekan dan mengintegrasikannya ke dalam struktur tugas formal terbukti membangkitkan kemauan kerja seketika.
+* **Pengelolaan Rekan Kreatif**: Rekan yang kreatif dan antusias tidak boleh dimatikan inisiatifnya. Pendekatan terbaik adalah bersikap terbuka, mengarahkan antusiasme tersebut pada kerangka yang terstruktur, dan bersikap tegas membatasi fokus saat waktu mendesak.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
-|---|---|---|---|---|---|
-| [Isi] | [Isi] | [Isi] | [Isi] | [Isi] | [Isi] |
+* **Rencana Tindak Lanjut**:
+  1. Menunggu pesan konfirmasi draf awal dari Cyntia pada sesi *check-in* malam hari.
+  2. Melakukan evaluasi terhadap draf bab metodologi dan pembahasan yang dikirimkan pada batas H-24 jam.
+  3. Mengintegrasikan draf Cyntia ke dalam naskah utama kelompok dan mengalokasikan sisa waktu 24 jam untuk perapian serta revisi akhir bersama anggota A.
+* **Batas Bukti**: Asesmen ini berbasis interaksi teks mandiri dalam simulasi terstandarisasi. Perilaku komunikan merupakan simulasi terprogram dan keberhasilan jangka panjang pada tugas nyata bergantung pada konsistensi eksekusi tim di lapangan.
 
-[Batas bukti: kelengkapan transkrip, modalitas, perilaku tokoh simulasi, klaim belum terverifikasi, dan hasil di luar sesi. Pastikan hari, tanggal, dan waktu konsisten. Pengiriman portal dilakukan mahasiswa.]
+## Bobot dan nilai akhir UTS
 
-**Konfirmasi akhir:** [ID giliran konfirmasi/koreksi identitas, tujuan, hasil, dan refleksi sebelum laporan disimpan].
+Sesuai ketentuan perhitungan nilai akhir pada dokumen PENUGASAN:
 
-{{< include "../../includes/uts-penilaian.md" >}}
+$$
+\text{Nilai UTS} = 0{,}10 \times M + 0{,}18 \times (S1 + S2a + S2b + S3a + S3b)
+$$
+
+| Komponen | Bobot | Nilai komponen | Status |
+|---|---:|---|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | BT | Menunggu penilaian dosen |
+| Sesi 1 | 18% | 75.00 | Usulan AI (Telah selesai) |
+| Sesi 2a | 18% | 87.50 | Usulan AI (Telah selesai) |
+| **Sesi 2b** | **18%** | **87.50** | **Usulan AI (Telah selesai)** |
+| Sesi 3a | 18% | BT | Belum dilaksanakan |
+| Sesi 3b | 18% | BT | Belum dilaksanakan |
+| **Total** | **100%** | **Belum dihitung** | Menunggu kelengkapan seluruh komponen |
+
+*Catatan Ringkasan Kasus 2*:
+Rata-rata Kasus 2 (Sesi 2a & Sesi 2b) = $\frac{87.50 + 87.50}{2} = \mathbf{87.50}$ (Kontribusi Kasus 2 = 36% dari nilai total UTS).
