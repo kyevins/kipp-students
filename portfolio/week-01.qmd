@@ -48,6 +48,20 @@ Isi yang sama, yaitu **sesi sharing portofolio**, saya sampaikan dalam tiga char
 | Koordinator | K dan V di grup | “Oke berarti fix ya: Jumat, 18 Desember, jam 19.00… Aman semua?” | Ringkas, berbentuk daftar, menutup dengan permintaan konfirmasi |
 | Penyelenggara publik | 66 anggota angkatan | “Jadi kita adain sesi santai bareng [K]…” | Kata “kita”, judul dan emoji, bahasa santai angkatan (“info”, “porto”) |
 
+::: {.evidence-block}
+**Bukti dan konfirmasi dari lawan bicara.**
+
+![Screenshot asli grup negosiasi: kutipan character adik tingkat (“Ce, kalau jadi 45–60 menit…”)](bukti/1797472470294_image.png){width=45%}
+
+| Character | Bukti tertulis | Cara lawan bicara menanggapi character itu |
+|---|---|---|
+| Adik tingkat | Screenshot di atas (juga di Minggu 11) | K menyetujui dan menyanggupi; saat diminta umpan balik, K menyebut saya “sopan, nurut” dan “enak diajak” diskusi (Minggu 15) |
+| Koordinator | Transkrip ringkasan kesepakatan (Minggu 10) | Dijawab “acc cakep banget dhi” dan “okee”; V menilai “tiap diskusi bisa berjalan lancar” (Minggu 15) |
+| Penyelenggara publik | Transkrip pengumuman dan pengingat (Minggu 13) | 2 reaksi pada pengumuman, lalu 11 balasan “ikut” setelah pengingat |
+
+Ketiga respons ini berbeda bentuknya mengikuti character: persetujuan personal dari senior, konfirmasi singkat dari kelompok kecil, dan balasan massal satu kata dari publik angkatan. Screenshot pengumuman dan ringkasan kesepakatan memuat nama asli sehingga tidak diunggah.
+:::
+
 **Analisis:** person yang berbicara sama, tetapi objective dan relasinya berubah. Kepada senior, saya **meminta**; kepada kelompok kecil, saya **merangkum dan menetapkan**; kepada publik angkatan, saya **mengajak**. Language mengikuti perubahan itu: dari bertanya, ke memastikan, ke mengumumkan.
 
 ## Analisis komunikasi
@@ -95,6 +109,6 @@ Isi yang sama, yaitu **sesi sharing portofolio**, saya sampaikan dalam tiga char
 | Objective & State | 4 | Objective, responsibility, dan risiko tiap character dirinci |
 | Repertoire, Language & AI | 4 | Tiga kutipan nyata menunjukkan perubahan language |
 | Response & Adaptation | 4 | Perubahan terjadi dalam satu hari mengikuti relasi |
-| Agreement, Action & Relationship | 3 | Bukti outcome ada untuk sebagian character; domain keluarga belum tercakup |
+| Agreement, Action & Relationship | 3 | Respons lawan bicara terdokumentasi untuk tiga character; domain keluarga belum tercakup |
 
 **Total:** 19 / 20
