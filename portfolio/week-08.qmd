@@ -18,20 +18,22 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 |---|---|
 | Nama | Virdhi Yastana Buma |
 | NIM | 18225005 |
-| Kelas | K01 |
-| Periode/tanggal pelaksanaan | 15 Oktober 2026 |
+| Kelas | K1 |
+| Periode/tanggal pelaksanaan | Sesi 2a–3b: 15 Oktober 2026; Sesi 1 dikerjakan ulang 17 Desember 2026 |
 | Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks mandiri (interaksi simulator AI) |
 | Status pengumpulan | Sudah dikompilasi lokal / siap diunggah ke portal |
 
 ## Makalah dan lima laporan
 
+**Catatan berkas:** laporan resmi memakai nama berkas bernomor NIM sesuai `PENUGASAN.md` (`hasil_X_18225005.qmd`). Berkas `hasil_X.qmd` tanpa NIM berisi salinan identik agar tidak ada template kosong yang terbaca.
+
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
 | Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai | Dokumen kajian konseptual lengkap |
-| 1 | [hasil_1_18225005.qmd](UTS/hasil_1_18225005.qmd) | Diri; Tokoh Pembanding: Fajar (K1-06) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
-| 2a | [hasil_2a_18225005.qmd](UTS/hasil_2a_18225005.qmd) | Budi (K2-02) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
-| 2b | [hasil_2b_18225005.qmd](UTS/hasil_2b_18225005.qmd) | Cici (K2-03) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
+| 1 | [hasil_1_18225005.qmd](UTS/hasil_1_18225005.qmd) | Diri; Tokoh Pembanding: Fajar (K1-06) | Selesai (dikerjakan ulang 17 Des 2026) | Transkrip dan evaluasi lengkap Bagian A–D |
+| 2a | [hasil_2a_18225005.qmd](UTS/hasil_2a_18225005.qmd) | Elsa (K2-05) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
+| 2b | [hasil_2b_18225005.qmd](UTS/hasil_2b_18225005.qmd) | Cyntia (K2-03) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
 | 3a | [hasil_3a_18225005.qmd](UTS/hasil_3a_18225005.qmd) | Elsa (K3-05) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
 | 3b | [hasil_3b_18225005.qmd](UTS/hasil_3b_18225005.qmd) | Fajar (K3-06) | Selesai | Transkrip dan evaluasi lengkap Bagian A–D |
 
@@ -42,7 +44,7 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 | Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
 |---|---:|---|---|---|---|
 | Makalah | 10% | — | — | — | Memerlukan penilaian dosen |
-| Sesi 1 | 18% | 75,0 | 75,0 | — | Transkrip lengkap di `hasil_1_18225005.qmd` (Skor 18/24) |
+| Sesi 1 | 18% | 87,5 | 87,5 | — | Transkrip lengkap di `hasil_1_18225005.qmd` (Skor 21/24; dikerjakan ulang 17 Des 2026) |
 | Sesi 2a | 18% | 87,5 | 87,5 | — | Transkrip lengkap di `hasil_2a_18225005.qmd` (Skor 21/24) |
 | Sesi 2b | 18% | 87,5 | 87,5 | — | Transkrip lengkap di `hasil_2b_18225005.qmd` (Skor 21/24) |
 | Sesi 3a | 18% | 87,5 | 87,5 | — | Transkrip lengkap di `hasil_3a_18225005.qmd` (Skor 21/24) |
