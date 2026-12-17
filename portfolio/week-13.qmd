@@ -65,7 +65,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 **Bagian kontribusi saya:** menyusun dan mengirim pengumuman, menyesuaikan bahasanya dengan kebiasaan angkatan, membuat link Google Meet, lalu memperbarui pengumuman dengan link tersebut.
 
-**Keterbatasan bukti:** respons yang terlihat hanya 2 reaksi (❤️) pada versi pertama; belum ada balasan atau pertanyaan tertulis. Reaksi menunjukkan pesan dilihat dan diterima, tetapi belum membuktikan berapa orang yang akan hadir. Jumlah peserta baru dapat diketahui dari rekap V dan kehadiran di hari pelaksanaan. Screenshot asli memuat nama dan link meeting, sehingga hanya transkrip yang dicantumkan.
+**Keterbatasan bukti:** pengumuman pertama hanya mendapat 2 reaksi (❤️). Setelah pengingat (lihat Response dan correction), masuk 11 balasan “ikut”, tetapi balasan belum membuktikan kehadiran. Jumlah peserta baru dapat diketahui dari rekap V dan kehadiran di hari pelaksanaan. Screenshot asli memuat nama dan link meeting, sehingga hanya transkrip yang dicantumkan.
 :::
 
 ## Penyesuaian dari draf
@@ -91,6 +91,18 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 | Sebelum 09.17 | Pengumuman versi pertama dikirim dengan platform “[Zoom/GMeet]: TBA” | Platform memang belum diputuskan (lihat Minggu 10) |
 | Setelahnya | 2 reaksi ❤️, tanpa penolakan atau pertanyaan | Dicatat sebagai penerimaan awal |
 | Sebelum 09.22 | **Correction:** link Google Meet dibuat dan pengumuman diperbarui dengan link tersebut | Tugas saya di kesepakatan Minggu 10 selesai sebelum tenggat (18 Des 12.00) |
+| Malam | **Pembacaan signal:** 2 reaksi menunjukkan pesan diterima, tetapi tidak menunjukkan siapa yang akan hadir | Mengirim pengingat dengan ajakan yang dapat dihitung (“reply ‘ikut’”) beserta alasannya bagi peserta: narasumber perlu tahu perkiraan jumlah hadir | **11 balasan** dalam satu utas |
+
+::: {.evidence-block}
+**Pengingat dan balasan di grup angkatan (17 Desember 2026 malam).** Nama narasumber disamarkan; screenshot asli memuat nama sehingga tidak diunggah.
+
+> **Saya:** Reminder sesi sharing porto besok Jumat jam 19.00 ya! Yang mau ikut boleh reply ‘ikut’, biar aku bisa kabarin [K] kira-kira berapa yang dateng. Ada yang mau ditanyain duluan juga boleh  
+> **Balasan anggota:** IKUTT · GASS · ikut · ikutt · LESGOO · ikut · ikut · ikut · ikut · ikut · ikut
+
+**Bacaan saya:** 11 balasan, semuanya menyatakan ikut atau antusias; belum ada pertanyaan pendahuluan. Ajakan yang konkret dan dapat dijawab satu kata menghasilkan respons yang jauh lebih banyak daripada pengumuman tanpa ajakan (2 reaksi).
+
+**Keterbatasan:** satu orang bisa membalas lebih dari sekali dan nama pengirim tidak terlihat di screenshot, sehingga 11 adalah jumlah balasan, bukan jumlah orang yang pasti hadir.
+:::
 
 ## Analisis komunikasi
 
@@ -99,7 +111,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 | Person & character | Saya tampil sebagai teman seangkatan yang mengajak (“kita adain”), sesuai posisi saya di grup. |
 | Objective & state | Anggota grup bergerak dari tidak tahu menjadi tahu waktu, tempat, dan kontak; reaksi menunjukkan pesan diterima. |
 | Repertoire & language | Judul pendek, emoji sebagai penanda informasi, bahasa santai yang biasa dipakai angkatan (“info”, “porto”), satu ajakan konkret. |
-| Response & adaptation | Informasi yang belum pasti (platform) ditandai TBA, lalu dilengkapi setelah link dibuat. |
+| Response & adaptation | Informasi yang belum pasti (platform) ditandai TBA lalu dilengkapi; signal yang lemah (2 reaksi) dibaca dan dijawab dengan pengingat yang berisi ajakan konkret, menghasilkan 11 balasan. |
 | Agreement / action | Pengumuman dan link selesai sebelum tenggat; kehadiran baru terbukti di hari pelaksanaan. |
 | Relationship outcome | Tidak ada penolakan atau keluhan; nama narasumber dan wakil angkatan disebut dengan peran yang sesuai kesepakatan. |
 
@@ -128,9 +140,9 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** 2 reaksi ❤️ tanpa penolakan atau keluhan.
+**Feedback yang diterima:** 2 reaksi ❤️ pada pengumuman; 11 balasan “ikut” setelah pengingat; tidak ada penolakan atau keluhan.
 
-**Adaptation/replay:** Jika mengulang, saya akan memutuskan platform dan membuat link sebelum mengirim pengumuman pertama, agar tidak perlu pembaruan. Saya juga akan menambahkan ajakan yang dapat dihitung, misalnya “react 👍 kalau mau ikut”, supaya minat peserta terlihat sebelum acara.
+**Adaptation/replay:** Jika mengulang, saya akan memutuskan platform dan membuat link sebelum mengirim pengumuman pertama, agar tidak perlu pembaruan. Ajakan yang dapat dihitung sudah saya terapkan di pengingat malam harinya; di kesempatan berikutnya ajakan itu saya masukkan sejak pengumuman pertama.
 
 **Next practice:** Mengirim pengingat singkat di hari pelaksanaan, lalu meminta umpan balik peserta sesudah acara sebagai review atas seluruh rangkaian TAIDA.
 
@@ -141,7 +153,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 | Person & Character | 4 | Peran sebagai penyelenggara seangkatan konsisten dengan bahasa pengumuman |
 | Objective & State | 4 | Core meaning dan informasi praktis tersampaikan dalam satu pesan |
 | Repertoire, Language & AI | 4 | Draf AI disesuaikan dengan bahasa angkatan; klaim dapat ditelusuri ke sumber |
-| Response & Adaptation | 3 | Informasi TBA dikoreksi sebelum tenggat; respons publik baru berupa reaksi |
-| Agreement, Action & Relationship | 4 | Tugas kesepakatan selesai sebelum tenggat; nama dan link dilindungi di konteks publik |
+| Response & Adaptation | 4 | TBA dikoreksi; signal lemah dibaca lalu pengingat menghasilkan 11 balasan |
+| Agreement, Action & Relationship | 3 | Tugas selesai sebelum tenggat; 11 balasan “ikut”, tetapi kehadiran nyata baru terbukti di hari pelaksanaan |
 
 **Total:** 19 / 20
