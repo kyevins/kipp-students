@@ -1,177 +1,1345 @@
-## title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3a — Kasus 3: Menawarkan Solusi TI dan AI"
-author: "Virdhi Yastana Buma (NIM: 18225005)"
-date: "2026-10-15"
+---
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3a — Kasus 3: Menawarkan Solusi TI dan AI (sesi ulang)"
+author: "Virdhi Yastana Buma (18225005)"
 lang: id
 format:
   html:
     toc: true
-    toc-depth: 3
-    theme: cosmo
 execute:
   eval: false
+---
 
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
-| Nama mahasiswa | Virdhi Yastana Buma |
+| Nama mahasiswa | Virdhi Yastana Buma (U001 tertulis “YAstana”; dicatat sesuai berkas penugasan) |
 | NIM | 18225005 |
-| Kelas dan tanggal | K01, 15 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3a; Kasus 3 — Menawarkan Solusi TI dan AI |
+| Kelas dan tanggal | K1; 18 Desember 2026 |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 — Menawarkan solusi TI dan AI |
 | Nama dan ID target | Elsa (K3-05) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
-| Modalitas | Teks mandiri |
-| Kasus nyata/fiktif | Fiktif terstandarisasi |
-| Kelengkapan transkrip | Lengkap (seluruh giliran dialog tercatat kronologis dari Tahap A hingga F) |
+| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md (`kasus_3a_18225005.zip`) |
+| Modalitas | Teks (chat). Tiga jawaban (U002, U010, U014) dikirim sebagai lampiran teks dan disalin utuh |
+| Kasus nyata/fiktif | Fiktif (simulasi kasus bank); seluruh contoh data pesanan dalam transkrip fiktif |
+| Kelengkapan transkrip | Lengkap, dari identifikasi sampai konfirmasi |
+| Catatan sesi | Sesi ulang 3a dengan paket yang sama; menggantikan laporan 15 Oktober 2026 bila diterima dosen. Simulator: Claude (Anthropic) sebagai fasilitator dan pemeran Elsa (serta Dina pada uji ulang) sesuai `prompt_umum.md` dan `profil_komunikan.md` |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-* **Brief Kasus**: Customer (pengelola usaha) menangani pertanyaan pelanggan yang berulang dan pesanan yang kerap tercecer, sementara tenaga kerja sangat terbatas. Ia belum yakin membutuhkan AI. Mahasiswa bertugas menggali kebutuhan operasionalnya dan menawarkan solusi TI/AI yang sesuai secara realistis, dengan target kesepakatan uji coba konkret.
-* **Konteks**: Lingkungan usaha mikro/ritel dengan staf senior yang terbiasa menggunakan metode pencatatan manual fisik dan sangat mengutamakan kehangatan layanan personal kepada pelanggan.
-* **Respons Akhir yang Diharapkan**: Elsa secara terbuka menyampaikan kekhawatiran terhadap staf dan pelanggan, menerima penempatan sistem TI/AI pada fungsi *back-office* (stok dan pesanan), menyepakati jadwal pendampingan singkat 10 menit setelah toko tutup, serta menyetujui uji coba di lapangan dengan penyesuaian antarmuka yang familier.
-* **Indikator Keberhasilan**: Penurunan rasa cemas Elsa terkait hilangnya sentuhan personal, klarifikasi fungsi pendukung sistem tanpa menggantikan peran manusia, persetujuan jadwal pelatihan konkret di luar jam sibuk, serta komitmen penyesuaian tombol antarmuka saat jam ramai pada fase uji ulang.
+**Brief:** customer (pengelola usaha) menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, dan belum yakin perlu AI. Mahasiswa menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba konkret.
+
+**Tujuan (U002):** memahami masalah operasional, menentukan apakah solusi TI atau AI benar-benar diperlukan, dan mencapai kesepakatan uji coba yang sesuai kebutuhan, kemampuan, dan sumber daya customer. **Indikator (U002):** penyebab masalah dan proses kerja dipahami; kebutuhan dan prioritas teridentifikasi; solusi sesuai masalah, bukan AI karena populer; customer memahami manfaat, keterbatasan, biaya, dan risiko; ada kesepakatan uji coba dengan langkah pertama, waktu, penanggung jawab, dukungan, dan indikator.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Kekuatan: kemampuan persuasi, ketegasan argumen, dan kesediaan mendampingi langsung. Kelemahan: perumpamaan awal yang berisiko meremehkan kecemasan pengguna (analogi gim). Peluang: menjembatani tradisi dan teknologi secara berdampingan. Ancaman: penolakan total jika pengguna merasa budaya operasionalnya dirusak. | U001, U002, U007 | Sedang |
-| Attitude | Meyakini bahwa teknologi tidak boleh menggantikan esensi partisipasi manusia; inovasi dan kebiasaan tradisi harus bisa berjalan berdampingan tanpa saling mematikan. | U002, U007 | Sedang |
-| Knowledge | Memahami bahwa resistensi teknologi umumnya lahir dari ketakutan akan disrupsi rutinitas kerja dan hilangnya kehangatan relasi pelanggan. | U002, U005, U007 | Sedang |
-| Skill | Mampu mereformulasi analogi secara adaptif (dari gim ke remot TV), menyusun batasan uji coba yang realistis (10 menit di luar jam toko), dan menawarkan kustomisasi UI fleksibel. | U003, U004, U006 | Sedang |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan (berorientasi pada persuasi fungsional, analogi praktis, dan kepastian eksekusi). | U002 | Hipotesis |
-| Karakter, peran, kultur/ko-kultur | Konsultan solusi TI muda yang solutif, pragmatis, dan fleksibel merespons budaya kerja usaha konvensional. | U002, U003, U004 | Sementara |
+| SWOT subjektif | Kekuatan: pendekatan konsultatif, opsi solusi bertingkat. Ancaman: tergoda menawarkan teknologi sebelum memahami masalah | U002 | Sementara |
+| Attitude | “teknologi harus menyesuaikan kebutuhan usaha, bukan usaha yang dipaksa menyesuaikan teknologi” | U002 | Laporan diri |
+| Knowledge | Membedakan otomatisasi sederhana, sistem pesanan, chatbot berbasis aturan, dan AI chatbot | U002 | Rencana |
+| Skill | Kalimat pembuka dan enam pertanyaan penggalian disiapkan | U002 | Rencana |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | — | — |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa STI sebagai penawar solusi TI | U002 | Sementara |
 
 ## Dugaan awal profil target dan rencana
 
+Dugaan sebelum pengungkapan (U002): customer kewalahan, tertarik pada solusi yang meringankan tetapi ragu terhadap AI; paham proses bisnis, belum tentu paham beda otomatisasi, chatbot, dan AI; terbatas waktu, tenaga, dan anggaran; kemungkinan khawatir soal biaya, kesulitan belajar, jawaban AI salah, pesanan tetap tercecer, keamanan data, dan ketergantungan. Mahasiswa menyatakan dugaan ini tidak dianggap fakta sebelum digali.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| **Target** | Mengajak pemilik usaha mencoba solusi AI sebagai alternatif bantuan efisiensi operasional di tengah keterbatasan staf. | Menggali kecemasan layanan dan kesiapan adopsi teknologi staf. | Membuka ruang empati, mendengarkan kekhawatiran operasional tanpa memaksakan fitur canggih. | Elsa mengungkapkan alasan utama keengganannya mengadopsi sistem otomatis. |
-| **Attention** | Menarik perhatian dari rasa cemas disrupsi menuju fakta bahwa teknologi berfungsi sebagai asisten di balik layar. | A: Menurunkan kekhawatiran bahwa AI akan menggantikan interaksi ramah staf ke pelanggan. | "Tenang aja, AI tidak selamanya sepenuhnya robot... peran AI di sini ada pada sistemnya." | Elsa memahami batas operasional sistem dan merasa lebih tenang. |
-| **Interest** | Menumbuhkan minat dengan memaparkan bantuan pencatatan stok dan alur pesanan yang teratur. | K: Menjelaskan bahwa interaksi utama pelanggan tetap dipegang manusia, sementara AI mencatat stok dan arus kas. | "Interaksi utama dengan pelanggan tetap dipegang manusia asli. Peran AI di sini ada pada sistemnya..." | Elsa mengakui masalah pesanan tercecer saat jam sibuk dan menanyakan skema pelatihan. |
-| **Desire** | Memicu keinginan adopsi melalui perumpamaan yang mudah dipahami dan waktu belajar yang tidak membebani staf. | S: Menyediakan analogi sederhana (remot TV) serta jadwal latihan 10 menit setelah tutup toko dengan pendampingan langsung. | Mengganti analogi gim dengan remot TV dan menawarkan pendampingan 10 menit pascatoko tutup. | Elsa menyetujui sesi pendampingan 10 menit mulai besok sore. |
-| **Action** | Mengamankan keberlanjutan adopsi saat muncul kepanikan teknis pada jam sibuk di fase uji coba. | S: Mengadaptasi tampilan antarmuka (UI) agar menyerupai tombol familier dan menawarkan pendampingan saat jam makan siang. | "Sistem bisa dibikin sesuai kebutuhan kamu... dengan tampilan yang sama sehingga staf tidak merasa itu hal baru." | Elsa lega, menyepakati penyesuaian tombol dan meminta pendampingan saat jam sibuk esok hari. |
+| Target | Pengelola usaha dengan tenaga terbatas | A: ragu terhadap AI | Pembuka ramah, tidak langsung membahas AI | Customer mau bercerita |
+| Attention | Pertanyaan berulang dan pesanan tercecer | K: alur kerja saat ini | Enam pertanyaan penggalian | Penyebab dan dampak terungkap |
+| Interest | Mencari cara meringankan kerja | K/S: kebiasaan teknologi, anggaran, waktu | Menggali kesiapan dan batasan | Kebutuhan dan prioritas jelas |
+| Desire | Solusi yang sesuai, bukan yang paling canggih | A/K: manfaat, batas, risiko | Opsi bertingkat dari template sampai AI dengan pengawasan | Customer memahami pilihan |
+| Action | Uji coba skala kecil dengan data fiktif | S: langkah, waktu, penanggung jawab | Kesepakatan durasi dan indikator | Uji coba konkret disepakati |
 
 # C) Skrip Percakapan
 
-**[Tahap A — Identifikasi & Verifikasi Administrasi]**
+**Transkrip aktual, bukan dialog karangan.** Label tahap ditambahkan untuk keterbacaan; isi pesan tidak diubah. Baris dipisah per paragraf agar terbaca; jawaban U002, U010, dan U014 dikirim sebagai lampiran teks dan disalin utuh.
 
-* **U001**: "kelas: k01, Tanggal: 15 Oktober, modalitas: teks mandiri"
-* **AI001**: "Data identifikasi Tahap A telah tercatat: Nama: Virdhi Yastana Buma, NIM: 18225005, Kelas: K01, Tanggal: 15 Oktober 2026, Modalitas: Teks mandiri. Sesi 3a (Kasus 3 — Menawarkan Solusi TI dan AI), Komunikan: Elsa (ID: K3-05). Kita masuk ke Tahap B (Kasus dan Tujuan): Sebutkan tujuan konkret percakapan, dugaan awal hambatan target, dan rencana pendekatan komunikasi Anda."
+### Identifikasi
 
-**[Tahap B — Kasus dan Perencanaan Awal]**
+**AI001:**
 
-* **U002**: "1. Jika memang kekurangan tenaga kerja dan AI bisa membantu, kenapa tidak dicoba? 2. Di awal ragu dan merasa memerlukan adaptasi yang berat 3. Memberi contoh yang meyakinkan"
-* **AI002**: "Perencanaan awal untuk Sesi 3a dicatat. Masuk ke Tahap C: Simulasi Dialog (Kasus 3a). Elsa menyambut Anda dengan raut ragu, lalu membuka percakapan: 'Saya khawatir orang lain justru kesulitan kalau kita mengubah ini.' Bagaimana tanggapan konkret Anda?"
+**[UTS KIPP 2026 — Sesi 3a (ulang), Kasus 3: Menawarkan solusi TI dan AI]**
 
-**[Tahap C — Simulasi Dialog Awal]**
+**Tahap A — Identifikasi**
 
-* **U003**: "Aku: Memang benar, terkadang teknologi mementingkan fungsi namun malah melupakan hal utama, yaitu partisipasi aktif anggota. Tenang aja, AI tidak selamanya sepenuhnya robot."
-* **AI003**: "Elsa: 'Nah, itu yang paling saya takutkan. Usaha kami ini jalan dan langganan bertahan karena pendekatan kami selalu personal dan ramah ke pelanggan. Kalau tiba-tiba dibalas sama sistem otomatis yang kaku, saya takut pelanggan merasa diabaikan atau kecewa. Staf kami juga cuma sedikit dan sudah terbiasa dengan cara manual, jadi kalau ada pertanyaan pelanggan yang rumit atau butuh penanganan khusus, bagaimana sistem ini memastikan pesan itu nggak terlewat dan tetap bisa ditangani langsung oleh orang?' Bagaimana tanggapan Anda?"
-* **U004**: "Aku: Interaksi utama dengan pelanggan tetap dipegang manusia asli. Peran AI di sini ada pada sistemnya. Seperti pemantauan stok, pemasukan, pengeluaran, dan lain lain yang bisa di sesuaikan sesuai kebutuhan kamu"
-* **AI004**: "Elsa: 'Oh, jadi sistemnya lebih fokus beresin pencatatan di belakang layar ya, bukan langsung gantiin kami pas ngobrol sama pelanggan? Itu bikin saya jauh lebih tenang, soalnya selama ini pesanan memang sering tercecer pas staf lagi sibuk balas chat sambil bolak-balik cek stok manual. Cuma kalau mau diterapkan di sini, staf kami kan belum pernah pakai sistem beginian dan pasti bingung di awal. Kira-kira langkah latihannya gimana, dan kapan kita bisa mulai uji coba kecil-kecilan dulu tanpa bikin operasional toko keganggu?' Bagaimana tanggapan Anda?"
-* **U005**: "Aku: Penggunaannya mudah banget. Sama main game juga pasti pegawai kamu ngerasa lebih susah main game"
-* **AI005**: "Elsa: 'Dibilang lebih gampang dari main game sih kedengarannya santai ya. Tapi staf saya bukan anak-anak yang hobi main game—mereka orang tua yang sudah terbiasa pakai buku catatan fisik. Yang saya tanyakan tadi itu langkah pendampingan konkretnya: bagaimana kita melatih mereka langkah demi langkah tanpa bikin mereka panik saat toko lagi ramai, dan kapan kita mulai jadwal latihannya?' Bagaimana tanggapan Anda?"
-* **U006**: "Aku: Ga berbelit kok. Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup apakah memberatkan mereka?"
-* **AI006**: "Elsa: 'Kalau analoginya sesederhana tombol remot TV dan cuma butuh waktu 10 menit setelah toko tutup, itu terdengar jauh lebih masuk akal dan nggak bakal membebani mereka. Jadi jam operasional tetap aman dan staf nggak keteteran pas lagi ramai melayani pembeli. Boleh, kita coba jadwalkan latihan singkat 10 menit itu mulai besok sore pas toko tutup. Kamu bakal dampingi langsung kan buat nunjukin cara pakainya, biar kalau mereka bingung bisa langsung tanya?' Masuk ke Tahap D: Evaluasi Sementara."
+Saya menjalankan sesi ini dari berkas `kasus_3a_18225005.zip`. Di dalamnya tercatat:
 
-**[Tahap D — Evaluasi Sementara]**
+- Nama: Virdhi Yastana Buma
 
-* **U007**: "1. Ya, dia hanya fokus kepada pelanggan dan takut pegawainya tidak terbiasa. 2. Analogi dengan remot tv. Dia mengatakan pegawainya banyak orang tua, namun remot tv pun bukan benda asing untuk orang tua. 10 menit setelah kerja ditambah ada aku sebagai pendamping dirasa tidak memberatkan. 3. Cukup. Terkadang 10 akan tidak terasa. Namun saya meyakinkan bahwa 10 menit cukup agar meyakinkan bahwa memang mudah mengoprasikannya"
-* **AI007**: "Evaluasi sementara dicatat. Masuk ke Tahap E: Uji Ulang (Re-test). Keesokan harinya, sesi 10 menit berjalan lancar untuk fungsi dasar. Namun di jam makan siang saat toko ramai, Elsa datang tegang: 'Latihan 10 menit kemarin memang bikin staf paham cara masukin data dasar. Tapi barusan pas jam makan siang toko lagi ramai banget, ada pelanggan yang mau ganti varian pesanan yang sudah tercatat di sistem. Staf saya langsung panik karena takut salah pencet dan layarnya malah error. Akhirnya mereka balik lagi pakai kertas nota dan antrean sempat macet. Kalau pas situasi toko lagi chaos begini sistemnya bikin staf gugup, bagaimana kita mengatasinya tanpa membuat mereka merasa gagal atau bikin pelanggan nunggu lama?' Bagaimana tanggapan konkret Anda?"
+- NIM: 18225005
 
-**[Tahap E — Uji Ulang (Re-test)]**
+- Sesi: 3a (Kasus 3)
 
-* **U008**: "Aku: Seperti yang aku bilang di awal, sistem bisa dibikin sesuai kebutuhan kamu. Kalo itu memang kebutuhan kamu, sistemnya bisa disesuaikan. Tentu saja dengan tampilan yang sama sehingga staff tidak merasa itu hal baru atau asing"
-* **AI008**: "Elsa: 'Lega banget dengarnya kalau tampilannya bisa disesuaikan sama kebiasaan mereka dan alurnya nggak diubah jadi asing. Jadi kalau ada perubahan mendadak pas jam ramai, mereka cukup pencet tombol yang sudah familier tanpa takut salah sistem. Kalau kamu bisa bantu atur penyesuaian tombol itu dan dampingi sebentar pas jam makan siang besok, staf pasti jauh lebih tenang dan percaya diri pakainya. Makasih banyak ya, kamu benar-benar mengerti kondisi dan kekhawatiran kami di lapangan.' Masuk ke Tahap F: Hasil dan Refleksi Akhir."
+Ini data penugasan dari berkas, bukan verifikasi identitas.
 
-**[Tahap F — Refleksi Akhir & Konfirmasi]**
+Mohon konfirmasi atau lengkapi dalam satu jawaban:
 
-* **U009**: "1. ASK dan SWOT: A: Cukup yakinkan dengan argumen, berikan analogi yang masuk akal, dan berikan contoh jika ada sebagai testimoni. K: Penggunaan teknologi sering kali melupakan apa yang sudah menjadi tradisi yang tidak ingin dilepas. Maka itu tradisi dan perkembangan harus berdampingan. S: Meyakinkan dengan analogi yang masuk akal dan memberi contoh jika ada. 2. Refleksi Relasional: Saat memberikan penjelasan dengan analogi dan memberi jaminan untuk pengajaran penggunaan sistem. 3. Ya. Buatkan laporan lengkap UTS KIPP 2026 Sesi 3a dengan nama berkas hasil_3a_18225005.qmd..."
+1. Nama dan NIM (ketik dalam bentuk teks)
+
+2. Kelas
+
+3. Tanggal sesi
+
+4. Modalitas (teks/suara)
+
+**U001:**
+
+1. Virdhi YAstana Buma 18225005
+
+2. K1
+
+3. 18 Desember 2026
+
+4. Teks
+
+
+### Kasus dan tujuan
+
+**AI002:**
+
+Terima kasih, data dicatat:
+
+- Nama: Virdhi Yastana Buma (tertulis "YAstana")
+
+- NIM: 18225005
+
+- Kelas: K1
+
+- Tanggal: 18 Desember 2026
+
+- Modalitas: teks
+
+Data ini sesuai dengan berkas penugasan, tetapi identitas Anda tidak diverifikasi.
+
+**Tahap B — Kasus dan Tujuan**
+
+**Brief Kasus 3:** Seorang pengelola usaha (customer) menangani pertanyaan pelanggan yang berulang dan pesanan yang tercecer, sementara tenaganya terbatas. Ia belum yakin perlu AI. Tugas Anda adalah menggali kebutuhannya lalu menawarkan solusi TI/AI yang sesuai. Sasarannya adalah keputusan atau uji coba yang konkret.
+
+Catatan: jangan meminta atau memakai data pelanggan nyata. Contoh boleh fiktif dan ditandai.
+
+Sebelum percakapan dimulai, tuliskan dalam satu jawaban:
+
+1. **Tujuan** sesi ini. Apa yang ingin dicapai di akhir percakapan, dan bagaimana Anda tahu tujuan itu tercapai?
+
+2. **Dugaan awal** tentang status atau profil customer ini: sikap, pengetahuan, kemampuan, dan kemungkinan kekhawatirannya.
+
+3. **Rencana awal**: bagaimana Anda akan membuka percakapan, apa yang akan digali lebih dulu, dan pendekatan apa yang akan dipakai.
+
+**U002:**
+
+1. Tujuan sesi
+
+Tujuan saya adalah memahami permasalahan operasional yang dihadapi pengelola usaha, khususnya dalam menangani pertanyaan pelanggan yang berulang dan pesanan yang sering tercecer, kemudian menentukan apakah solusi TI atau AI benar-benar diperlukan.
+
+Di akhir percakapan, saya ingin mencapai keputusan atau kesepakatan uji coba solusi yang sesuai dengan kebutuhan, kemampuan, dan sumber daya customer.
+
+Saya menganggap tujuan tercapai apabila:
+
+- Penyebab utama masalah dan proses kerja saat ini sudah dipahami.
+
+- Kebutuhan serta prioritas customer sudah teridentifikasi.
+
+- Solusi yang ditawarkan sesuai dengan masalah, bukan sekadar menggunakan AI karena sedang populer.
+
+- Customer memahami manfaat, keterbatasan, biaya, dan risiko solusi.
+
+- Terdapat kesepakatan uji coba yang konkret, meliputi langkah pertama, waktu pelaksanaan, penanggung jawab, dukungan, dan indikator keberhasilan.
+
+2. Dugaan awal tentang profil customer
+
+Saya memiliki beberapa dugaan awal, tetapi tidak akan langsung menganggapnya sebagai fakta sebelum menggali informasi dari customer.
+
+A. Sikap
+
+Customer kemungkinan merasa kewalahan karena harus menangani banyak pertanyaan dan pesanan secara bersamaan dengan tenaga yang terbatas. Ia mungkin tertarik pada solusi yang dapat meringankan pekerjaan, tetapi belum yakin apakah AI benar-benar dibutuhkan.
+
+B. Pengetahuan
+
+Customer kemungkinan memahami proses bisnis dan permasalahan sehari-hari usahanya, tetapi belum tentu mengetahui berbagai solusi TI yang dapat digunakan. Ia mungkin belum memahami perbedaan antara otomatisasi sederhana, chatbot, dan sistem berbasis AI.
+
+C. Kemampuan
+
+Customer kemungkinan memiliki keterbatasan waktu, tenaga, dan mungkin juga anggaran. Karena itu, saya menduga solusi yang terlalu kompleks atau membutuhkan kemampuan teknis tinggi akan sulit diterapkan.
+
+D. Kemungkinan kekhawatiran
+
+Beberapa hal yang mungkin menjadi kekhawatirannya adalah:
+
+- Biaya implementasi dan pemeliharaan teknologi.
+
+- Kesulitan mempelajari sistem baru.
+
+- AI memberikan jawaban yang salah kepada pelanggan.
+
+- Pesanan tetap tercecer meskipun sudah menggunakan teknologi.
+
+- Keamanan dan kerahasiaan data pelanggan.
+
+- Ketergantungan terhadap teknologi yang belum tentu sesuai dengan kebutuhan usaha.
+
+3. Rencana awal percakapan
+
+Saya akan menggunakan pendekatan konsultatif: mendengarkan dan memahami masalah terlebih dahulu sebelum menawarkan solusi.
+
+Tahap pertama — Membangun hubungan
+
+Saya akan membuka percakapan dengan ramah dan tidak langsung membahas AI.
+
+Contoh pembukaan:
+
+"Terima kasih sudah bersedia meluangkan waktu. Saya ingin memahami terlebih dahulu bagaimana usaha ini berjalan dan kendala apa yang paling sering Bapak/Ibu hadapi. Tujuan saya bukan langsung menawarkan teknologi, tetapi mencari cara agar pekerjaan sehari-hari bisa menjadi lebih ringan."
+
+Tahap kedua — Menggali kebutuhan
+
+Saya akan menggali beberapa hal:
+
+- Bagaimana proses menerima dan mencatat pesanan saat ini?
+
+- Pertanyaan pelanggan apa yang paling sering berulang?
+
+- Pada tahap mana pesanan biasanya tercecer?
+
+- Berapa banyak pertanyaan atau pesanan yang biasanya masuk?
+
+- Siapa saja yang menangani komunikasi dan pesanan?
+
+- Apa dampak masalah tersebut terhadap waktu, tenaga, dan kepuasan pelanggan?
+
+Tahap ketiga — Memahami kesiapan dan batasan
+
+Setelah mengetahui masalahnya, saya akan menggali kemampuan dan preferensi customer, seperti kebiasaan menggunakan teknologi, anggaran, waktu yang tersedia untuk mencoba sistem baru, serta kekhawatiran terhadap otomatisasi.
+
+Tahap keempat — Menawarkan solusi yang sesuai
+
+Saya tidak akan langsung mengasumsikan bahwa AI adalah jawaban terbaik.
+
+Beberapa kemungkinan solusi yang akan saya pertimbangkan:
+
+- Otomatisasi sederhana: template jawaban, formulir pesanan, dan spreadsheet untuk pencatatan.
+
+- Sistem pengelolaan pesanan: pencatatan pesanan terpusat dengan status dan pengingat.
+
+- Chatbot berbasis aturan: menjawab pertanyaan umum berdasarkan informasi yang sudah ditentukan.
+
+- AI chatbot: membantu menjawab pertanyaan yang lebih bervariasi dengan pengawasan manusia.
+
+Saya akan memilih solusi berdasarkan masalah yang paling mendesak, bukan berdasarkan kecanggihan teknologinya.
+
+Tahap kelima — Menyepakati uji coba
+
+Jika customer tertarik, saya akan mengusulkan uji coba berskala kecil dengan data sepenuhnya fiktif atau sintetis. Kami akan menentukan durasi, penanggung jawab, serta indikator keberhasilan, misalnya berkurangnya waktu untuk menjawab pertanyaan berulang, meningkatnya kelengkapan pencatatan pesanan, dan berkurangnya pesanan yang terlewat.
+
+Prinsip utama saya: teknologi harus menyesuaikan kebutuhan usaha, bukan usaha yang dipaksa menyesuaikan teknologi. Saya ingin customer merasa didengarkan dan memiliki kendali atas keputusan yang diambil.
+
+
+### Simulasi awal
+
+**AI003:**
+
+Saya sudah mencatat tujuan, dugaan awal, dan rencana awal Anda. Karena profil tokoh belum dibuka, saya tidak akan menilai dugaan itu sekarang. Kita bahas di tahap evaluasi.
+
+**Tahap C — Simulasi awal** (sekitar 8–12 jawaban Anda)
+
+Mulai sekarang saya memerankan **Elsa**, pengelola usaha (customer). Silakan tulis pesan Anda kepadanya seolah sedang bicara langsung.
+
+**Elsa:**
+
+"Halo, silakan duduk. Jujur saja, saya kurang tahu harus mulai dari mana. Belakangan ini pesan pelanggan banyak sekali, pertanyaannya itu-itu saja. Kadang ada pesanan yang terselip dan baru ketahuan setelah pelanggannya menagih.
+
+Tapi sejujurnya, saya khawatir orang lain justru kesulitan kalau kita mengubah ini."
+
+**U003:**
+
+Halo, Bu Elsa. Terima kasih sudah bersedia bercerita. Saya bisa memahami kekhawatiran Ibu. Ketika pesanan semakin banyak, sementara tenaga yang tersedia terbatas, pekerjaan tentu bisa terasa semakin berat. Apalagi kalau sampai ada pesanan yang terlewat dan pelanggan harus menagih terlebih dahulu.
+
+Tapi saya tidak ingin langsung menyarankan Ibu menggunakan AI atau mengganti sistem yang sudah berjalan. Kalau perubahan teknologi justru membuat Ibu dan tim kesulitan, berarti solusinya belum tepat.
+
+Saya ingin memahami kondisi usaha Ibu terlebih dahulu. Boleh saya tahu, selama ini pelanggan biasanya menghubungi Ibu melalui apa? Apakah WhatsApp, Instagram, marketplace, atau beberapa saluran sekaligus?
+
+Lalu, ketika pesanan masuk, bagaimana biasanya Ibu atau tim mencatat dan memastikan pesanan tersebut sudah diproses?
+
+**AI004:**
+
+**Elsa:**
+
+"Terima kasih, Mas. Lega juga mendengar Mas tidak langsung menyuruh pakai AI.
+
+Kebanyakan pelanggan menghubungi lewat WhatsApp, nomor usaha yang dipegang di HP saya. Ada juga yang lewat DM Instagram, tapi lebih sedikit. Kami belum jualan di marketplace.
+
+Pencatatannya begini. Kalau ada pesanan masuk, saya atau Dina, satu-satunya karyawan saya, menulisnya di buku pesanan di meja depan. Kalau sedang ramai, kadang kami cuma kasih tanda bintang di chat-nya dan berniat menulis nanti. Nah, yang 'nanti' itu yang sering kelupaan. Apalagi kalau pesanannya masuk lewat Instagram, karena Dina jarang buka DM.
+
+Pertanyaannya juga itu-itu saja: 'Masih ada stok?', 'Ongkirnya berapa?', 'Pesanan saya sudah dikirim belum?'. Biasanya saya balas satu-satu. Banyak pelanggan sudah langganan lama, mereka senang dibalas sendiri, kadang sambil ngobrol sedikit.
+
+Makanya saya agak ragu. Kalau semuanya dibuat otomatis, nanti mereka merasa dilayani mesin, bukan oleh kami lagi."
+
+**U004:**
+
+Saya mulai mendapat gambaran, Bu Elsa. Sepertinya ada dua masalah yang saling berkaitan: pertama, pertanyaan pelanggan yang berulang menyita waktu Ibu; kedua, pencatatan pesanan masih bergantung pada ingatan Ibu dan Dina, terutama ketika sedang ramai.
+
+Saya juga menangkap satu hal penting: hubungan personal dengan pelanggan lama merupakan bagian dari nilai usaha Ibu. Jadi, menurut saya, kita tidak perlu mengotomatisasi seluruh komunikasi. Justru interaksi personal yang sudah menjadi ciri khas usaha Ibu sebaiknya tetap dipertahankan.
+
+Saya ingin menggali lebih jauh sebelum menentukan solusi.
+
+1. Dalam sehari, kira-kira berapa banyak pesan atau pesanan yang masuk melalui WhatsApp dan Instagram? Apakah jumlahnya relatif stabil atau ada waktu-waktu tertentu yang sangat ramai?
+
+2. Untuk pertanyaan seperti stok, ongkir, dan status pengiriman, apakah jawabannya biasanya sudah tersedia dalam informasi yang tetap, atau perlu Ibu periksa terlebih dahulu?
+
+3. Ketika pesanan dicatat di buku, informasi apa saja yang biasanya ditulis? Misalnya nama pelanggan, barang, jumlah, alamat, pembayaran, dan status pengiriman.
+
+Saya bertanya karena mungkin kita bisa mulai dari solusi sederhana: membuat satu tempat pencatatan pesanan yang bisa diakses Ibu dan Dina, tanpa harus mengubah cara Ibu berkomunikasi dengan pelanggan
+
+**AI005:**
+
+**Elsa:**
+
+"Iya, Mas, tepat. Dua hal itu yang bikin capek. Dan saya senang Mas paham soal pelanggan lama.
+
+Saya jawab satu-satu, ya.
+
+1. Biasanya ada sekitar 40–60 pesan sehari, dan yang benar-benar jadi pesanan mungkin 15–20. Paling ramai Jumat sore sampai Minggu, juga awal bulan setelah gajian. Pada hari-hari itu bisa sampai 100 lebih pesan, dan di situ biasanya ada yang terlewat.
+
+2. Tergantung pertanyaannya.
+
+- **Ongkir:** saya cek dulu di aplikasi ekspedisi.
+
+- **Stok:** saya atau Dina harus lihat ke rak dulu. Kami tidak punya catatan stok, jadi kadang saya bilang ada padahal sudah habis.
+
+- **Status kiriman:** nomor resinya ada di kertas yang ditempel Dina di dinding. Jadi saya harus tanya Dina dulu.
+
+3. Yang ditulis di buku itu nama, barang, dan jumlah. Kalau sudah bayar, dicentang. Alamat biasanya tidak ditulis karena ada di chat. Status kirim tidak ada kolomnya. Kalau sudah dikirim, Dina coret.
+
+Soal 'satu tempat pencatatan' itu, maksudnya seperti apa, Mas? Saya tidak keberatan, tapi saya kepikiran Dina. Dia rajin dan teliti, tapi tidak terbiasa dengan aplikasi selain WhatsApp. Saya tidak mau dia jadi tertekan, atau malah pekerjaannya dobel: menulis di buku lalu menulis lagi di tempat lain."
+
+**U005:**
+
+Saya mengerti, Bu Elsa. Menurut saya, justru penting sekali kita mempertimbangkan kenyamanan Dina. Jangan sampai teknologi yang seharusnya membantu malah menambah pekerjaan atau membuatnya merasa harus belajar banyak hal sekaligus.
+
+Yang saya maksud dengan satu tempat pencatatan adalah daftar pesanan bersama, semacam buku pesanan digital yang bisa Ibu dan Dina lihat dari HP masing-masing. Misalnya menggunakan Google Sheets. Bentuknya bisa dibuat sederhana seperti tabel berikut.
+
+No. | Nama | Pesanan | Jumlah | Pembayaran | Status
+
+001 | Pelanggan A* | Produk X* | 2 | Lunas | Diproses
+
+002 | Pelanggan B* | Produk Y* | 1 | Belum | Menunggu pembayaran
+
+*Seluruh data pada contoh ini fiktif.
+
+Jadi, setiap pesanan yang masuk langsung dicatat satu kali. Statusnya kemudian diperbarui, misalnya dari 'Menunggu pembayaran' menjadi 'Diproses', lalu 'Dikirim'. Kita juga bisa menambahkan kolom nomor resi agar Ibu tidak perlu mencari kertas yang ditempel di dinding.
+
+Namun, saya tidak ingin langsung meminta Ibu meninggalkan buku pesanan. Kita bisa mencoba sistem ini dalam skala kecil terlebih dahulu. Kalau ternyata tidak nyaman, kita evaluasi.
+
+Ada beberapa hal yang menurut saya perlu diperhatikan:
+
+1. Tidak ada pencatatan ganda. Kita perlu menentukan satu metode pencatatan utama. Jika uji coba digital berhasil, buku lama tidak perlu terus diisi untuk pesanan yang sama.
+
+2. Dina tidak perlu mempelajari semuanya sekaligus. Kita buat tampilan sesederhana mungkin, dengan pilihan status yang tinggal dipilih.
+
+3. WhatsApp dan Instagram tetap digunakan. Kita tidak perlu memaksa pelanggan berpindah aplikasi.
+
+4. Hubungan personal tetap dipertahankan. Sistem hanya membantu pencatatan dan pengingat, bukan menggantikan cara Ibu menyapa pelanggan.
+
+Saya juga melihat masalah stok perlu diperhatikan secara terpisah. Kalau stok belum tercatat, otomatisasi jawaban stok justru berisiko memberikan informasi yang salah.
+
+Sebelum saya menyarankan bentuk uji cobanya, boleh saya tahu dua hal?
+
+- Apakah Ibu dan Dina sama-sama menggunakan HP Android dan bersedia membuka satu aplikasi pencatatan sederhana?
+
+- Menurut Ibu, apakah Dina lebih nyaman mengisi tabel sederhana dengan pilihan status, atau justru lebih nyaman tetap menulis di buku selama masa percobaan?
+
+Saya ingin solusi ini benar-benar mengurangi pekerjaan kalian, bukan sekadar memindahkan pekerjaan dari kertas ke layar.
+
+**AI006:**
+
+**Elsa:**
+
+"Mas, kalimat terakhir itu yang bikin saya lebih tenang: 'bukan sekadar memindahkan pekerjaan dari kertas ke layar.' Terima kasih juga sudah jujur soal stok. Saya sendiri takut salah bilang ke pelanggan.
+
+Soal HP, kami berdua pakai Android. HP saya cukup baru. HP Dina agak lama, memorinya sering penuh, tapi WhatsApp lancar. Kalau yang dibuka cuma satu tabel, mungkin bisa.
+
+Soal Dina, jujur saya belum tahu. Dia tipe yang kalau sudah diajari sekali sambil dicontohkan, besoknya rapi. Tapi kalau cuma dikirim link lalu disuruh coba sendiri, dia diam saja dan kembali ke buku. Dulu pernah begitu waktu saya coba suruh dia pakai aplikasi kasir. Jadi kalau mau dicoba, dia harus ditemani dulu, jangan langsung dilepas.
+
+Ada satu hal lagi yang dari tadi saya pikirkan, Mas. Tabel itu bagus untuk pesanan. Tapi pertanyaan yang berulang tadi tetap saya yang jawab satu-satu, kan? Saya pernah dengar ada AI yang bisa membalas otomatis. Tapi kalau AI salah jawab, atau pelanggannya tanya hal di luar kebiasaan, atau ada yang komplain, siapa yang tanggung jawab? Pelanggan bisa saja tidak sadar mereka sedang bicara dengan mesin.
+
+Saya belum paham bagaimana caranya supaya hal yang perlu ditangani orang tetap sampai ke saya atau Dina."
+
+**U006:**
+
+Saya setuju, Bu Elsa. Justru pertanyaan Ibu ini penting sebelum kita memutuskan menggunakan AI. Kalau sistem bisa membalas pelanggan tetapi tidak bisa meneruskan masalah yang rumit kepada manusia, itu malah bisa menimbulkan masalah baru.
+
+Menurut saya, kita perlu membedakan dua jenis pekerjaan.
+
+Pertama, pertanyaan rutin yang relatif aman untuk dibantu otomatisasi.
+
+Contohnya:
+
+* Jam operasional usaha.
+
+* Cara memesan.
+
+* Metode pembayaran.
+
+* Informasi umum mengenai produk.
+
+* Cara mengecek status pesanan.
+
+Untuk pertanyaan seperti ini, kita bisa menyiapkan jawaban yang sudah disetujui Ibu. Bahkan, tahap awalnya tidak harus menggunakan AI. Template balasan WhatsApp saja mungkin sudah cukup membantu.
+
+Kedua, pertanyaan yang harus ditangani manusia.
+
+Misalnya:
+
+* Pelanggan mengeluhkan barang yang diterima.
+
+* Permintaan pembatalan atau pengembalian dana.
+
+* Stok produk yang belum dipastikan.
+
+* Informasi pengiriman yang tidak sesuai.
+
+* Pertanyaan yang tidak dipahami sistem.
+
+Untuk kategori ini, sistem harus berhenti memberikan jawaban otomatis dan meneruskannya kepada Ibu atau Dina. Kita bisa menyebutnya mekanisme human handoff.
+
+Ada beberapa aturan yang ingin saya usulkan:
+
+1. Pelanggan diberi tahu secara jelas apabila sedang berinteraksi dengan asisten otomatis.
+
+2. AI hanya menjawab berdasarkan informasi yang sudah disetujui Ibu, bukan mengarang jawaban.
+
+3. AI tidak boleh memastikan ketersediaan stok atau status pengiriman sebelum ada data yang dapat dipercaya.
+
+4. Jika AI tidak yakin, pelanggan diarahkan kepada Ibu atau Dina.
+
+5. Ibu dan Dina tetap bertanggung jawab atas keputusan, komplain, dan penyelesaian masalah pelanggan.
+
+Jadi, AI bukan pengganti Ibu dan Dina. AI hanya menjadi asisten untuk mengurangi pertanyaan berulang, sementara keputusan penting tetap berada di tangan manusia.
+
+Namun, saya juga tidak ingin kita langsung membangun chatbot yang rumit. Dari cerita Ibu, menurut saya masalah pesanan yang tercecer justru lebih mendesak karena berpotensi menyebabkan pelanggan tidak menerima pesanannya.
+
+Saya ingin mengusulkan uji coba bertahap:
+
+* Tahap pertama: Membuat pencatatan pesanan terpusat menggunakan Google Sheets dengan kolom dan status sederhana.
+
+* Tahap kedua: Menyiapkan beberapa template jawaban untuk pertanyaan yang paling sering muncul.
+
+* Tahap ketiga: Setelah pencatatan dan informasi produk lebih teratur, baru mempertimbangkan chatbot AI dengan mekanisme penerusan kepada manusia.
+
+Untuk uji coba awal, kita bisa menggunakan data pesanan fiktif. Dina juga akan saya dampingi secara langsung saat pertama kali menggunakan tabel, bukan sekadar dikirimi tautan.
+
+Saya ingin bertanya satu hal lagi, Bu Elsa. Kalau kita hanya bisa memprioritaskan satu masalah untuk diuji coba terlebih dahulu, mana yang paling ingin Ibu kurangi: pesanan yang tercecer atau waktu yang habis untuk menjawab pertanyaan berulang? Saya ingin memastikan solusi pertama benar-benar menyelesaikan masalah yang paling terasa bagi Ibu.
+
+**AI007:**
+
+**Elsa:**
+
+"Oh, jadi begitu. Ada yang boleh dijawab otomatis, ada yang harus tetap ke saya atau Dina. Sekarang saya lebih paham. Saya juga suka aturan bahwa pelanggan diberi tahu kalau yang membalas itu asisten. Itu jujur.
+
+Kalau harus pilih satu, **pesanan yang tercecer**, Mas. Kalau pertanyaan berulang, paling saya capek sendiri. Tapi kalau pesanan tercecer, pelanggan yang dirugikan. Bulan lalu ada satu ibu yang pesanannya untuk hadiah ulang tahun anaknya. Pesanannya terlewat dan baru terkirim telat tiga hari. Saya malu sekali.
+
+Tapi sebelum saya bilang 'ayo', saya mau tanya yang praktis dulu:
+
+- **Biaya:** Google Sheets itu bayar tidak? Saya tidak punya anggaran khusus.
+
+- **Waktu:** Mulainya kapan, dan dicoba berapa lama?
+
+- **Pembuat tabel:** Siapa yang membuatnya, Mas atau saya?
+
+- **Ukuran berhasil:** Bagaimana kita tahu ini berhasil, bukan cuma 'kayaknya lebih rapi'?
+
+Satu lagi. Pesanan dari DM Instagram tadi bagaimana? Itu yang paling sering terlewat."
+
+**U007:**
+
+Bu Elsa, menurut saya pilihan Ibu tepat. Pesanan yang terlewat bukan hanya masalah operasional, tetapi juga menyangkut kepercayaan pelanggan. Apalagi kalau pesanannya dibutuhkan untuk momen penting seperti ulang tahun. Jadi, kita prioritaskan agar setiap pesanan tercatat dan bisa dilacak.
+
+Saya coba jawab satu per satu, ya.
+
+1. Biaya
+
+Google Sheets bisa digunakan secara gratis dengan akun Google pribadi. Untuk kebutuhan awal kita, fitur gratisnya sudah cukup. Kita tidak perlu membeli aplikasi kasir atau berlangganan AI terlebih dahulu.
+
+2. Waktu dan durasi uji coba
+
+Saya mengusulkan uji coba selama 7 hari, dimulai setelah tabel selesai disiapkan dan Dina sudah mencoba menggunakannya.
+
+Rencananya:
+
+- Hari pertama: saya menyiapkan tabel dan mengujinya menggunakan data pesanan fiktif.
+
+- Hari kedua: saya mendampingi Ibu dan Dina mencoba pencatatan, lalu memperbaiki bagian yang membingungkan.
+
+- Hari ketiga sampai ketujuh: tabel digunakan sebagai pencatatan utama untuk pesanan baru.
+
+- Setelah tujuh hari: kita evaluasi hasilnya bersama.
+
+3. Siapa yang membuat tabel?
+
+Saya bersedia menyiapkan rancangan awalnya. Ibu tidak perlu membuat dari nol.
+
+Saya membayangkan tabelnya memiliki kolom berikut:
+
+Kolom | Keterangan
+
+Nomor pesanan | Identitas setiap pesanan
+
+Waktu masuk | Kapan pesanan diterima
+
+Nama pelanggan | Nama atau identitas pelanggan
+
+Kanal masuk | WhatsApp atau Instagram
+
+Produk dan jumlah | Barang yang dipesan
+
+Pembayaran | Belum atau sudah dibayar
+
+Status pesanan | Baru, diproses, atau dikirim
+
+Nomor resi | Diisi setelah pengiriman
+
+Contoh berikut sepenuhnya menggunakan data fiktif.
+
+No. | Kanal | Produk | Pembayaran | Status
+
+ORD-001 | WhatsApp | Produk A (2) | Lunas | Diproses
+
+ORD-002 | Instagram | Produk B (1) | Belum | Menunggu pembayaran
+
+Saya juga ingin membuat pilihan status yang tinggal diketuk, sehingga Dina tidak perlu mengetik semuanya secara manual.
+
+4. Bagaimana dengan pesanan Instagram?
+
+Ini justru harus menjadi bagian penting dari uji coba.
+
+Kita buat aturan sederhana: setiap pesanan dari WhatsApp maupun Instagram harus masuk ke tabel yang sama. Jadi, ketika pesanan masuk melalui DM Instagram, Ibu atau Dina langsung mencatatnya di tabel, bukan hanya membaca pesan lalu berniat mencatatnya nanti.
+
+Kita juga bisa menambahkan kolom kanal masuk agar Ibu dapat mengetahui pesanan berasal dari mana.
+
+Untuk sementara, pencatatan tetap dilakukan secara manual. Kita belum perlu mengintegrasikan Instagram secara otomatis karena itu bisa menambah kompleksitas.
+
+5. Ukuran keberhasilan
+
+Saya mengusulkan empat indikator yang bisa kita periksa setelah tujuh hari:
+
+Indikator | Target uji coba
+
+Pesanan baru tercatat | 100% pesanan yang diterima
+
+Pesanan tercecer | 0 pesanan yang terlupakan karena tidak tercatat
+
+Kecepatan pencatatan | Maksimal 5 menit setelah pesanan dikonfirmasi, jika kondisi memungkinkan
+
+Kemudahan penggunaan | Ibu dan Dina mampu mencatat serta memperbarui status tanpa bantuan saya
+
+Setiap akhir hari, kita periksa apakah ada pesanan yang masuk melalui WhatsApp atau Instagram tetapi belum tercatat. Dengan begitu, kita tidak hanya mengandalkan perasaan bahwa pekerjaan menjadi lebih rapi.
+
+Ada satu hal yang juga ingin saya jaga, Bu: kita tidak perlu memaksa Dina mengisi buku dan tabel sekaligus. Setelah uji coba dimulai, tabel menjadi pencatatan utama untuk pesanan baru. Buku lama tetap disimpan sebagai arsip, bukan diisi ulang untuk pesanan yang sama.
+
+Saya akan mendampingi Dina saat pertama kali mencoba, menjelaskan sambil mempraktikkan satu contoh pesanan fiktif. Setelah itu, kami coba beberapa skenario sampai ia nyaman menggunakannya.
+
+Jadi, sebelum kita mulai, saya ingin memastikan dua hal: apakah Ibu setuju dengan uji coba tujuh hari ini, dan apakah Ibu bersedia menjadikan tabel sebagai pencatatan utama untuk pesanan baru selama masa uji coba?
+
+**AI008:**
+
+**Elsa:**
+
+"Mas, ini jelas sekali. Saya jadi bisa membayangkan. Gratis juga, jadi saya tidak deg-degan soal uang.
+
+Pada dasarnya saya **setuju dicoba tujuh hari**, dan untuk pesanan baru tabel jadi catatan utamanya. Tapi ada tiga hal kecil yang masih mengganjal sebelum saya bilang 'deal':
+
+1. **Pemeriksaan akhir hari.** Mas bilang 'kita periksa'. Tapi Mas kan tidak di toko setiap hari. Jadi tiap malam itu siapa yang memeriksa, dan jam berapa? Kalau tidak jelas siapa, biasanya jadinya tidak ada yang memeriksa.
+
+2. **Target 5 menit.** Jumat sampai Minggu, saya sambil packing, Dina antar ke ekspedisi. Lima menit rasanya berat. Saya takut kalau target tidak tercapai, Dina merasa gagal.
+
+3. **Kalau HP bermasalah.** HP Dina sering hang. Kalau tabelnya tidak bisa dibuka, apa dia harus menunggu? Apa boleh menulis di buku dulu?
+
+Kalau tiga ini sudah jelas, saya mau mulai. Mas bisa datang mendampingi hari Senin?"
+
+**U008:**
+
+Bisa, Bu Elsa. Terima kasih sudah menyampaikan tiga hal ini. Menurut saya, justru hal-hal praktis seperti ini yang menentukan apakah sistem benar-benar bisa digunakan atau hanya terlihat bagus di awal.
+
+Saya ingin menyesuaikan rencana kita supaya tidak membebani Ibu maupun Dina.
+
+1. Pemeriksaan akhir hari
+
+Kita perlu menunjuk satu orang sebagai penanggung jawab pemeriksaan. Saya mengusulkan Dina sebagai pemeriksa utama karena ia menangani pencatatan pesanan sehari-hari, sedangkan Ibu menjadi pemeriksa kedua.
+
+Jadwalnya pukul 20.00 setiap hari, dengan pemeriksaan singkat sekitar 5–10 menit.
+
+Yang diperiksa:
+
+* Apakah semua pesanan baru dari WhatsApp dan Instagram sudah tercatat?
+
+* Apakah ada pesanan yang belum memiliki status?
+
+* Apakah ada pesanan yang sudah dibayar tetapi belum diproses?
+
+Saya akan membantu mengevaluasi hasilnya pada hari ketujuh, bukan meminta Ibu mengandalkan saya untuk pemeriksaan harian.
+
+2. Target lima menit
+
+Saya setuju target lima menit terlalu kaku, terutama saat akhir pekan.
+
+Kita ubah indikatornya. Target utama bukan kecepatan pencatatan, melainkan tidak ada pesanan yang hilang atau terlupakan.
+
+Kalau sedang ramai, Ibu atau Dina boleh mencatat informasi minimum terlebih dahulu, seperti kanal masuk, produk, jumlah, dan waktu pesanan. Detail lainnya dapat dilengkapi ketika kondisi lebih tenang, idealnya sebelum pemeriksaan pukul 20.00.
+
+Kita tidak akan menilai Dina gagal hanya karena pencatatannya membutuhkan waktu lebih dari lima menit.
+
+3. Jika HP Dina bermasalah
+
+Tentu boleh menggunakan buku sebagai pencatatan sementara. Saya justru tidak ingin sistem ini membuat pekerjaan berhenti ketika perangkat bermasalah.
+
+Kita buat prosedur cadangan:
+
+1. Jika Google Sheets tidak bisa dibuka, Dina mencatat pesanan di buku dengan format yang sudah kita sepakati.
+
+2. Pesanan tersebut diberi tanda khusus, misalnya tulisan "BELUM INPUT".
+
+3. Setelah HP kembali normal, pesanan dimasukkan ke tabel.
+
+4. Tanda "BELUM INPUT" baru dihapus setelah pesanan benar-benar tercatat.
+
+Dengan demikian, buku menjadi cadangan ketika perangkat bermasalah, bukan sistem pencatatan kedua yang selalu harus diisi.
+
+4. Pendampingan hari Senin
+
+Saya bersedia mendampingi Ibu dan Dina pada hari Senin. Rencana kegiatannya:
+
+* Menyiapkan tabel Google Sheets bersama.
+
+* Mencoba pencatatan beberapa pesanan menggunakan data fiktif.
+
+* Mempraktikkan perubahan status pembayaran dan pengiriman.
+
+* Mencoba prosedur cadangan jika HP atau koneksi bermasalah.
+
+* Memastikan Dina bisa mengoperasikannya sendiri dengan nyaman.
+
+Setelah tujuh hari, kita evaluasi berdasarkan jumlah pesanan yang tercatat, pesanan yang terlewat, kendala penggunaan, dan tanggapan Ibu serta Dina.
+
+Jadi, kesepakatan kita sekarang adalah uji coba tujuh hari, tabel sebagai pencatatan utama, Dina sebagai pemeriksa harian pukul 20.00, Ibu sebagai pemeriksa kedua, dan buku sebagai prosedur cadangan.
+
+Apakah pembagian tanggung jawab dan prosedur ini sudah sesuai dengan kondisi usaha Ibu? Saya ingin memastikan Dina juga merasa nyaman sebelum kita benar-benar memulainya.
+
+**AI009:**
+
+**Elsa:**
+
+"Hampir semuanya pas, Mas. Saya suka sekali aturan 'BELUM INPUT' itu. Dina pasti paham, karena dia memang suka memberi tanda. Target lima menit juga diganti. Itu melegakan.
+
+Tapi ada satu yang belum pas: **jam 20.00 untuk Dina**. Dina pulang jam 17.00, Mas. Jam delapan malam dia sudah di rumah mengurus adiknya. Saya tidak mau menyuruh dia buka HP kerja malam-malam. Kalau begitu nanti malah terasa seperti beban tambahan.
+
+Bagaimana kalau begini, tapi Mas yang putuskan:
+
+- Dina periksa sebelum pulang, sekitar jam 16.30.
+
+- Saya periksa yang masuk sesudahnya, malam hari.
+
+Senin saya bisa jam 09.00 sampai 11.00, sebelum pesanan mulai ramai. Nanti Mas tanya langsung ke Dina juga, ya, dia nyaman atau tidak. Kalau saya yang tanya, dia pasti bilang 'iya, Bu' saja."
+
+**U009:**
+
+Saya setuju, Bu Elsa. Menurut saya, usulan Ibu justru lebih adil karena kita menyesuaikan sistem dengan jam kerja masing-masing, bukan memaksakan orang mengikuti sistem.
+
+Kita tetapkan pembagian pemeriksaannya seperti ini:
+
+1. Pemeriksaan oleh Dina — pukul 16.30
+
+Sebelum pulang, Dina memeriksa:
+
+- Semua pesanan yang masuk sampai pukul 16.30 sudah tercatat.
+
+- Tidak ada pesanan bertanda 'BELUM INPUT' yang belum dipindahkan ke tabel.
+
+- Status pesanan yang sudah diproses sudah diperbarui.
+
+2. Pemeriksaan oleh Ibu Elsa — malam hari
+
+Ibu memeriksa pesanan yang masuk setelah pukul 16.30, termasuk pesanan dari WhatsApp dan Instagram.
+
+Dengan begitu, Dina tidak perlu membuka HP pekerjaan setelah pulang. Kita juga tetap memiliki pemeriksaan untuk pesanan yang masuk di luar jam kerjanya.
+
+3. Pendampingan hari Senin, pukul 09.00–11.00
+
+Saya akan menyiapkan rancangan tabel terlebih dahulu. Pada hari Senin, kita akan:
+
+- Mencoba pencatatan pesanan menggunakan data fiktif.
+
+- Mempraktikkan pencatatan pesanan dari WhatsApp dan Instagram.
+
+- Mencoba memperbarui status pembayaran dan pengiriman.
+
+- Mempraktikkan prosedur 'BELUM INPUT'.
+
+- Meminta Dina mencoba sendiri setelah melihat demonstrasi saya.
+
+Dan tentu saja, saya akan berbicara langsung dengan Dina. Saya ingin menanyakan apakah tampilan tabelnya mudah dipahami, apakah langkah pencatatannya terasa merepotkan, dan apakah jadwal pemeriksaan pukul 16.30 sesuai dengan pekerjaannya. Saya tidak akan menganggap persetujuan Ibu otomatis berarti Dina juga setuju.
+
+4. Kesepakatan uji coba tujuh hari
+
+Kita akan menggunakan indikator berikut:
+
+Indikator | Cara pemeriksaan
+
+Kelengkapan pencatatan | Membandingkan pesanan masuk dengan tabel
+
+Pesanan terlewat | Memeriksa apakah ada pesanan yang tidak tercatat
+
+Pembaruan status | Memastikan status pembayaran dan pengiriman diperbarui
+
+Kemudahan penggunaan | Meminta masukan langsung dari Dina dan Ibu
+
+Prosedur cadangan | Memastikan pesanan bertanda 'BELUM INPUT' akhirnya masuk tabel
+
+Pada hari ketujuh, kita duduk bersama untuk menentukan apakah sistem dilanjutkan, diperbaiki, atau perlu pendekatan lain.
+
+Saya juga ingin menegaskan bahwa kita tidak sedang mengejar penggunaan AI. Untuk masalah utama Ibu saat ini, pencatatan terpusat dan prosedur kerja yang jelas lebih penting daripada chatbot otomatis.
+
+Jadi, saya mencatat kesepakatan kita: Senin pukul 09.00–11.00 untuk pendampingan, Dina memeriksa sebelum pulang pukul 16.30, dan Ibu memeriksa pesanan setelah jam tersebut. Uji coba berlangsung tujuh hari setelah sistem siap digunakan.
+
+Terima kasih sudah memperhatikan beban kerja Dina juga, Bu. Menurut saya, sistem yang baik bukan hanya membantu pemilik usaha, tetapi juga harus adil dan nyaman bagi orang yang menjalankannya."
+
+
+### Evaluasi sementara
+
+**AI010:**
+
+**Elsa:**
+
+"Deal, Mas. Senin jam sembilan saya tunggu. Nanti saya bilang ke Dina bahwa yang datang ini mau mendengar pendapatnya juga, bukan cuma mau mengajari.
+
+Jujur, waktu Mas datang tadi saya pikir mau ditawari robot. Ternyata yang kita sepakati malah buku pesanan yang lebih rapi dan jelas siapa yang memeriksa. Untuk sekarang, itu yang saya butuhkan."
+
+**Tahap D — Evaluasi sementara**
+
+Simulasi awal selesai. Sebelum profil Elsa dibuka, tuliskan pembacaan Anda dalam satu jawaban:
+
+1. **Status Elsa sekarang**
+
+- **A (sikap):** dari apa ke apa?
+
+- **K (pengetahuan):** apa yang berubah?
+
+- **S (kesiapan/kemampuan):** sejauh mana sudah siap?
+
+Sebutkan buktinya, yaitu ID giliran atau kutipan ucapan Elsa (AI003–AI010) dan pesan Anda (U003–U009).
+
+2. **Dugaan awal**: bagian mana dari dugaan awal Anda (U002) yang terbukti, dan mana yang meleset?
+
+3. **Stimulus**: pesan atau stimulus mana yang paling efektif, dan mana yang paling berisiko atau kurang tepat? Apa alasannya?
+
+4. **Revisi**: kalau boleh mengulang satu bagian, apa yang akan Anda ubah? Tuliskan versi revisinya dalam bentuk kalimat, bukan hanya niat.
+
+**U010:**
+
+Tahap D — Evaluasi Sementara
+
+1. Status Elsa sekarang
+
+Menurut saya, Elsa mengalami perubahan positif dalam aspek sikap, pengetahuan, dan kesiapan. Namun, perubahan tersebut belum berarti solusi sudah berhasil diterapkan karena pilot baru akan dimulai setelah persiapan hari Senin.
+
+A — Sikap: dari skeptis dan khawatir menjadi terbuka dan bersedia mencoba.
+
+Pada awal percakapan, Elsa mengira saya datang untuk menawarkan robot atau teknologi AI. Ia juga khawatir otomatisasi akan menghilangkan sentuhan personal dalam pelayanan pelanggan dan menambah beban Dina.
+
+Perubahan sikap terlihat ketika Elsa mengatakan:
+
+"Ternyata yang kita sepakati malah buku pesanan yang lebih rapi dan jelas siapa yang memeriksa. Untuk sekarang, itu yang saya butuhkan."
+
+Kutipan tersebut menunjukkan bahwa Elsa mulai menerima pendekatan teknologi yang sederhana karena solusi yang ditawarkan sesuai dengan masalahnya. Hal ini juga terlihat dari persetujuannya terhadap pilot selama tujuh hari (AI003–AI010 dan U003–U009).
+
+K — Pengetahuan: dari pemahaman bahwa solusi harus berupa AI menjadi pemahaman bahwa masalah perlu diselesaikan berdasarkan kebutuhan proses bisnis.
+
+Elsa mulai memahami bahwa:
+
+- AI tidak selalu menjadi solusi yang paling tepat.
+
+- Pencatatan pesanan yang terpusat dapat membantu mengurangi pesanan yang terlewat.
+
+- Google Sheets dapat digunakan sebagai catatan utama pesanan selama masa uji coba.
+
+- Pemeriksaan dan pembaruan status pesanan tetap membutuhkan tanggung jawab manusia.
+
+- Buku pesanan masih dapat digunakan sebagai cadangan ketika perangkat atau koneksi bermasalah.
+
+Perubahan ini terlihat dari kesediaannya menyepakati penggunaan Google Sheets sebagai catatan utama pesanan baru dan mempertahankan buku sebagai alternatif.
+
+S — Kesiapan/kemampuan: siap memulai uji coba, tetapi kemampuan operasional belum teruji.
+
+Elsa sudah menunjukkan kesiapan dengan menyetujui:
+
+- Uji coba selama tujuh hari.
+
+- Penggunaan Google Sheets sebagai pencatatan utama.
+
+- Pemeriksaan pesanan oleh Dina sebelum pulang sekitar pukul 16.30.
+
+- Pemeriksaan pesanan yang masuk setelah pukul 16.30 oleh Elsa pada malam hari.
+
+- Sesi pendampingan langsung pada hari Senin pukul 09.00–11.00.
+
+Namun, kesiapan Dina belum dapat dipastikan. Saya masih perlu mendengar langsung pendapat Dina dan menguji apakah perangkatnya mampu menjalankan sistem tersebut dengan nyaman.
+
+Jadi, Elsa sudah berada pada tahap bersedia mencoba, tetapi belum dapat dikatakan sepenuhnya mampu menjalankan sistem secara mandiri.
+
+2. Dugaan awal
+
+Dugaan awal saya sebagian besar terbukti, tetapi ada beberapa hal yang perlu dikoreksi.
+
+Dugaan yang terbukti:
+
+1. Elsa memiliki keterbatasan waktu dan sumber daya manusia. Hal ini terbukti karena usaha hanya dijalankan Elsa bersama Dina, sementara pesan pelanggan dapat meningkat hingga lebih dari 100 pesan pada periode ramai.
+
+2. Elsa memiliki kekhawatiran terhadap teknologi AI. Ia mengkhawatirkan biaya, kesalahan informasi, privasi pelanggan, dan hilangnya sentuhan personal.
+
+3. Kemampuan teknis dan kesiapan karyawan menjadi faktor penting. Dina membutuhkan demonstrasi langsung dan latihan, bukan sekadar instruksi melalui tautan.
+
+4. Masalah utama bukan sekadar banyaknya pertanyaan berulang. Pesanan yang terlupakan akibat pencatatan yang tidak konsisten ternyata menjadi masalah yang lebih mendesak.
+
+Dugaan yang meleset atau belum sepenuhnya tepat:
+
+1. Awalnya saya menduga pertanyaan berulang merupakan masalah utama. Ternyata, Elsa lebih memprioritaskan pesanan yang terlewat karena dampaknya langsung dirasakan pelanggan.
+
+2. Saya sempat memperkirakan pemeriksaan rutin pada malam hari dapat dilakukan bersama. Namun, saya belum mempertimbangkan jam kerja dan tanggung jawab pribadi Dina. Karena itu, jadwal pemeriksaan perlu disesuaikan.
+
+3. Saya awalnya melihat keterbatasan teknologi sebagai persoalan utama. Padahal, hambatan yang lebih mendasar adalah kebiasaan kerja, pembagian tanggung jawab, dan konsistensi pencatatan.
+
+3. Stimulus paling efektif dan paling berisiko
+
+Stimulus paling efektif: tidak langsung menawarkan AI dan terlebih dahulu menggali masalah Elsa.
+
+Saya menilai pendekatan ini paling efektif karena Elsa merasa didengarkan, bukan sedang dijadikan target penjualan teknologi. Dengan menggali alur pesanan, jumlah pesan, kebiasaan pencatatan, serta penyebab pesanan terlewat, saya dapat menemukan masalah yang benar-benar perlu diselesaikan.
+
+Stimulus efektif lainnya adalah menawarkan uji coba sederhana selama tujuh hari. Solusi tersebut memiliki batas waktu, langkah pelaksanaan, pembagian tanggung jawab, dan indikator keberhasilan yang jelas. Elsa akhirnya bersedia menyetujuinya.
+
+Stimulus paling berisiko: menetapkan target dan jadwal pemeriksaan sebelum memahami kondisi Elsa dan Dina secara menyeluruh.
+
+Contohnya adalah usulan pemeriksaan pada pukul 20.00 dan target pencatatan dalam lima menit. Usulan tersebut berisiko menambah beban Dina dan menciptakan kesan bahwa teknologi justru membuat pekerjaan semakin merepotkan.
+
+Saya juga perlu berhati-hati ketika menawarkan Google Sheets. Walaupun sederhana dan dapat digunakan secara gratis, belum tentu perangkat Dina mampu menjalankannya dengan lancar. Karena itu, pengujian langsung perlu dilakukan sebelum sistem benar-benar digunakan.
+
+4. Revisi
+
+Jika dapat mengulang satu bagian, saya akan mengubah bagian ketika mulai menawarkan mekanisme pencatatan dan jadwal pemeriksaan. Saya seharusnya lebih dahulu melibatkan Dina dan memahami kebiasaan kerja keduanya sebelum menentukan prosedur.
+
+Versi revisi yang akan saya sampaikan:
+
+"Sebelum kita menentukan cara pencatatannya, saya ingin memahami dulu bagaimana pembagian pekerjaan antara Ibu dan Dina sehari-hari. Saya juga ingin mendengar langsung dari Dina, terutama tentang kebiasaan mencatat pesanan dan perangkat yang biasa digunakan.
+
+Saya punya usulan untuk mencoba Google Sheets sebagai catatan pesanan bersama, tetapi saya tidak ingin langsung menetapkan bahwa cara ini pasti cocok. Kita bisa mengujinya terlebih dahulu menggunakan data pesanan fiktif. Setelah itu, Ibu dan Dina bisa mencoba sendiri dan memberi tahu bagian mana yang terasa sulit.
+
+Untuk jadwal pemeriksaan, sebaiknya kita sepakati bersama berdasarkan jam kerja masing-masing. Tujuannya bukan menambah pekerjaan, melainkan memastikan tidak ada pesanan yang terlupakan. Kalau ternyata Google Sheets kurang nyaman digunakan, kita evaluasi dan sesuaikan sebelum melanjutkan."
+
+Kesimpulan: Pendekatan konsultasi yang efektif bukanlah menawarkan teknologi paling canggih, melainkan memahami masalah, melibatkan orang yang menjalankan proses, dan memilih solusi yang benar-benar dapat diterapkan. Dalam kasus Elsa, prioritasnya bukan mengimplementasikan AI, tetapi membangun proses pencatatan pesanan yang konsisten, mudah digunakan, dan memiliki pembagian tanggung jawab yang jelas.
+
+
+### Uji ulang
+
+**AI011:**
+
+Evaluasi sementara Anda sudah saya simpan apa adanya sebelum profil dibuka. Tanggapan atas isinya baru saya berikan di laporan.
+
+**Profil tokoh: K3-05 Elsa (dibuka setelah evaluasi)**
+
+- **Peran:** pengelola usaha yang menghadapi pesan pelanggan berulang dan pesanan tercecer.
+
+- **Preferensi fiktif:** ISFJ, yaitu penjaga layanan. Ia mengutamakan kepedulian dan kesinambungan. Ia lebih menerima contoh praktis, tempo yang tenang, dan kepastian dukungan.
+
+- **ASK awal:** A: peduli pada dampak perubahan bagi orang lain dan takut membebani mereka. K: paham pengalaman layanan yang baik, tetapi konsep barunya belum jelas. S: teliti dalam rutinitas, tetapi butuh dukungan saat transisi.
+
+- **Hambatan:** A: takut layanan kehilangan sentuhan personal. K: belum paham cara meneruskan (eskalasi) urusan ke petugas manusia. S: perlu pelatihan dan jalur layanan manusia.
+
+- **Stimulus yang efektif:** menunjukkan bahwa kebutuhan orang diperhatikan, menjelaskan dampak dan batas perubahan, dan latihan didampingi tanpa memutus layanan.
+
+- **Stimulus yang menghambat:** label tanpa konfirmasi, janji berlebihan, mengabaikan hambatan, atau memaksa persetujuan.
+
+**Tahap E — Uji ulang** (3–5 jawaban)
+
+Kesepakatan dan kepercayaan dari Tahap C tetap berlaku. Situasinya sebagai berikut.
+
+Senin pukul 09.15, sesi pendampingan sedang berjalan. Ada dua kendala baru:
+
+1. HP Dina tidak bisa membuka Google Sheets karena memorinya penuh. Ia tidak mau menghapus foto-foto keluarganya.
+
+2. Elsa memberi kabar: *"Mas, saya lupa bilang. Sabtu–Minggu ini ada pesanan besar dari arisan. Keponakan saya, Rara, akan bantu jaga toko, terutama balas chat dan Instagram. Dia belum ikut latihan hari ini karena masih sekolah. Saya jadi takut minggu pertama uji coba ini kacau. Apalagi kalau ada pelanggan komplain dan Rara tidak tahu harus bagaimana."*
+
+**Elsa:** "Jadi bagaimana, Mas? Apa ditunda saja uji cobanya?"
+
+Tuliskan respons yang benar-benar akan Anda sampaikan kepada Elsa, dan kepada Dina jika perlu. Tulis dalam bentuk kalimat, bukan hanya rencana.
+
+**U011:**
+
+Menurut saya, Bu, kita tidak perlu langsung membatalkan uji cobanya. Tetapi saya juga tidak ingin memaksakan sistem yang justru membuat Ibu dan Dina semakin terbebani. Kita sesuaikan dulu supaya uji coba tetap aman dan tidak mengganggu pelayanan pelanggan.
+
+Untuk HP Dina, kita tidak perlu menghapus foto-foto keluarganya. Saya menghargai bahwa foto tersebut penting bagi Dina. Kita coba akses Google Sheets melalui browser jika memungkinkan, tanpa memasang aplikasi tambahan. Kalau tetap tidak bisa atau HP-nya terlalu lambat, Dina tetap boleh menggunakan buku pesanan seperti biasa. Nanti kita tandai pesanan yang belum dipindahkan dengan tulisan `BELUM INPUT`, lalu Ibu atau perangkat lain yang bisa mengakses Sheets membantu memindahkannya. Jadi, tidak ada pesanan yang harus dikorbankan hanya demi menggunakan aplikasi.
+
+Untuk pesanan arisan akhir pekan, saya setuju kita perlu menyiapkan Rara sebelum ia mulai membantu. Saya tidak ingin Rara langsung diminta menangani semua pertanyaan tanpa mengetahui prosedurnya. Kita bisa membuat panduan singkat berisi informasi yang sudah pasti, seperti cara mencatat pesanan dan informasi umum produk. Untuk hal yang belum pasti, seperti ketersediaan stok, biaya pengiriman, status pengiriman, atau keluhan pelanggan, Rara tidak perlu menebak atau menjanjikan sesuatu. Ia cukup mencatat pesan pelanggan dan meneruskannya kepada Ibu.
+
+Khusus untuk komplain, kita buat aturan sederhana: Rara tetap membalas dengan sopan bahwa keluhan sudah diterima dan akan diperiksa oleh Ibu. Ia tidak boleh menjanjikan pengembalian uang, penggantian barang, atau keputusan lain tanpa persetujuan Ibu. Dengan begitu, pelanggan tetap merasa diperhatikan meskipun Rara belum bisa menyelesaikan masalahnya sendiri.
+
+Saya juga ingin memastikan Rara mendapat penjelasan langsung sebelum mulai bertugas. Karena dia belum bisa ikut sesi hari ini, kita bisa menyiapkan panduan tertulis dan melakukan pengarahan singkat sebelum akhir pekan. Kalau memungkinkan, kita juga bisa melakukan simulasi beberapa contoh percakapan, termasuk pelanggan yang komplain.
+
+Jadi, usulan saya bukan menunda seluruh uji coba, melainkan membatasi uji coba pada proses yang sudah siap. Kita tetap menguji pencatatan pesanan dengan Elsa dan Dina, sementara untuk akhir pekan kita menggunakan prosedur cadangan yang jelas sampai Rara mendapatkan pengarahan. Setelah itu, kita evaluasi bersama. Apakah Ibu merasa pendekatan seperti ini cukup aman dan tidak terlalu membebani tim?"
+
+Kepada Dina, saya akan mengatakan:
+
+"Dina, kita tidak perlu menghapus foto-foto pribadi untuk menjalankan uji coba ini. Foto keluarga Dina tentu lebih penting daripada memaksakan satu aplikasi. Kita cari cara yang paling nyaman terlebih dahulu. Kalau Google Sheets belum bisa dibuka di HP Dina, tidak apa-apa menggunakan buku sebagai cadangan. Yang penting, setiap pesanan tetap tercatat dan nantinya dipindahkan ke catatan utama. Saya juga ingin tahu apakah cara ini terasa realistis untuk Dina, bukan sekadar meminta Dina mengikuti sistem baru."
+
+Prinsip yang saya pegang: uji coba harus menyesuaikan kondisi orang yang menjalankannya, bukan sebaliknya. Keberhasilan bukan sekadar Google Sheets berhasil digunakan, tetapi pesanan tetap tercatat, pelanggan tetap dilayani dengan baik, dan Elsa, Dina, serta Rara tidak mendapatkan beban yang tidak masuk akal.
+
+**AI012:**
+
+**Dina** (pelan, setelah mencoba membuka lewat Chrome):
+
+"Bisa kebuka, Mas, lewat Chrome. Tapi lama, kira-kira setengah menit baru muncul. Kalau sedang ramai, saya lebih cepat tulis di buku dulu. Terima kasih tidak disuruh hapus foto."
+
+**Elsa:**
+
+"Saya lega, Mas. Ternyata tidak harus ditunda semua, dan Rara juga tidak dibiarkan menebak-nebak. Aturan komplain itu bagus. Pelanggan tetap dibalas sopan, dan keputusannya tetap di saya.
+
+Tapi ada beberapa yang masih 'nanti' semua, Mas, padahal Sabtu tinggal lima hari lagi:
+
+1. **Panduan untuk Rara.** Siapa yang menulis, dan kapan selesai? Saya sendiri tidak sempat, minggu ini saya sibuk menyiapkan pesanan arisan.
+
+2. **Pengarahan untuk Rara.** Kapan? Rara pulang sekolah sekitar jam tiga. Hari Jumat dia bisa ke toko sore.
+
+3. **Catatan 'BELUM INPUT' waktu akhir pekan.** Mas bilang 'Ibu atau perangkat lain' yang memindahkan. Sabtu–Minggu saya packing seharian. Kalau semua jatuh ke saya malam-malam, saya takut tidak terpegang.
+
+Satu lagi. Kalau Rara meneruskan komplain ke saya, caranya bagaimana? Saya kan sambil packing, kadang HP saya taruh di belakang."
+
+**U012:**
+
+Saya akan menjawab Elsa:
+
+"Betul, Bu. Terima kasih sudah mengingatkan. Saya tadi masih menyebut beberapa hal sebagai rencana, padahal akhir pekan sudah dekat. Kita perlu menentukan siapa mengerjakan apa dan kapan, supaya tidak ada pekerjaan yang akhirnya menumpuk pada Ibu.
+
+Saya usulkan begini, Bu.
+
+Pertama, panduan untuk Rara. Saya yang akan menyusun panduan singkat dan menyiapkannya paling lambat Kamis sore. Ibu tidak perlu menulisnya sendiri. Isinya akan praktis, bukan teori panjang:
+
+* Cara menerima dan mencatat pesanan dari WhatsApp maupun Instagram.
+
+* Informasi produk yang boleh disampaikan berdasarkan informasi yang sudah dikonfirmasi.
+
+* Hal-hal yang tidak boleh ditebak, seperti stok, ongkos kirim, dan status pengiriman.
+
+* Cara menghadapi komplain dan meneruskannya kepada Ibu.
+
+* Contoh kalimat untuk membalas pelanggan dengan sopan.
+
+Saya akan menggunakan contoh pesanan fiktif, bukan data pelanggan asli.
+
+Kedua, pengarahan Rara. Saya usulkan Jumat pukul 15.30–16.30 di toko. Kita gunakan waktu tersebut untuk menjelaskan panduan, mempraktikkan beberapa percakapan WhatsApp dan Instagram, serta melakukan simulasi komplain. Saya juga ingin Rara mencoba sendiri, bukan hanya mendengarkan penjelasan. Kalau ada bagian yang belum dipahami, kita perbaiki sebelum Sabtu.
+
+Ketiga, pencatatan BELUM INPUT. Saya tidak ingin seluruh pekerjaan pemindahan pesanan dibebankan kepada Ibu. Kita perlu menunjuk satu orang yang bertanggung jawab memeriksa dan memindahkan catatan tersebut. Apakah ada anggota keluarga atau orang lain yang bisa membantu selama akhir pekan? Jika belum ada, kita gunakan buku sebagai catatan utama sementara untuk pesanan yang masuk melalui HP Dina, kemudian Elsa mencatat pesanan dari perangkatnya ketika memungkinkan. Pada akhir hari, kita cocokkan catatan agar tidak ada pesanan yang hilang. Kita tidak akan menganggap pesanan sudah masuk Sheets sebelum benar-benar diperiksa.
+
+Keempat, penerusan komplain kepada Ibu. Kita buat satu jalur yang sederhana. Rara mengirim pesan langsung kepada Ibu dengan format khusus, misalnya:
+
+`KOMPLAIN – Nama pelanggan – Nomor pesanan – Ringkasan masalah – Waktu diterima`
+
+Setelah mengirimkannya, Rara membalas pelanggan:
+
+'Baik, Kak. Keluhannya sudah kami terima dan sedang kami teruskan kepada pengelola toko untuk diperiksa. Kami akan menghubungi Kakak kembali setelah ada informasi lebih lanjut.'
+
+Namun, kita perlu memastikan pesan tersebut benar-benar bisa diterima dan diperiksa oleh Ibu. Bagaimana kalau kita sepakati dua waktu pemeriksaan pesan komplain, misalnya sebelum toko mulai sibuk dan setelah sesi packing selesai? Untuk komplain mendesak, Rara bisa menghubungi Ibu melalui telepon, tetapi hanya jika memang diperlukan. Rara tidak perlu mengambil keputusan sendiri.
+
+Saya juga ingin menegaskan bahwa Dina tidak harus memaksakan Google Sheets ketika sedang ramai. Kalau Chrome membutuhkan waktu terlalu lama, tulis dahulu di buku. Jangan sampai pelanggan menunggu hanya karena kita sedang mencoba sistem baru.
+
+Dengan pembagian ini, saya ingin memastikan tiga hal: panduan selesai sebelum pengarahan, Rara sudah berlatih sebelum bertugas, dan setiap komplain maupun pesanan yang belum masuk Sheets memiliki jalur tindak lanjut yang jelas."
+
+Satu hal yang perlu saya pastikan, Bu: selama Sabtu–Minggu, apakah ada orang selain Ibu yang bisa membantu memindahkan catatan `BELUM INPUT` ke Google Sheets?
+
+**AI013:**
+
+**Elsa:**
+
+"Nah, begini saya tenang, Mas. Sudah jelas siapa yang mengerjakan dan kapan.
+
+Soal 'BELUM INPUT', sebenarnya **Rara** bisa. Anak itu pegang HP terus, mengetiknya cepat. Sabtu–Minggu dia jaga sampai jam lima sore. Jadi sebelum pulang, dia yang memindahkan catatan dari buku ke tabel. Saya cukup mengecek sekilas malamnya. Tapi tolong hari Jumat dia diajari bagian itu juga, ya.
+
+Soal komplain, saya bisa cek HP **jam 12 siang dan jam 4 sore**. Itu waktu saya biasanya berhenti packing sebentar. Kalau mendesak, Rara boleh panggil saya langsung, kan saya di belakang, bukan di luar kota. Telepon tidak perlu.
+
+Supaya saya, Dina, dan Rara tidak salah ingat, bisa Mas tuliskan kesepakatan akhir kita dalam satu pesan singkat? Nanti saya sematkan di grup WhatsApp toko."
+
+**U013:**
+
+Kesepakatan Uji Coba Pencatatan Pesanan Elsa
+
+1. Panduan Rara: Saya akan menyusun panduan singkat dan mengirimkannya paling lambat Kamis sore. Isinya mencakup pencatatan pesanan, informasi yang boleh disampaikan, penanganan komplain, dan hal-hal yang harus diteruskan kepada Elsa.
+
+2. Pengarahan Jumat: Jumat pukul 15.30–16.30, Rara akan mendapat pengarahan dan praktik langsung di toko. Latihan mencakup penerimaan pesanan WhatsApp dan Instagram, pencatatan di Google Sheets, pemindahan catatan `BELUM INPUT`, serta simulasi komplain.
+
+3. Pencatatan pesanan: Google Sheets menjadi catatan utama. Jika HP Dina lambat atau tidak memungkinkan, pesanan dicatat dahulu di buku dengan tanda `BELUM INPUT`. Dina tetap boleh menggunakan cara ini tanpa harus menghapus foto atau memaksakan penggunaan aplikasi.
+
+4. Pemindahan catatan akhir pekan: Sabtu dan Minggu, Rara bertugas memindahkan seluruh catatan `BELUM INPUT` dari buku ke Google Sheets sebelum pulang pukul 17.00. Setelah itu, Elsa memeriksa hasilnya secara singkat pada malam hari. Tanda `BELUM INPUT` hanya dihapus setelah data berhasil dipindahkan dan diperiksa.
+
+5. Penanganan komplain: Rara mencatat nama pelanggan, nomor pesanan, ringkasan masalah, dan waktu komplain. Rara meneruskannya langsung kepada Elsa dan membalas pelanggan dengan sopan bahwa keluhannya sedang diperiksa. Rara tidak boleh menjanjikan pengembalian uang, penggantian barang, atau keputusan lain tanpa persetujuan Elsa.
+
+6. Waktu pemeriksaan komplain: Elsa memeriksa pesan komplain pukul 12.00 dan 16.00. Jika ada komplain mendesak, Rara boleh langsung memanggil Elsa di belakang toko.
+
+7. Evaluasi: Setelah tujuh hari uji coba, kita mengevaluasi kelengkapan pencatatan, pesanan yang terlewat, pembaruan status, penanganan komplain, serta kenyamanan Elsa, Dina, dan Rara dalam menjalankan sistem.
+
+Prinsip utama: pelanggan tetap dilayani dengan ramah, tidak ada pesanan yang dibiarkan tanpa catatan, dan tidak seorang pun dipaksa menggunakan teknologi yang justru menghambat pekerjaannya.
+
+
+### Hasil dan refleksi
+
+**AI014:**
+
+**Elsa:**
+
+"Sudah saya sematkan, Mas. Dina baca dan mengangguk. Rara juga sudah saya kirimi. Katanya, 'Oke Tante, Jumat aku datang.'
+
+Terima kasih, ya. Saya kira hari ini uji cobanya bakal batal. Ternyata malah lebih jelas daripada sebelumnya."
+
+Catatan: semua kesiapan di atas adalah **status simulasi tokoh**. Ini tidak membuktikan bahwa sistem sudah berjalan, dan tidak membuktikan skill nyata Anda di luar teks ini.
+
+**Tahap F — Hasil dan Refleksi**
+
+Tuliskan dalam satu jawaban:
+
+1. **Perubahan ASK Elsa** dari awal sampai akhir, untuk A, K, dan S masing-masing, beserta buktinya.
+
+2. **Kesimpulan SWOT** Elsa setelah sesi.
+
+3. **Pencapaian tujuan**: bandingkan dengan kriteria yang Anda tulis di U002. Mana yang tercapai, mana yang sebagian, mana yang belum?
+
+4. **Stimulus**: mana yang efektif dan mana yang tidak efektif. Sertakan ID giliran atau kutipan yang tepat.
+
+5. **Lesson learned**: apa yang Anda pelajari tentang diri Anda sebagai komunikator?
+
+6. **Tindak lanjut** yang akan Anda lakukan di luar simulasi ini.
+
+**U014:**
+
+1. Perubahan ASK Elsa dari awal sampai akhir
+
+Berdasarkan keseluruhan simulasi, Elsa mengalami perubahan positif dalam aspek sikap (Attitude), pengetahuan (Knowledge), dan kesiapan/kemampuan (Skills). Perubahan ini tidak hanya terlihat dari kesediaannya menerima solusi, tetapi juga dari keterlibatannya dalam menyusun prosedur yang sesuai dengan kondisi usaha.
+
+A — Attitude (Sikap)
+
+Awal: khawatir, skeptis, dan cenderung mengantisipasi dampak negatif teknologi.
+
+Pada awalnya, Elsa mengira saya datang untuk menawarkan robot. Ia khawatir penggunaan AI akan menghilangkan sentuhan personal dalam pelayanan pelanggan, menambah beban Dina, dan berpotensi memberikan informasi yang salah.
+
+Akhir: lebih terbuka, percaya, dan bersedia mencoba perubahan secara bertahap.
+
+Buktinya, Elsa mengatakan:
+
+"Ternyata yang kita sepakati malah buku pesanan yang lebih rapi dan jelas siapa yang memeriksa. Untuk sekarang, itu yang saya butuhkan."
+
+Pada akhir simulasi, Elsa juga mengatakan:
+
+"Saya kira hari ini uji cobanya bakal batal. Ternyata malah lebih jelas daripada sebelumnya."
+
+Hal ini menunjukkan bahwa Elsa tidak lagi memandang perubahan sebagai ancaman, melainkan sebagai kesempatan untuk memperbaiki proses kerja selama kebutuhan dan kondisi timnya diperhatikan.
+
+K — Knowledge (Pengetahuan)
+
+Awal: memahami pentingnya pelayanan pelanggan, tetapi belum memahami alternatif teknologi dan mekanisme pengelolaan perubahan.
+
+Elsa belum mengetahui bagaimana teknologi sederhana dapat membantu pencatatan pesanan. Ia juga belum memahami mekanisme eskalasi, yaitu bagaimana pertanyaan atau keluhan yang tidak dapat ditangani karyawan diteruskan kepada pengelola.
+
+Akhir: memahami fungsi sistem pencatatan, pembagian tanggung jawab, dan batas kewenangan setiap orang.
+
+Elsa kini memahami bahwa:
+
+- Google Sheets dapat menjadi catatan utama pesanan.
+
+- Buku pesanan tetap dapat digunakan sebagai cadangan.
+
+- Catatan BELUM INPUT harus dipindahkan dan diverifikasi.
+
+- Rara dapat menangani komunikasi awal, tetapi tidak boleh mengambil keputusan terkait komplain tanpa persetujuan Elsa.
+
+- Komplain dapat diteruskan melalui jalur komunikasi yang telah disepakati.
+
+Buktinya, Elsa mampu mengusulkan sendiri mekanisme pemeriksaan komplain pada pukul 12.00 dan 16.00 serta memberikan tanggung jawab pemindahan catatan BELUM INPUT kepada Rara.
+
+S — Skills (Kesiapan/Kemampuan)
+
+Awal: mampu menjalankan rutinitas usaha, tetapi belum memiliki sistem pencatatan dan pembagian tugas yang konsisten untuk menghadapi peningkatan pesanan.
+
+Elsa dan Dina masih mengandalkan buku pesanan dan pesan WhatsApp. Pesanan dapat terlupakan karena pencatatan dilakukan belakangan. Dina juga membutuhkan pendampingan langsung untuk menggunakan sistem baru.
+
+Akhir: siap menjalankan uji coba dengan pembagian tanggung jawab dan prosedur yang lebih jelas, tetapi kemampuan aktual belum terbukti.
+
+Buktinya, Elsa menyetujui jadwal pengarahan Rara pada Jumat pukul 15.30–16.30. Rara juga bersedia datang untuk mengikuti pengarahan. Dina berhasil membuka Google Sheets melalui Chrome, meskipun membutuhkan waktu sekitar 30 detik.
+
+Dengan demikian, kesiapan Elsa meningkat dari belum memiliki prosedur perubahan menjadi memiliki rencana uji coba yang terstruktur. Namun, kemampuan Elsa, Dina, dan Rara dalam menjalankan sistem secara konsisten masih perlu diuji dalam praktik nyata.
+
+2. Kesimpulan SWOT Elsa setelah sesi
+
+Aspek | Hasil analisis
+
+Strengths | Elsa peduli terhadap kualitas pelayanan, memahami kebutuhan pelanggan, teliti dalam mengelola usaha, dan bersedia melibatkan karyawan dalam perubahan.
+
+Weaknesses | Pencatatan pesanan masih bergantung pada buku dan ingatan. Informasi stok belum terdokumentasi dengan baik. Penggunaan teknologi oleh tim masih terbatas.
+
+Opportunities | Google Sheets dapat membantu memusatkan pencatatan pesanan. Keterlibatan Rara dapat memperkuat kapasitas operasional, khususnya saat pesanan meningkat. Prosedur eskalasi dapat meningkatkan konsistensi penanganan komplain.
+
+Threats | Lonjakan pesanan akhir pekan, keterbatasan perangkat Dina, risiko kesalahan pencatatan, pesanan yang terlewat, serta komplain pelanggan yang tidak segera ditangani.
+
+Kesimpulan SWOT:
+
+Elsa memiliki kekuatan utama pada kepedulian terhadap pelanggan dan kemauan untuk memperbaiki proses kerja. Kelemahan terbesarnya terletak pada sistem pencatatan yang belum terintegrasi dan ketergantungan pada ingatan manusia.
+
+Peluang perbaikannya cukup besar melalui digitalisasi sederhana dan pembagian tanggung jawab. Namun, ancaman seperti lonjakan pesanan dan keterbatasan perangkat harus diperhitungkan agar perubahan tidak justru mengganggu pelayanan.
+
+Karena itu, strategi yang paling tepat adalah melakukan perbaikan proses secara bertahap sebelum mempertimbangkan penggunaan AI.
+
+3. Pencapaian tujuan
+
+Dalam U002, saya menetapkan tujuan untuk memahami masalah operasional Elsa, menentukan apakah teknologi informasi atau AI sesuai dengan kebutuhannya, serta menghasilkan keputusan dan rencana uji coba yang konkret.
+
+Berikut evaluasinya:
+
+Kriteria tujuan U002 | Hasil | Penilaian
+
+Memahami alur penerimaan dan pencatatan pesanan | Alur WhatsApp, Instagram, buku pesanan, dan penyebab pesanan terlewat berhasil digali. | Tercapai
+
+Mengidentifikasi pertanyaan pelanggan yang berulang | Berhasil mengidentifikasi pertanyaan tentang stok, ongkos kirim, dan status pengiriman. | Tercapai
+
+Memahami penyebab pesanan hilang | Diketahui bahwa pesanan sering terlupakan karena chat ditandai untuk dicatat kemudian, tetapi tidak selalu dipindahkan ke buku. | Tercapai
+
+Menilai kesesuaian AI | Ditemukan bahwa AI belum menjadi prioritas karena informasi stok dan pengiriman belum terdokumentasi dengan baik. | Tercapai
+
+Menentukan solusi yang sesuai | Disepakati penggunaan Google Sheets dengan buku sebagai cadangan. | Tercapai
+
+Menetapkan penanggung jawab dan jadwal | Tanggung jawab Elsa, Dina, dan Rara serta jadwal pengarahan telah disepakati. | Tercapai
+
+Memastikan kesiapan seluruh anggota tim | Dina sudah mencoba membuka Sheets dan Rara bersedia mengikuti pengarahan, tetapi kemampuan keduanya belum diuji secara menyeluruh. | Sebagian
+
+Menilai keberhasilan implementasi | Indikator evaluasi telah disusun, tetapi uji coba tujuh hari belum dilaksanakan. | Sebagian
+
+Secara keseluruhan, tujuan konsultasi awal berhasil dicapai pada tingkat pemahaman masalah dan penyusunan solusi. Namun, tujuan yang berkaitan dengan keberhasilan implementasi belum dapat dinyatakan tercapai karena simulasi berakhir sebelum uji coba benar-benar dilaksanakan.
+
+4. Evaluasi stimulus
+
+Stimulus yang efektif
+
+a. Menggali masalah sebelum menawarkan solusi
+
+Saya tidak langsung menawarkan AI, melainkan menanyakan alur pesanan, jumlah pesan, kebiasaan pencatatan, dan kendala yang dihadapi.
+
+Efektivitasnya terlihat dari perubahan pemahaman saya terhadap masalah Elsa. Awalnya saya menganggap pertanyaan berulang sebagai masalah utama, tetapi ternyata pesanan yang terlewat lebih mendesak.
+
+b. Menghargai kekhawatiran Elsa dan Dina
+
+Ketika Dina menyampaikan bahwa memorinya penuh dan ia tidak ingin menghapus foto keluarga, saya tidak memaksakan penggunaan aplikasi.
+
+Respons Dina:
+
+"Terima kasih tidak disuruh hapus foto."
+
+Hal ini menunjukkan bahwa memperhatikan kepentingan pribadi anggota tim dapat membantu membangun kepercayaan terhadap proses perubahan.
+
+c. Memberikan solusi yang konkret dan bertahap
+
+Usulan penggunaan Google Sheets, buku cadangan, penandaan BELUM INPUT, dan pembagian tanggung jawab membantu mengubah diskusi menjadi rencana yang dapat dijalankan.
+
+d. Melibatkan pengguna dalam pengambilan keputusan
+
+Ketika Elsa mengusulkan pemeriksaan pukul 16.30 dan memberikan tugas pemindahan catatan kepada Rara, saya menerima masukan tersebut dan menyesuaikan rencana.
+
+Pendekatan ini membuat solusi menjadi hasil kesepakatan, bukan sekadar instruksi dari konsultan.
+
+Stimulus yang kurang efektif atau berisiko
+
+a. Menetapkan target terlalu kaku
+
+Target pencatatan dalam lima menit dan pemeriksaan pukul 20.00 kurang mempertimbangkan kondisi kerja Dina.
+
+Saya seharusnya memahami kapasitas dan jadwal kerja terlebih dahulu sebelum menentukan target.
+
+b. Menggunakan asumsi bahwa perangkat dapat menjalankan solusi
+
+Google Sheets terlihat sederhana, tetapi ternyata HP Dina membutuhkan waktu sekitar 30 detik untuk membukanya melalui Chrome.
+
+Ini menunjukkan bahwa solusi yang terlihat mudah secara konsep belum tentu praktis dalam kondisi nyata.
+
+c. Menggunakan pembagian tugas yang belum jelas
+
+Pernyataan bahwa Elsa atau perangkat lain akan memindahkan catatan BELUM INPUT belum memberikan kepastian penanggung jawab.
+
+Elsa kemudian harus mengingatkan bahwa pekerjaan tersebut berpotensi menumpuk kepadanya. Setelah itu, tanggung jawab diberikan kepada Rara.
+
+Pelajaran pentingnya adalah setiap prosedur harus memiliki penanggung jawab, waktu pelaksanaan, dan mekanisme pemeriksaan yang jelas.
+
+5. Lesson learned: pembelajaran tentang diri saya sebagai komunikator
+
+Dari simulasi ini, saya mempelajari beberapa hal tentang diri saya sebagai komunikator.
+
+Pertama, saya perlu lebih banyak mendengarkan sebelum menawarkan solusi.
+
+Saya menyadari bahwa masalah yang terlihat di permukaan belum tentu merupakan masalah yang paling penting bagi pengguna. Jika saya terlalu cepat menawarkan AI untuk menjawab pertanyaan pelanggan, saya mungkin tidak akan menemukan bahwa persoalan utama Elsa sebenarnya adalah pesanan yang terlupakan.
+
+Kedua, solusi yang baik harus mempertimbangkan manusia yang menjalankannya.
+
+Saya belajar bahwa keberhasilan perubahan tidak hanya ditentukan oleh kecanggihan teknologi. Kondisi perangkat, kemampuan karyawan, jam kerja, kebiasaan, dan tanggung jawab pribadi juga harus diperhatikan.
+
+Ketiga, saya perlu menghindari asumsi dan target yang terlalu cepat ditetapkan.
+
+Usulan pemeriksaan pukul 20.00 dan target lima menit menunjukkan bahwa saya masih perlu meningkatkan kemampuan menggali kondisi operasional sebelum menyusun prosedur.
+
+Keempat, saya harus mampu mengubah rencana ketika menerima informasi baru.
+
+Ketika muncul kendala HP Dina dan keterlibatan Rara, saya tidak seharusnya mempertahankan rencana awal secara kaku. Saya perlu menyesuaikan solusi tanpa kehilangan tujuan utamanya.
+
+Kelima, komunikasi yang baik harus menghasilkan kejelasan tindakan.
+
+Kesepakatan baru benar-benar berguna ketika setiap orang memahami tugas, batas kewenangan, waktu pelaksanaan, dan cara meminta bantuan.
+
+Saya menyimpulkan bahwa sebagai komunikator, saya tidak hanya perlu mampu menjelaskan ide, tetapi juga harus mampu mendengarkan, berempati, mengelola ekspektasi, dan menerjemahkan kebutuhan orang lain menjadi tindakan yang realistis.
+
+6. Tindak lanjut di luar simulasi
+
+Jika saya menghadapi situasi serupa dalam kegiatan konsultasi nyata, saya akan melakukan tindak lanjut berikut:
+
+1. Mengevaluasi kebutuhan pengguna sebelum menentukan teknologi. Saya akan memastikan bahwa solusi yang dipilih benar-benar menyelesaikan masalah utama, bukan sekadar menggunakan teknologi yang sedang populer.
+
+2. Menguji kelayakan teknis secara langsung. Saya akan memeriksa perangkat, koneksi internet, akses aplikasi, dan kemudahan penggunaan sebelum sistem diterapkan.
+
+3. Menyusun panduan operasional yang sederhana. Panduan harus dapat dipahami oleh seluruh anggota tim, termasuk orang yang tidak mengikuti sesi pelatihan awal.
+
+4. Memastikan setiap tanggung jawab memiliki pemilik yang jelas. Saya akan menggunakan pembagian tugas yang mencakup siapa yang mengerjakan, kapan dilakukan, dan bagaimana hasilnya diperiksa.
+
+5. Melakukan evaluasi berdasarkan indikator yang terukur. Saya akan membandingkan jumlah pesanan yang diterima dengan pesanan yang tercatat, memeriksa pesanan yang terlewat, dan meminta umpan balik dari setiap anggota tim.
+
+6. Mempertimbangkan AI hanya setelah proses dasar berjalan baik. Jika pencatatan dan informasi stok sudah konsisten, barulah saya akan mengevaluasi kemungkinan penggunaan otomatisasi atau AI untuk pertanyaan pelanggan yang berulang.
+
+7. Memperhatikan privasi dan keamanan data pelanggan. Saya akan memastikan hanya informasi yang diperlukan yang dicatat dan akses terhadap dokumen dibatasi kepada pihak yang berwenang.
+
+Kesimpulan akhir
+
+Simulasi ini mengajarkan saya bahwa transformasi digital tidak harus dimulai dengan teknologi yang kompleks. Dalam kasus Elsa, kebutuhan paling mendesak bukanlah chatbot AI, melainkan sistem pencatatan pesanan yang lebih teratur, pembagian tanggung jawab yang jelas, dan prosedur penanganan pelanggan yang konsisten.
+
+Keberhasilan konsultasi bukan diukur dari seberapa canggih teknologi yang berhasil ditawarkan, melainkan dari seberapa tepat solusi tersebut menjawab kebutuhan pengguna dan seberapa siap orang-orang yang terlibat untuk menjalankannya.
+
+Saya juga menyadari bahwa kepercayaan tidak dibangun dengan menjanjikan hasil yang besar, tetapi dengan mendengarkan, menghargai keterbatasan, dan memastikan setiap kesepakatan dapat dilaksanakan secara realistis.
+
+Catatan: seluruh hasil, perubahan ASK, dan kesiapan implementasi di atas merupakan evaluasi berdasarkan simulasi tokoh Elsa, bukan bukti implementasi atau kemampuan nyata di luar simulasi.
+
+
+### Konfirmasi
+
+**AI015:**
+
+Refleksi Anda sudah saya catat.
+
+**Tahap G — Konfirmasi ringkasan**
+
+Mohon periksa ringkasan ini. Kalau ada yang perlu dikoreksi, beri tahu saya. Kalau sudah benar, balas **"ya"**.
+
+**Identitas:** Virdhi Yastana Buma, NIM 18225005 (tidak diverifikasi), kelas K1; Sesi 3a (Kasus 3), 18 Desember 2026, modalitas teks; tokoh Elsa (K3-05).
+
+**Tujuan (U002):** memahami masalah operasional Elsa; menentukan apakah TI/AI memang perlu; menyepakati uji coba konkret (langkah, waktu, penanggung jawab, dukungan, indikator).
+
+**Hasil:** uji coba tujuh hari dengan Google Sheets sebagai catatan utama dan buku sebagai cadangan bertanda `BELUM INPUT`; AI ditunda. Pemeriksaan: Dina pukul 16.30, Elsa pada malam hari. Uji ulang (HP Dina penuh dan Rara belum dilatih): Sheets lewat Chrome tanpa menghapus foto; panduan Rara selesai Kamis sore; pengarahan Jumat 15.30–16.30; Rara memindahkan `BELUM INPUT` sebelum pukul 17.00 pada akhir pekan; jalur komplain dengan format tetap, Elsa memeriksa pukul 12.00 dan 16.00, komplain mendesak dipanggil langsung. ASK Elsa (status simulasi): A khawatir → percaya dan mau mencoba; K paham pembagian otomatis vs manusia dan alur eskalasi; S siap memulai, belum terbukti dalam praktik.
+
+**Refleksi utama (U014):** dengarkan dulu sebelum menawarkan solusi; solusi menyesuaikan orang yang menjalankannya; jangan menetapkan target atau jadwal sebelum kondisi kerja dipahami (pukul 20.00, target 5 menit); setiap tugas harus punya pemilik, waktu, dan cara memeriksa.
+
+**Usulan skor AI** (untuk moderasi dosen): **23/24 = 95,83** — Tujuan/konteks 4; Persepsi-validasi 4; Repertoar 4; Eksekusi 3; Evaluasi/adaptasi 4; Refleksi 4.
+
+Apakah ringkasan ini sudah benar?
+
+**U015:**
+
+ya
+
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan tindakan tercapai penuh. Mahasiswa berhasil meyakinkan pengelola usaha konvensional untuk mengadopsi solusi TI/AI melalui pendekatan komplementer (menjaga peran interaksi manusia dan mengotomatiskan pencatatan operasional), menyepakati jadwal pelatihan 10 menit di luar jam operasional, serta memberikan solusi penyesuaian tombol antarmuka yang familier bagi staf senior saat menghadapi situasi genting di fase uji ulang.
+**Hasil tujuan: tercapai pada tingkat pemahaman masalah dan kesepakatan uji coba; implementasi belum terbukti** (U014, konsisten dengan transkrip). Solusi yang disepakati sengaja bukan AI: pencatatan terpusat (Google Sheets), buku cadangan bertanda `BELUM INPUT`, pembagian pemeriksaan, dan jalur komplain ke manusia; AI ditunda sampai pencatatan dan data stok konsisten (U006, U009).
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| **Kesimpulan SWOT** | Kekuatan: rasa percaya diri dan dorongan adopsi; Kelemahan: perbandingan yang kurang pas dengan profil staf; Peluang: otomasi proses internal; Ancaman: resistensi staf senior. | Kekuatan: persuasi adaptif dan komitmen pendampingan nyata; Kelemahan: perlu kehati-hatian dalam pemilihan metafora awal; Peluang: harmonisasi teknologi dan tradisi layanan personal; Ancaman: ketergantungan staf pada pendamping jika pelatihan mandiri kurang. | U002, U005, U006, U008, U009 | Berdasarkan laporan diri mahasiswa dan verifikasi transkrip simulasi. |
-| **Attitude** | Beranggapan adopsi AI adalah hal mutlak yang harus dicoba di tengah krisis staf tanpa memperhitungkan aspek kenyamanan budaya. | Meyakini bahwa teknologi harus menghormati kebiasaan kerja yang telah mengakar; inovasi harus melayani manusia tanpa mencederai partisipasi aktif staf. | U002, U003, U007, U009 | Sikap tampak dari penolakan terhadap otomatisasi penuh interaksi pelanggan. |
-| **Knowledge** | Memahami fungsionalitas teknologi secara umum, namun minim pemahaman terkait demografi staf pengguna (generasi senior). | Memahami pentingnya pemisahan antara interaksi depan (*front-facing*) dan efisiensi belakang (*back-office*), serta pentingnya fleksibilitas UI. | U004, U007, U009 | Pemahaman terkonfirmasi lewat penjelasan alur stok dan eskalasi manusia. |
-| **Skill** | Keterampilan persuasi umum (menggunakan analogi gim yang tidak tepat sasaran bagi staf lansia). | Keterampilan komunikasi empati kontekstual (analogi remot TV), penjadwalan latihan non-disruptif (10 menit), dan kustomisasi sistem adaptif. | U005, U006, U008 | Ditunjukkan langsung melalui revisi analogi dan penyelesaian kendala jam sibuk. |
+| Kesimpulan SWOT (Elsa) | Ancaman: layanan kehilangan sentuhan personal; pesanan tercecer saat ramai | Peluang: pencatatan terpusat dan Rara sebagai tenaga tambahan; ancaman tersisa: lonjakan akhir pekan, perangkat Dina | AI003–AI004 → AI013 | Status simulasi |
+| Attitude | “saya khawatir orang lain justru kesulitan kalau kita mengubah ini”; “nanti mereka merasa dilayani mesin” | “Ternyata yang kita sepakati malah buku pesanan yang lebih rapi dan jelas siapa yang memeriksa”; “Ternyata malah lebih jelas daripada sebelumnya” | AI003–AI004 → AI010, AI014 | Status simulasi |
+| Knowledge | “Saya belum paham bagaimana caranya supaya hal yang perlu ditangani orang tetap sampai ke saya atau Dina” | “Ada yang boleh dijawab otomatis, ada yang harus tetap ke saya atau Dina. Sekarang saya lebih paham.” | AI006 → AI007 | Status simulasi |
+| Skill/dukungan | Dina perlu ditemani; tidak ada jalur komplain; tidak jelas siapa memeriksa | Pendampingan Senin; panduan dan pengarahan Rara; Rara memindahkan `BELUM INPUT`; pemeriksaan komplain 12.00 dan 16.00 | AI006 → U013 | Kesepakatan, belum pelaksanaan |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| **Episode 1 (U003–U004)** | Defensif / Cemas. Elsa takut layanan personal hilang dan staf bingung jika ada masalah rumit (Bukti AI002, AI003). | Memvalidasi bahwa teknologi sering lupa peran manusia, lalu menegaskan AI hanya fokus pada pencatatan stok dan kas di belakang layar (U003, U004). | Elsa merasa jauh lebih tenang, mengakui kendala pesanan tercecer, dan menanyakan mekanisme latihan (AI004). | A membaik: rasa takut digantikan robot hilang; K terbuka: batas kerja AI dipahami. | Mahasiswa membatasi ruang lingkup teknologi hanya sebagai asisten administrasi. |
-| **Episode 2 (U005–U006)** | Ragu / Terancam. Elsa merasa staf seniornya diremehkan oleh perbandingan gim (Bukti AI004, AI005). | Mengoreksi analogi menjadi 'remot TV' yang akrab bagi orang tua dan menawarkan latihan 10 menit setelah toko tutup (U006). | Elsa setuju penuh, merasa waktu 10 menit sangat masuk akal dan meminta mahasiswa mendampingi langsung (AI006). | A pulih; S terfasilitasi lewat jadwal latihan konkret tanpa mengganggu jam operasional. | Mahasiswa cepat mengganti gaya bahasa ke instrumen rumah tangga yang netral usia. |
-| **Episode 3 (U008)** | Cemas teknis / Panik. Staf panik saat jam makan siang karena ada perubahan pesanan mendadak (Bukti AI007). | Menenangkan dengan jaminan bahwa sistem dapat dikustomisasi sesuai kebiasaan lama dan tampilan tombol tetap familier (U008). | Elsa merasa sangat lega, mengapresiasi empati mahasiswa, dan meminta pendampingan singkat esok siang (AI008). | S teruji: solusi adaptif meredakan ketegangan operasional di lapangan. | Mahasiswa tidak menyalahkan staf, melainkan menyesuaikan perangkat lunak dengan kebutuhan pengguna. |
+| U003 | Khawatir orang lain kesulitan (AI003) | Mengakui beban; menegaskan tidak langsung menyarankan AI; pertanyaan kanal dan pencatatan | “Lega juga mendengar Mas tidak langsung menyuruh pakai AI”; alur kerja dan kekhawatiran “dilayani mesin” terungkap | A mulai terbuka | — |
+| U004 | Sentuhan personal sebagai nilai (AI004) | Merangkum dua masalah; memvalidasi hubungan personal; tiga pertanyaan fakta | “Iya, Mas, tepat”; data volume, stok, resi terungkap; kekhawatiran beban Dina | A membaik; K faktual | — |
+| U005 | Khawatir Dina tertekan dan kerja dobel (AI005) | Contoh tabel fiktif; empat prinsip (tanpa pencatatan ganda, tidak belajar sekaligus, kanal tetap, personal dipertahankan); jujur soal risiko stok | “kalimat terakhir itu yang bikin saya lebih tenang”; mengungkap Dina harus ditemani dan pertanyaan eskalasi | A tinggi; hambatan S dan K terbuka | — |
+| U006 | Belum paham eskalasi (AI006) | Pembedaan rutin vs harus manusia; *human handoff*; lima aturan; tahapan template sebelum AI; meminta Elsa memilih prioritas | Paham; memilih pesanan tercecer; bertanya biaya, waktu, pembuat, ukuran berhasil, DM Instagram | K membaik | Menunda AI secara eksplisit |
+| U007 | Butuh kepastian praktis (AI007) | Biaya gratis, jadwal tujuh hari, kolom dan contoh fiktif, aturan Instagram, empat indikator | Setuju prinsip; tiga ganjalan: “kita periksa” siapa, target lima menit, HP hang | S mulai terstruktur | Pemilik pemeriksaan masih kabur |
+| U008 | Tiga ganjalan (AI008) | Pemeriksa utama Dina pukul 20.00; indikator kecepatan diganti; prosedur `BELUM INPUT`; agenda Senin | Suka `BELUM INPUT`; menolak 20.00 karena Dina pulang 17.00 | S jelas sebagian | Jadwal ditetapkan sebelum memeriksa jam kerja Dina |
+| U009 | Usulan Elsa 16.30 (AI009) | Menerima usulan; membagi pemeriksaan; berjanji bertanya langsung ke Dina | “Deal, Mas” | Kesepakatan Action | Menerima masukan, bukan memaksa |
+| U011 (uji ulang) | HP Dina penuh; Rara belum dilatih; Elsa bertanya “Apa ditunda saja?” | Tidak menunda seluruhnya; Sheets lewat browser tanpa menghapus foto; buku cadangan; panduan dan aturan komplain untuk Rara; pesan langsung ke Dina | Dina: “Terima kasih tidak disuruh hapus foto”; Elsa lega tetapi bertanya siapa dan kapan | Kepercayaan terjaga | Pemilik `BELUM INPUT` masih “Ibu atau perangkat lain” |
+| U012 (uji ulang) | Tiga hal masih “nanti” (AI012) | Panduan oleh mahasiswa paling lambat Kamis sore; pengarahan Jumat 15.30–16.30; format komplain dan kalimat balasan; bertanya siapa bisa membantu | “Nah, begini saya tenang”; Elsa menunjuk Rara dan jam cek 12.00/16.00 | S terjawab dalam kesepakatan | Bertanya kapasitas alih-alih membebankan ke Elsa |
+| U013 (uji ulang) | Diminta ringkasan untuk disematkan | Tujuh butir kesepakatan dan prinsip | Disematkan; Rara: “Oke Tante, Jumat aku datang” | Komitmen tertulis | Pemeriksaan Dina 16.30 hari kerja tidak tercantum ulang |
+
+**Dugaan sebelum pengungkapan vs profil:** dugaan ragu terhadap AI, keterbatasan tenaga, dan kesulitan belajar sistem baru tepat; dugaan bahwa pertanyaan berulang adalah masalah utama meleset (Elsa memprioritaskan pesanan tercecer, U010 mengakuinya). Hambatan profil terbaca dalam dialog: A (sentuhan personal, U004), K (eskalasi, U006), S (pelatihan dan jalur manusia, U005, U011–U012). Batas: pada U010 pembacaan K “dari pemahaman bahwa solusi harus berupa AI” dan klaim bahwa Elsa khawatir soal “privasi pelanggan” tidak didukung transkrip (Elsa sejak AI004 ragu terhadap otomatisasi dan tidak pernah menyebut privasi); pembacaan K diperbaiki di U014 (“belum memahami mekanisme eskalasi”).
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| **U003** | "Memang benar, terkadang teknologi mementingkan fungsi namun malah melupakan hal utama, yaitu partisipasi aktif anggota..." | Elsa langsung sepakat dan merasa kekhawatiran batinnya divalidasi dengan jujur (AI003). | **Rasa aman: Tinggi.** Elsa merasa berhadapan dengan konsultan yang memanusiakan pekerja, bukan sekadar penjual aplikasi. | Membuka keterbukaan Elsa untuk membeberkan kerentanan alur pemesanan manual tokonya. |
-| **U006** | "Ga berbelit kok. Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup apakah memberatkan mereka?" | Elsa menerima tawaran jadwal karena jam kerja staf terlindungi (AI006). | **Kepercayaan: Tinggi.** Elsa percaya mahasiswa memperhatikan batas energi staf seniornya. | Menghilangkan persepsi bahwa adopsi teknologi memerlukan investasi waktu belajar yang menyiksa. |
-| **U008** | "...sistem bisa dibikin sesuai kebutuhan kamu... dengan tampilan yang sama sehingga staff tidak merasa itu hal baru atau asing" | Elsa mengungkapkan kelegaan mendalam dan apresiasi terhadap empati mahasiswa (AI008). | **Kepercayaan: Sangat Tinggi.** Hubungan bertransformasi menjadi kemitraan kolaboratif jangka panjang. | Mengukuhkan kepastian uji coba dan menghilangkan keraguan staf untuk mencoba kembali. |
+| U004 | “hubungan personal dengan pelanggan lama merupakan bagian dari nilai usaha Ibu” | “Dan saya senang Mas paham soal pelanggan lama” | Sedang → tinggi | Validasi tepat atas hambatan A |
+| U005 | “bukan sekadar memindahkan pekerjaan dari kertas ke layar” | “kalimat terakhir itu yang bikin saya lebih tenang” | Tinggi | Kepedulian pada Dina membuka hambatan S |
+| U009 | “Saya tidak akan menganggap persetujuan Ibu otomatis berarti Dina juga setuju” | “Nanti saya bilang ke Dina bahwa yang datang ini mau mendengar pendapatnya juga” | Tinggi | Menghormati pilihan pihak ketiga |
+| U011 | “Foto keluarga Dina tentu lebih penting daripada memaksakan satu aplikasi” | Dina: “Terima kasih tidak disuruh hapus foto” | Tinggi | Kebutuhan pribadi diakui; kepercayaan meluas ke staf |
 
 ## Uji ulang dan pembelajaran
 
-* **Stimulus Uji Ulang**: Di hari pertama implementasi, jam sibuk makan siang memicu kepanikan staf karena ada perubahan pesanan mendadak yang membuat mereka takut salah pencet sistem dan beralih kembali ke nota kertas.
-* **Respons Mahasiswa**: Mahasiswa menunjukkan kesiapan adaptif dengan menegaskan bahwa sistem bersifat lentur dan antarmukanya dapat diubah agar persis menyerupai format yang sudah mereka kuasai selama bertahun-tahun.
-* **Indikator Keberhasilan & Transfer**: Alih-alih memaksakan staf untuk beradaptasi dengan sistem (*user adaptation*), mahasiswa menerapkan prinsip *human-centered design* di mana teknologilah yang menyesuaikan diri dengan keterbatasan kognitif pengguna senior.
+Kendala baru sesuai profil (S: pelatihan dan jalur layanan manusia): HP Dina tidak bisa membuka Sheets dan Rara yang belum dilatih akan memegang chat saat pesanan besar. Mahasiswa menolak menunda seluruh uji coba, menyesuaikan perangkat tanpa mengorbankan kepentingan pribadi Dina, membatasi wewenang Rara, dan menyusun jalur komplain ke manusia (U011). Setelah Elsa menunjukkan bahwa beberapa hal masih “nanti” (AI012), mahasiswa mengakuinya (“Saya tadi masih menyebut beberapa hal sebagai rencana”) dan menetapkan pemilik serta waktu (U012). Pola yang sama dengan Sesi 2a/2b muncul: penanggung jawab kabur pada pernyataan pertama (U007 “kita periksa”, U011 “Ibu atau perangkat lain”), lalu diperbaiki setelah ditanya; pada uji ulang perbaikannya lebih cepat dan disertai pertanyaan kapasitas.
 
 ## Penilaian enam dimensi
 
-*Catatan: Seluruh skor di bawah merupakan usulan asesmen AI berbasis bukti transkrip aktual untuk keperluan moderasi dosen.*
+*Usulan asesmen AI berbasis bukti transkrip untuk moderasi dosen.*
 
-| Dimensi | Skor (1–4) | ID dan kutipan bukti | Alasan Evaluasi Berdasarkan Indikator Dimensi |
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| **Tujuan dan konteks** | 3.5 | U002: "Jika memang kekurangan tenaga kerja dan AI bisa membantu, kenapa tidak dicoba?", U004, U006 | Menetapkan sasaran uji coba sistem bantuan operasional yang relevan dengan konteks toko kecil dan keterbatasan staf. |
-| **Persepsi dan validasi profil/status** | 3.5 | U003: "teknologi mementingkan fungsi namun malah melupakan hal utama...", U007: "dia hanya fokus kepada pelanggan dan takut pegawainya tidak terbiasa" | Tepat menangkap profil Elsa (ISFJ) yang menjunjung tinggi keharmonisan layanan manusia dan perlindungan terhadap staf senior. |
-| **Pemilihan dan urutan repertoar** | 3.5 | U003, U004, U006: "Kayak mengoprasikan remot tv aja. 10 menit setelah toko tutup...", U008 | Mampu mengoreksi repertoar yang salah (analogi gim) menjadi analogi yang efektif (remot TV) dan menuntaskannya dengan fleksibilitas UI. |
-| **Eksekusi jelas, peduli dan konsisten** | 3.5 | U004: "Interaksi utama dengan pelanggan tetap dipegang manusia asli", U008: "...dengan tampilan yang sama sehingga staff tidak merasa asing" | Komunikasi sangat empatik, menghargai batas operasional usaha, konsisten menjamin ketiadaan disrupsi pada layanan pelanggan. |
-| **Evaluasi dan adaptasi** | 3.5 | U007: "Analogi dengan remot tv... bukan benda asing untuk orang tua", U008 (merespons kendala jam ramai) | Mengevaluasi kekeliruan metafora awal secara jujur dan adaptif merancang penyesuaian teknis antarmuka saat sistem macet di lapangan. |
-| **Refleksi dan lesson learned** | 3.5 | U009: "Penggunaan teknologi sering kali melupakan apa yang sudah menjadi tradisi... tradisi dan perkembangan harus berdampingan" | Sintesis refleksi yang matang mengenai pentingnya keselarasan nilai budaya lokal/tradisi dengan transformasi digital modern. |
+| Tujuan dan konteks | 4 | U002 (lima indikator); U009 kesepakatan; U013 tujuh butir | Tujuan berindikator dan menolak AI demi tren; kesepakatan akhir mencakup langkah, waktu, penanggung jawab, dukungan, indikator, dan risiko |
+| Persepsi dan validasi profil/status | 4 | U004 “hubungan personal … nilai usaha Ibu”; U005 kenyamanan Dina; U011 foto keluarga | Dugaan diuji dengan pertanyaan fakta; hambatan A, K, S tervalidasi secara akurat dalam dialog; tidak memberi label |
+| Pemilihan dan urutan repertoar | 4 | U003 → U004 → U006 (“mana yang paling ingin Ibu kurangi”) → U007 → U011 | Penggalian → prioritas oleh customer → solusi paling sederhana (Sheets, template) sebelum AI → *human handoff* → keterbukaan tentang batas stok; sesuai stimulus efektif profil |
+| Eksekusi jelas, peduli dan konsisten | 3 | U007 “Setiap akhir hari, kita periksa”; U008 “Dina sebagai pemeriksa utama … pukul 20.00”; U011 “Ibu atau perangkat lain”; AI008, AI012 | Kepedulian dan kejujuran kuat, contoh fiktif konsisten; namun pemilik tugas beberapa kali kabur atau ditetapkan tanpa memeriksa jam kerja Dina, sehingga Elsa tiga kali menanyakan “siapa”; pesan sangat panjang |
+| Evaluasi dan adaptasi | 4 | U008 target lima menit diganti; U009 menerima 16.30; U011–U012 | Setiap keberatan direspons dengan revisi konkret; pada uji ulang tidak mereset rencana, mempertahankan tujuan sambil menyesuaikan perangkat, orang, dan jalur komplain |
+| Refleksi dan lesson learned | 4 | U010 revisi kalimat; U014 “Pernyataan bahwa Elsa atau perangkat lain akan memindahkan catatan BELUM INPUT belum memberikan kepastian penanggung jawab” | Mengakui kesalahan spesifik (20.00, lima menit, pemilik tugas kabur), kutipan akurat, tujuan dinilai tercapai/sebagian dengan jujur; catatan: U010 memuat dua klaim yang tidak didukung transkrip (lihat diagnosis), dan U014 jarang memakai ID giliran |
 
-**Total Skor**: $21.0 / 24.0$
-
-**Nilai Sesi 3a (Usulan AI)**: $\frac{21.0}{24} \times 100 = \mathbf{87.50}$ *(Memerlukan moderasi dosen)*
+**Usulan nilai AI:** 23 / 24 × 100 = **95,83**. Usulan ini memerlukan moderasi dosen. Hasil tujuan dilaporkan terpisah dari nilai proses. Sebagai pembanding, laporan Sesi 3a 15 Oktober 2026 mengusulkan 21 / 24 (87,50).
 
 ## Refleksi dan lesson learned mahasiswa
 
-* **Dugaan yang Dikoreksi**: Asumsi awal bahwa meyakinkan pengguna cukup dengan menyederhanakan perbandingan ternyata keliru jika analogi yang dipakai (video gim) tidak sesuai dengan usia dan latar belakang pengguna.
-* **Stimulus Efektif**: Menjamin bahwa teknologi hanya beroperasi di sistem belakang layar tanpa mencabut kehangatan interaksi kasir, serta analogi benda sehari-hari (remot TV), menjadi faktor penentu persetujuan target.
-* **Harmonisasi Tradisi dan Inovasi**: Pelajaran paling fundamental adalah transformasi digital tidak boleh bersikap arogan terhadap tradisi yang sudah berjalan sukses. Teknologi terbaik adalah teknologi yang tidak terasa asing bagi penggunanya.
+- **Stimulus efektif (U014):** menggali sebelum menawarkan solusi; menghargai kekhawatiran Elsa dan Dina; solusi konkret dan bertahap; melibatkan pengguna dalam keputusan.
+- **Stimulus kurang efektif (U014):** target dan jadwal kaku (20.00, lima menit); asumsi bahwa perangkat mampu menjalankan solusi; pembagian tugas yang belum jelas.
+- **Lesson learned (U014):** mendengarkan sebelum menawarkan solusi; solusi harus mempertimbangkan manusia yang menjalankannya; hindari asumsi dan target terlalu cepat; ubah rencana saat informasi baru muncul; komunikasi yang baik menghasilkan kejelasan tindakan.
 
 ## Tindak lanjut dan batas bukti
 
-* **Rencana Tindak Lanjut**:
-  1. Mengkonfigurasi tombol perubahan pesanan pada dasbor agar memiliki label dan warna yang mencolok serta intuitif.
-  2. Menghadiri toko esok hari pukul 12.00 untuk memberikan pendampingan langsung selama jam makan siang.
-  3. Melakukan evaluasi bersama Elsa di akhir pekan untuk meninjau apakah pesanan yang tercecer berkurang secara nyata.
-* **Batas Bukti**: Asesmen ini berbasis interaksi teks mandiri dalam simulasi terstandarisasi. Kesuksesan teknis integrasi perangkat lunak dan stabilitas mental staf di dunia nyata bergantung pada eksekusi teknis dan pelatihan berkelanjutan.
+- **Rencana (U014):** evaluasi kebutuhan sebelum memilih teknologi; uji kelayakan teknis langsung; panduan operasional sederhana; setiap tanggung jawab punya pemilik, waktu, dan cara pemeriksaan; evaluasi berbasis indikator; AI dipertimbangkan setelah proses dasar berjalan; perhatikan privasi data pelanggan.
+- **Batas:** waktu tindak lanjut ditautkan pada peristiwa (konsultasi nyata berikutnya); kesepakatan adalah status simulasi; modalitas teks tidak menilai prosodi; tidak ada data pelanggan nyata yang diminta atau dipakai.
 
 ## Bobot dan nilai akhir UTS
 
-Sesuai ketentuan perhitungan nilai akhir pada dokumen PENUGASAN:
+| Komponen | Bobot | Nilai komponen |
+|---|---:|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
+| Sesi 1 | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 2b | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3a | 18% | Jumlah enam skor / 24 × 100 |
+| Sesi 3b | 18% | Jumlah enam skor / 24 × 100 |
+| **Total** | **100%** | |
 
-$$
-\text{Nilai UTS} = 0{,}10 \times M + 0{,}18 \times (S1 + S2a + S2b + S3a + S3b)
-$$
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)**, dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.
 
-| Komponen | Bobot | Nilai komponen | Status |
-|---|---:|---|---|
-| Makalah pra-UTS (`paper.qmd`) | 10% | BT | Menunggu penilaian dosen |
-| Sesi 1 | 18% | 75.00 | Usulan AI (Telah selesai) |
-| Sesi 2a | 18% | 87.50 | Usulan AI (Telah selesai) |
-| Sesi 2b | 18% | 87.50 | Usulan AI (Telah selesai) |
-| **Sesi 3a** | **18%** | **87.50** | **Usulan AI (Telah selesai)** |
-| Sesi 3b | 18% | BT | Belum dilaksanakan |
-| **Total** | **100%** | **Belum dihitung** | Menunggu kelengkapan seluruh komponen |
+Nilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis **Belum dihitung** sampai nilai makalah dan kelima sesi tersedia.
+
+Rata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.
+
+Rubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen.
